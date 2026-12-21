@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Role of Nurse Manager - أسئلة NCLEX</title>
+<style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#0a235a;margin:0;padding:16px;color:#222}
+.wrap{max-width:860px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+h1{color:#0a235a;text-align:center;margin:4px 0}.sub{text-align:center;color:#662d91;font-weight:bold}
+.note{text-align:center;color:#555;font-size:14px}
+.q{border:2px solid #e3e8f5;border-radius:12px;padding:16px;margin:16px 0}
+.q h3{margin:0 0 10px;color:#0a235a;font-size:17px;direction:ltr;text-align:left;line-height:1.5}
+.tag{display:inline-block;background:#662d91;color:#fff;border-radius:20px;padding:2px 12px;font-size:12px;font-weight:bold;margin-bottom:8px}
+.opt{display:block;width:100%;text-align:left;direction:ltr;background:#f4f6fc;border:2px solid #d5ddef;border-radius:10px;padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px;box-sizing:border-box}
+.opt:hover{border-color:#662d91}.opt.correct{background:#d9f2d9;border-color:#2e9e2e}
+.opt.wrong{background:#fbdcdc;border-color:#c00000}.opt:disabled{cursor:default;opacity:.95}
+label.opt input{margin-right:8px;transform:scale(1.2)}
+.exp{display:none;background:#fff8e1;border-right:5px solid #d4a020;padding:10px 14px;border-radius:8px;margin-top:10px;line-height:1.8}
+.exp .verdict{font-weight:bold;font-size:16px}
+#score{position:sticky;top:10px;background:#662d91;color:#fff;text-align:center;font-weight:bold;font-size:18px;padding:12px;border-radius:12px;z-index:5}
+button.check{background:#0a235a;color:#fff;border:0;padding:10px 24px;border-radius:10px;font-size:15px;cursor:pointer;margin-top:8px}
+button.check:disabled{background:#999;cursor:default}
+button.reset{display:block;margin:18px auto;background:#0a235a;color:#fff;border:0;padding:12px 28px;border-radius:10px;font-size:16px;cursor:pointer}
+</style></head><body><div class="wrap">
+<h1>Role of Nurse Manager</h1>
+<p class="sub">أسئلة NCLEX - المحاضرة الأولى - إدارة صحة عامة</p>
+<p class="note">سيناريوهات قصيرة واختيار أفضل إجابة، وفيه أسئلة SATA (اختر كل ما ينطبق). التصحيح فوري بمجرد الإجابة.</p>
+<div id="score">النتيجة: 0 / 28 &nbsp;|&nbsp; تمت الإجابة: 0 / 28</div>
+<div id="quiz"></div>
+<button class="reset" onclick="location.reload()">إعادة الاختبار</button>
+</div>
+<script>
+const LEC="المحاضرة 1: Role of Nurse Manager";
+const QS=[
+{q:"A newly appointed nurse manager is told that her main accountability is to carry out the concept, objectives, and standards of the healthcare organization. This description best reflects that nurse managers are:",o:["Staff nurses who provide direct bedside care only","Upper-level management individuals","Physician assistants working under medical direction","Unit clerks responsible for documentation"],a:1,e:"التعريف بالنص: مديرو التمريض أفراد في الإدارة العليا ومسؤولين عن تنفيذ مفهوم وأهداف ومعايير المؤسسة الصحية."},
+{q:"On a busy medical unit, the way the nurse manager runs daily operations most directly influences which outcome?",o:["The capacity of front-line nurses to innovate and provide high-quality, compassionate patient care","The hospital's architectural design","The physicians' private clinic schedules","The price of medications in the pharmacy"],a:0,e:"المقدمة: إدارة الوحدة أو الخدمة يوميًا بتأثر بشكل كبير على قدرة ممرضي الخط الأول على الإبداع وتقديم رعاية عالية الجودة وفيها رحمة."},
+{q:"A nurse manager consistently promotes sound praxis on the unit. According to the lecture, this has a significant impact on:",o:["Reducing the number of admitted patients","Morally sound actions and building the unit culture","Eliminating the need for staff education","Replacing organizational standards"],a:1,e:"تشجيع الممارسة السليمة بيأثر في إن التصرفات تكون أخلاقية وسليمة، وبيبني ثقافة الشغل جوه الفريق."},
+{q:"A nurse manager cannot implement a new care plan because of a severe shortage of staff and equipment, and higher management offers little support. Which factor affecting the manager's role is illustrated?",o:["Personal and professional factors","Organizational and resource factors","Staff relations and communication","Leadership and competence"],a:1,e:"نقص الموارد البشرية والمادية بيعرقل الأداء بشدة، وثقافة المؤسسة ودعم الإدارة العليا عامل حاسم، وده عامل العوامل التنظيمية والموارد."},
+{q:"During one shift, patient acuity rises sharply, admissions become complex and unpredictable, and the workload becomes very heavy, making decisions stressful for the nurse manager. This is best classified as:",o:["Workload and complexity","Organizational and structural issues","Personal constraints","Strategic communication"],a:0,e:"حدة حالة العيانين العالية والأعداد المعقدة غير المتوقعة وأعباء الشغل التقيلة هي عامل عبء الشغل والتعقيد."},
+{q:"A nurse manager leads the team, mentors new nurses, and makes effective clinical decisions in a timely manner, and care quality improves. Which factor is most directly demonstrated?",o:["Workload and complexity","Leadership and competence","Organizational and resource factors","Personal constraints"],a:1,e:"قدرة المدير على القيادة والإرشاد واتخاذ قرارات إكلينيكية فعالة وفي وقتها هي عامل القيادة والكفاءة، وبتأثر مباشرة على جودة الرعاية."},
+{q:"A nurse manager communicates effectively with staff and creates a positive, empowering, and motivating environment. This reflects which factor affecting the manager's role?",o:["Staff relations and communication","Workload and complexity","Lack of preparedness and development","Interpersonal and power dynamics"],a:0,e:"التواصل الفعال مع الفريق وخلق بيئة إيجابية وممكّنة ومحفزة هو عامل علاقات الطاقم والتواصل."},
+{q:"Two nurse managers face the same conflict. One handles stress well because of her education, resilience, and personal characteristics. This difference is explained by:",o:["Organizational and resource factors","Personal and professional factors","Quality improvement and safety","Operational and resource management"],a:1,e:"تعليم المدير وقدرته على الصمود وصفاته الشخصية بتأثر على تعامله مع الضغط والصراعات ومتطلبات المنصب، وهي العوامل الشخصية والمهنية."},
+{q:"Senior administration sets a goal to improve patient outcomes. The nurse manager translates this goal into bedside care while influencing staff retention and unit productivity. This best describes the manager as:",o:["A bridge between administrative goals and bedside care","A bedside nurse with no administrative role","An external auditor","A physician substitute"],a:0,e:"مدير التمريض هو الجسر بين الأهداف الإدارية ورعاية العيان عند السرير، وبيأثر على بقاء الطاقم ونتائج العيانين وإنتاجية الوحدة."},
+{q:"A unit has high turnover. The nurse manager provides supportive leadership, promotes staff well-being and professional development, and morale improves. Which importance of the role is shown?",o:["Operational and resource management","Leadership and staff development","Strategic communication","Inventory control"],a:1,e:"القيادة وتطوير الطاقم: تعزيز الرفاهية والحماس والتطور المهني، والحفاظ على الطاقم ورفع المعنويات وتقليل ترك الشغل."},
+{q:"A nurse manager is preparing next month's staffing and schedules and checking that adequate resources are available for the unit. This responsibility belongs to:",o:["Clinical leadership and advocacy","Operational and resource management","Personal and professional factors","Interpersonal and power dynamics"],a:1,e:"إدارة التشغيل والموارد تشمل التوظيف وتوزيع الطاقم والجداول والتأكد إن الموارد الكافية متوفرة للوحدة."},
+{q:"After several medication errors, the nurse manager enforces standards and implements evidence-based practices to reduce errors. This is an example of:",o:["Quality improvement and safety","Staff relations and communication","Workload and resource scarcity","Excessive centralization"],a:0,e:"تحسين الجودة والسلامة: تطبيق المعايير وتقليل الأخطاء وتنفيذ الممارسات المبنية على الدليل."},
+{q:"A patient feels his preferences are being ignored. The nurse manager acts as his advocate, facilitates communication among staff, and ensures care is patient-centered. This reflects:",o:["Operational and resource management","Clinical leadership and advocacy","Lack of preparedness and development","Organizational and structural issues"],a:1,e:"القيادة الإكلينيكية والدفاع عن العيان: المدير مدافع عن العيان، بيسهل التواصل، وبيتأكد إن الرعاية مركزة على العيان."},
+{q:"Front-line nurses do not understand a new organizational goal. The nurse manager explains it, carries their concerns to senior management, and ensures the goal is implemented. This is:",o:["Strategic communication","Personal constraints","Inventory management","Resistance to change"],a:0,e:"التواصل الاستراتيجي: المدير قناة أساسية بين الطاقم في الخط الأول والإدارة العليا، وبيتأكد إن أهداف المؤسسة مفهومة وبتتنفذ."},
+{q:"At the end of the month, a clinical nurse manager reviews each staff nurse's performance against expected standards. This is which primary duty?",o:["Evaluating the performance of staff nurses","Diagnosing patients' medical conditions","Prescribing medications","Performing surgery"],a:0,e:"من أهم واجبات مدير التمريض الإكلينيكي تقييم أداء ممرضي الطاقم."},
+{q:"A nurse manager gives feedback to a new nurse, mentors her, and develops an education program for the unit. These actions mainly contribute to:",o:["Staff professional development","Excessive centralization","Workplace violence","Resource scarcity"],a:0,e:"تقديم التغذية الراجعة والإرشاد وتطوير برامج تعليمية بيساهم في التطور المهني للطاقم."},
+{q:"Which set of tasks belongs to the nurse manager's responsibilities in the clinical setting?",o:["Interviewing and hiring nurses and medical staff, and developing departmental budgets","Ordering laboratory tests and interpreting X-rays","Dispensing medications from the pharmacy","Writing medical prescriptions"],a:0,e:"من مسؤولياته عمل مقابلات وتعيين الممرضين والطاقم الطبي وتطوير ميزانيات القسم."},
+{q:"Before a night shift, the nurse manager checks the stock of medicines, equipment, and supplies on the unit. This duty is called:",o:["Advocacy","Inventory","Centralization","Mentoring"],a:1,e:"الجرد: متابعة مخزون الأدوية والأجهزة والمستلزمات والتأكد إنه متوفر."},
+{q:"A decision will affect the whole nursing unit. The best action by the nurse manager is to:",o:["Decide alone without informing staff","Speak with the nursing staff, represent them, and promote the best interests of staff and patients","Ask patients' families to decide","Postpone the decision indefinitely"],a:1,e:"الكلام مع طاقم التمريض لاتخاذ القرارات اللي بتأثر على الوحدة، والعمل كممثل ليهم وتعزيز أفضل مصالح الطاقم والعيانين."},
+{q:"A nurse manager faces extreme workload, administrative overload, and inadequate staffing and material resources. This barrier is:",o:["Workload and resource scarcity","Lack of preparedness and development","Personal and professional factors","Strategic communication"],a:0,e:"أول معوق: عبء الشغل ونقص الموارد، شغل زايد وحمل إداري تقيل ونقص الطاقم أو الموارد المادية."},
+{q:"In one hospital, the culture is unsupportive, job descriptions are unclear, and every decision must return to top management. These are:",o:["Interpersonal and power dynamics","Organizational and structural issues","Leadership and staff development","Quality improvement and safety"],a:1,e:"المشاكل التنظيمية والهيكلية: ثقافة غير داعمة، غياب وصف وظيفي واضح، ومركزية زايدة عن الحد."},
+{q:"A newly promoted nurse manager receives no leadership training and has no mentor. Which barrier does she face?",o:["Personal constraints","Lack of preparedness and development","Workload and complexity","Staff relations and communication"],a:1,e:"نقص الإعداد والتطوير: فرص محدودة للتدريب على القيادة وغياب الإرشاد."},
+{q:"A nurse manager struggles with power differentials with physicians, staff resistance to change, and an incident of workplace violence. This barrier is:",o:["Interpersonal and power dynamics","Organizational and resource factors","Operational and resource management","Clinical leadership and advocacy"],a:0,e:"ديناميكيات العلاقات والقوة تشمل فروق القوة مع الأطباء ومقاومة التغيير والعنف في مكان الشغل."},
+{q:"After months of high stress, a nurse manager feels burned out and has almost no time for strategic, long-term planning. This is classified as:",o:["Personal constraints","Strategic communication","Leadership and competence","Quality improvement and safety"],a:0,e:"القيود الشخصية: ضغط عالي واحتراق وظيفي ووقت محدود للتخطيط الاستراتيجي وطويل المدى."},
+{q:"Which of the following are factors affecting the nurse manager's role? Select all that apply.",o:["Organizational and resource factors","Workload and complexity","Leadership and competence","Staff relations and communication","Personal and professional factors","The color of the unit walls","Hospital parking availability"],a:[0,1,2,3,4],sata:true,e:"العوامل الخمسة: تنظيمية وموارد، عبء الشغل والتعقيد، القيادة والكفاءة، علاقات الطاقم والتواصل، وعوامل شخصية ومهنية."},
+{q:"Which of the following show the importance of the nurse manager's role? Select all that apply.",o:["Leadership and staff development","Operational and resource management","Quality improvement and safety","Clinical leadership and advocacy","Strategic communication","Prescribing medical treatment","Performing surgical procedures"],a:[0,1,2,3,4],sata:true,e:"أهمية الدور خمسة: القيادة وتطوير الطاقم، إدارة التشغيل والموارد، تحسين الجودة والسلامة، القيادة الإكلينيكية والدفاع عن العيان، والتواصل الاستراتيجي."},
+{q:"Which of the following are responsibilities of a nurse manager in the clinical setting? Select all that apply.",o:["Evaluating the performance of staff nurses","Providing feedback, mentoring, and developing education programs","Interviewing and hiring nurses and medical staff and developing departmental budgets","Inventory of medicines, equipment, and supplies","Speaking with staff and representing their and patients' best interests","Diagnosing diseases","Writing medication prescriptions"],a:[0,1,2,3,4],sata:true,e:"المسؤوليات المذكورة: تقييم الأداء، التغذية الراجعة والإرشاد والبرامج التعليمية، المقابلات والتعيين والميزانيات، الجرد، والكلام مع الطاقم وتمثيل مصالحهم ومصالح العيانين."},
+{q:"Which of the following are barriers to the nurse manager's role? Select all that apply.",o:["Workload and resource scarcity","Organizational and structural issues","Lack of preparedness and development","Interpersonal and power dynamics","Personal constraints","Supportive organizational culture","Clear job descriptions"],a:[0,1,2,3,4],sata:true,e:"المعوقات الخمسة: عبء الشغل ونقص الموارد، مشاكل تنظيمية وهيكلية، نقص الإعداد والتطوير، ديناميكيات العلاقات والقوة، وقيود شخصية. الثقافة الداعمة والوصف الوظيفي الواضح عكس المعوقات."}
+];
+let score=0,answered=0;
+const quiz=document.getElementById('quiz');
+function updateScore(){document.getElementById('score').innerHTML="النتيجة: "+score+" / "+QS.length+" &nbsp;|&nbsp; تمت الإجابة: "+answered+" / "+QS.length;}
+QS.forEach((item,qi)=>{
+  const div=document.createElement('div');div.className='q';
+  const tag=document.createElement('span');tag.className='tag';
+  tag.textContent=item.sata?"SATA - اختر كل ما ينطبق":"NCLEX - أفضل إجابة";
+  div.appendChild(tag);
+  const h=document.createElement('h3');h.textContent=(qi+1)+". "+item.q;div.appendChild(h);
+  const exp=document.createElement('div');exp.className='exp';
+  if(item.sata){
+    const boxes=[];
+    item.o.forEach((opt,oi)=>{
+      const lab=document.createElement('label');lab.className='opt';
+      const cb=document.createElement('input');cb.type='checkbox';cb.value=oi;
+      lab.appendChild(cb);lab.appendChild(document.createTextNode(String.fromCharCode(65+oi)+". "+opt));
+      div.appendChild(lab);boxes.push({cb,lab});
+    });
+    const btn=document.createElement('button');btn.className='check';btn.textContent='تأكيد الإجابة';
+    btn.onclick=()=>{
+      const chosen=boxes.filter(b=>b.cb.checked).map(b=>parseInt(b.cb.value));
+      if(chosen.length===0){alert('اختر إجابة واحدة على الأقل');return;}
+      const correct=chosen.length===item.a.length&&chosen.every(v=>item.a.includes(v));
+      boxes.forEach((b,oi)=>{b.cb.disabled=true;
+        if(item.a.includes(oi))b.lab.classList.add('correct');
+        else if(b.cb.checked)b.lab.classList.add('wrong');});
+      btn.disabled=true;answered++;if(correct)score++;updateScore();
+      exp.innerHTML='<span class="verdict" style="color:'+(correct?'#2e9e2e':'#c00000')+'">'+(correct?'✅ إجابة صحيحة':'❌ إجابة غلط')+'</span><br><b>'+LEC+'</b><br>'+item.e;
+      exp.style.display='block';
+    };
+    div.appendChild(btn);
+  }else{
+    const btns=[];
+    item.o.forEach((opt,oi)=>{
+      const b=document.createElement('button');b.className='opt';
+      b.textContent=String.fromCharCode(65+oi)+". "+opt;
+      b.onclick=()=>{
+        btns.forEach((x,xi)=>{x.disabled=true;if(xi===item.a)x.classList.add('correct');});
+        const correct=oi===item.a;
+        if(!correct)b.classList.add('wrong');
+        answered++;if(correct)score++;updateScore();
+        exp.innerHTML='<span class="verdict" style="color:'+(correct?'#2e9e2e':'#c00000')+'">'+(correct?'✅ إجابة صحيحة':'❌ إجابة غلط')+'</span><br><b>'+LEC+'</b><br>'+item.e;
+        exp.style.display='block';
+      };
+      div.appendChild(b);btns.push(b);
+    });
+  }
+  div.appendChild(exp);quiz.appendChild(div);
+});
+updateScore();
+</script></body></html>

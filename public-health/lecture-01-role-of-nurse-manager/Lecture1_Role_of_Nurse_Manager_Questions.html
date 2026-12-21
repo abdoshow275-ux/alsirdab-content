@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Role of Nurse Manager - أسئلة المحاضرة الأولى</title>
+<style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#0a235a;margin:0;padding:16px;color:#222}
+.wrap{max-width:820px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+h1{color:#0a235a;text-align:center;margin:4px 0}.sub{text-align:center;color:#662d91;font-weight:bold}
+.q{border:2px solid #e3e8f5;border-radius:12px;padding:16px;margin:16px 0}
+.q h3{margin:0 0 10px;color:#0a235a;font-size:17px;direction:ltr;text-align:left}
+.opt{display:block;width:100%;text-align:left;direction:ltr;background:#f4f6fc;border:2px solid #d5ddef;border-radius:10px;padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px}
+.opt:hover{border-color:#662d91}.opt.correct{background:#d9f2d9;border-color:#2e9e2e}
+.opt.wrong{background:#fbdcdc;border-color:#c00000}.opt:disabled{cursor:default;opacity:.95}
+.exp{display:none;background:#fff8e1;border-right:5px solid #d4a020;padding:10px 14px;border-radius:8px;margin-top:10px}
+#score{position:sticky;top:10px;background:#662d91;color:#fff;text-align:center;font-weight:bold;font-size:19px;padding:12px;border-radius:12px;z-index:5}
+button.reset{display:block;margin:18px auto;background:#0a235a;color:#fff;border:0;padding:12px 28px;border-radius:10px;font-size:16px;cursor:pointer}
+</style></head><body><div class="wrap">
+<h1>Role of Nurse Manager</h1>
+<p class="sub">أسئلة المحاضرة الأولى - إدارة صحة عامة</p>
+<div id="score">النتيجة: 0 / 25</div>
+<div id="quiz"></div>
+<button class="reset" onclick="location.reload()">إعادة الاختبار</button>
+</div>
+<script>
+const QS=[{"q": "A nurse manager is best defined as:", "o": ["A staff nurse providing bedside care", "An upper-level management individual responsible for carrying out the concept, objectives, and standards of the healthcare organization", "A physician assistant", "A head of the pharmacy"], "a": 1, "e": "التعريف بالنص: إدارة عليا مسؤولة عن تنفيذ مفهوم وأهداف ومعايير المؤسسة الصحية."}, {"q": "Managing a unit daily mainly affects:", "o": ["The capacity of front-line nurses to innovate and provide high-quality, compassionate care", "Only the hospital budget", "Only the doctors' schedules", "The building maintenance"], "a": 0, "e": "المقدمة بتقول إن إدارة الوحدة يوميًا بتأثر على قدرة ممرضي الخط الأول على الإبداع وتقديم رعاية عالية الجودة وبها رحمة."}, {"q": "Which of the following is a factor affecting the nurse manager's role?", "o": ["Organizational and resource factors", "Patient's family income", "Weather conditions", "Hospital parking"], "a": 0, "e": "العوامل الخمسة أولها العوامل التنظيمية والموارد."}, {"q": "Shortage of staff and equipment is an example of:", "o": ["Personal factors", "Organizational and resource factors", "Strategic communication", "Advocacy"], "a": 1, "e": "نقص الـstaff والأجهزة مثال على نقص الموارد البشرية والمادية."}, {"q": "High patient acuity and heavy workloads belong to:", "o": ["Workload and complexity", "Staff relations", "Personal factors", "Inventory"], "a": 0, "e": "حدة الحالات وعبء الشغل التقيل تحت عامل Workload and Complexity."}, {"q": "A manager's education, resilience, and personal characteristics are:", "o": ["Organizational factors", "Personal and professional factors", "Barriers only", "Resource factors"], "a": 1, "e": "التعليم والصمود والصفات الشخصية عوامل شخصية ومهنية."}, {"q": "Nurse managers bridge the gap between:", "o": ["Doctors and pharmacists", "Administrative goals and bedside care", "Patients and visitors", "Two hospitals"], "a": 1, "e": "المدير جسر بين الأهداف الإدارية ورعاية العيان عند السرير."}, {"q": "Staffing, scheduling, and ensuring adequate resources are part of:", "o": ["Operational and resource management", "Advocacy", "Personal constraints", "Centralization"], "a": 0, "e": "دي إدارة التشغيل والموارد."}, {"q": "Enforcing standards, reducing errors, and evidence-based practices belong to:", "o": ["Strategic communication", "Quality improvement and safety", "Staff development", "Inventory"], "a": 1, "e": "دي نقطة تحسين الجودة والسلامة."}, {"q": "Acting as a patient advocate is part of:", "o": ["Clinical leadership and advocacy", "Workload scarcity", "Organizational issues", "Budgeting"], "a": 0, "e": "الدفاع عن العيان تحت القيادة الإكلينيكية والدفاع."}, {"q": "The nurse manager as a conduit between frontline staff and senior management is:", "o": ["Personal constraints", "Strategic communication", "Mentoring", "Turnover"], "a": 1, "e": "دي نقطة التواصل الاستراتيجي."}, {"q": "Which is a responsibility of the nurse manager in the clinical setting?", "o": ["Evaluating the performance of staff nurses", "Performing surgery", "Prescribing medication", "Diagnosing patients"], "a": 0, "e": "تقييم أداء الممرضين أول مسؤولية مذكورة."}, {"q": "Inventory in the lecture includes:", "o": ["Medicines, equipment and supplies", "Only food", "Only beds", "Patient visitors"], "a": 0, "e": "الجرد بيشمل الأدوية والأجهزة والمستلزمات."}, {"q": "Excessive centralization is a barrier under:", "o": ["Personal constraints", "Organizational and structural issues", "Workload scarcity", "Power dynamics"], "a": 1, "e": "المركزية الزايدة تحت المشاكل التنظيمية والهيكلية."}, {"q": "Limited leadership training and lack of mentorship is:", "o": ["Lack of preparedness and development", "Resource scarcity", "Advocacy", "Scheduling"], "a": 0, "e": "ده معوق نقص الإعداد والتطوير."}, {"q": "Power differentials with physicians and resistance to change are:", "o": ["Personal constraints", "Interpersonal and power dynamics", "Structural issues", "Staff development"], "a": 1, "e": "دي ديناميكيات العلاقات والقوة."}, {"q": "High stress and burnout are:", "o": ["Personal constraints", "Organizational factors", "Quality improvement", "Communication"], "a": 0, "e": "الضغط والاحتراق الوظيفي قيود شخصية."}, {"q": "Supportive leadership by the nurse manager helps to:", "o": ["Increase turnover", "Improve team morale and reduce turnover", "Reduce staff retention", "Increase errors"], "a": 1, "e": "القيادة الداعمة بترفع المعنويات وبتقلل ترك الشغل."}, {"q": "True or False: Nurse managers are lower-level management.", "o": ["True", "False"], "a": 1, "e": "غلط، هم upper-level management."}, {"q": "True or False: Effective communication with staff is vital for the nurse manager's role.", "o": ["True", "False"], "a": 0, "e": "صح، التواصل الفعال حيوي."}, {"q": "True or False: Workplace violence is a barrier to the nurse manager's role.", "o": ["True", "False"], "a": 0, "e": "صح، العنف في مكان الشغل من معوقات ديناميكيات القوة."}, {"q": "True or False: The nurse manager has no role in departmental budgets.", "o": ["True", "False"], "a": 1, "e": "غلط، تطوير ميزانيات القسم من مسؤولياته."}, {"q": "True or False: Patient-centered care is ensured through clinical leadership and advocacy.", "o": ["True", "False"], "a": 0, "e": "صح، الرعاية المركزة على العيان جزء من النقطة دي."}, {"q": "True or False: Lack of clear job descriptions supports the nurse manager's role.", "o": ["True", "False"], "a": 1, "e": "غلط، غياب الوصف الوظيفي الواضح معوق."}, {"q": "True or False: Mentoring contributes to staff professional development.", "o": ["True", "False"], "a": 0, "e": "صح، الإرشاد والبرامج التعليمية بتساهم في التطور المهني."}];
+let score=0,answered=0;
+const quiz=document.getElementById('quiz');
+QS.forEach((item,i)=>{
+ const div=document.createElement('div');div.className='q';
+ div.innerHTML='<h3>'+(i+1)+'. '+item.q+'</h3>';
+ item.o.forEach((opt,j)=>{
+  const b=document.createElement('button');b.className='opt';b.textContent=opt;
+  b.onclick=()=>{
+   [...div.querySelectorAll('.opt')].forEach(x=>x.disabled=true);
+   div.querySelectorAll('.opt')[item.a].classList.add('correct');
+   if(j===item.a){score++;}else{b.classList.add('wrong');}
+   answered++;
+   document.getElementById('score').textContent='النتيجة: '+score+' / '+QS.length+(answered===QS.length?' - خلصت الاختبار!':'');
+   div.querySelector('.exp').style.display='block';
+  };
+  div.appendChild(b);
+ });
+ const e=document.createElement('div');e.className='exp';e.textContent=item.e;div.appendChild(e);
+ quiz.appendChild(div);
+});
+</script></body></html>
