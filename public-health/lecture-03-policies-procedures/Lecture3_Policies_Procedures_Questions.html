@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Policies and Procedures - أسئلة المحاضرة التالتة</title>
+<style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#0a235a;margin:0;padding:16px;color:#222}
+.wrap{max-width:820px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+h1{color:#0a235a;text-align:center;margin:4px 0}.sub{text-align:center;color:#662d91;font-weight:bold}
+.q{border:2px solid #e3e8f5;border-radius:12px;padding:16px;margin:16px 0}
+.q h3{margin:0 0 10px;color:#0a235a;font-size:17px;direction:ltr;text-align:left}
+.opt{display:block;width:100%;text-align:left;direction:ltr;background:#f4f6fc;border:2px solid #d5ddef;border-radius:10px;padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px}
+.opt:hover{border-color:#662d91}.opt.correct{background:#d9f2d9;border-color:#2e9e2e}
+.opt.wrong{background:#fbdcdc;border-color:#c00000}.opt:disabled{cursor:default;opacity:.95}
+.exp{display:none;background:#fff8e1;border-right:5px solid #d4a020;padding:10px 14px;border-radius:8px;margin-top:10px}
+#score{position:sticky;top:10px;background:#662d91;color:#fff;text-align:center;font-weight:bold;font-size:19px;padding:12px;border-radius:12px;z-index:5}
+button.reset{display:block;margin:18px auto;background:#0a235a;color:#fff;border:0;padding:12px 28px;border-radius:10px;font-size:16px;cursor:pointer}
+</style></head><body><div class="wrap">
+<h1>Policies and Procedures</h1>
+<p class="sub">أسئلة المحاضرة التالتة - إدارة صحة عامة</p>
+<div id="score">النتيجة: 0 / 28</div>
+<div id="quiz"></div>
+<button class="reset" onclick="location.reload()">إعادة الاختبار</button>
+</div>
+<script>
+const QS=[{"q": "Policy is best defined as:", "o": ["A series of steps followed in a specific order", "A high-level, foundational document outlining rules, principles, and goal", "A daily task list for nurses", "A record of patient care"], "a": 1, "e": "السياسة وثيقة أساسية على مستوى عالي بتوضح القواعد والمبادئ والهدف."}, {"q": "Procedure is best defined as:", "o": ["A series of established steps followed in a specific order to accomplish a task", "The goal of the organization", "A vacation rule for employees", "A legal penalty"], "a": 0, "e": "الإجراء سلسلة خطوات ثابتة بترتيب معين لإنجاز مهمة."}, {"q": "Nursing unit policies and procedures should be:", "o": ["Based on personal opinion", "Evidence-based, documented guidelines", "Verbal instructions only", "Changed every day"], "a": 1, "e": "لازم تكون إرشادات موثقة ومبنية على الدليل العلمي."}, {"q": "Which of the following is an example given in the lecture for a policy?", "o": ["All employees must take 2 weeks of vacation per year", "Wash hands before medication", "Check vital signs every 4 hours", "Document in the Kardex"], "a": 0, "e": "ده المثال المذكور في المحاضرة لتوضيح السياسة."}, {"q": "Standardized procedures mainly help to:", "o": ["Increase errors", "Reduce errors and ensure consistent, high-quality care", "Replace nurses", "Avoid documentation"], "a": 1, "e": "الإجراءات الموحّدة بتقلل الأخطاء وبتضمن رعاية ثابتة وعالية الجودة."}, {"q": "Documented policies provide legal and ethical protection because they:", "o": ["Hide mistakes", "Serve as evidence of compliance with standard care requirements", "Cancel patient rights", "Replace the law"], "a": 1, "e": "السياسات الموثقة دليل على الالتزام بمتطلبات الرعاية القياسية."}, {"q": "Which is NOT one of the importance points of policy and procedure?", "o": ["Patient Safety & Quality Care", "Operational Efficiency", "Increasing ambiguity in critical moments", "Evidence-Based Practice"], "a": 2, "e": "السياسات بتقلل الغموض مش بتزوده."}, {"q": "High patient-to-nurse ratios and inadequate supplies are examples of:", "o": ["Human Resource Factors", "Organizational & Structural Factors", "Policy Characteristics", "Leadership and Support"], "a": 1, "e": "دي عوامل تنظيمية وهيكلية."}, {"q": "Shortage of nurses, limited experience, and lack of motivation are:", "o": ["Environmental Factors", "Human Resource Factors", "Components of policy", "Workplace examples"], "a": 1, "e": "دي عوامل الموارد البشرية."}, {"q": "Inadequate training in new documentation guidelines leads to:", "o": ["Better adherence", "Poor adherence", "Higher quality care", "Legal protection"], "a": 1, "e": "نقص التدريب بيؤدي لالتزام ضعيف، وده عامل المعرفة والكفاءة."}, {"q": "Which component defines who the policy applies to?", "o": ["Scope", "Title", "References", "Consequences"], "a": 0, "e": "النطاق Scope بيحدد السياسة بتتطبق على مين."}, {"q": "The core rules, standards, or principles of a policy are found in the:", "o": ["Effective Date", "Policy Statement", "Definitions", "Scope"], "a": 1, "e": "بيان السياسة Policy Statement هو قلب السياسة."}, {"q": "Consequences of Non-Compliance means:", "o": ["The purpose of the policy", "Penalties for violations", "Related documents", "Who the policy applies to"], "a": 1, "e": "عواقب عدم الالتزام هي العقوبات على المخالفات."}, {"q": "An effective policy should be:", "o": ["Ambiguous and long", "Clear and concise, in plain language", "Secret from staff", "Changed frequently"], "a": 1, "e": "السياسة الفعالة واضحة ومختصرة بلغة بسيطة."}, {"q": "\"Stable yet Flexible\" means the policy:", "o": ["Never changes at all", "Does not change frequently but allows updates", "Changes every week", "Has no rules"], "a": 1, "e": "ثابتة لكن تسمح بالتحديث عشان تفضل مناسبة."}, {"q": "Accessible and Communicated means policies must be:", "o": ["Known and understood by all affected parties", "Kept in a drawer", "Written in codes", "For managers only"], "a": 0, "e": "لازم تكون معروفة ومفهومة من كل الأطراف المتأثرة."}, {"q": "An effective procedure should clearly outline:", "o": ["Who does what, when, and how", "Only the goal", "Employee vacations", "Hospital budget"], "a": 0, "e": "المسؤوليات المحددة: مين يعمل إيه وامتى وإزاي."}, {"q": "Procedures should follow:", "o": ["A random order", "A logical, step-by-step format", "No format", "Only verbal orders"], "a": 1, "e": "الإجراءات منظمة ومرتبة خطوة بخطوة."}, {"q": "Use Active Voice in procedures means:", "o": ["Using vague language", "Using active, direct language to ensure clarity", "Speaking loudly", "Avoiding responsibilities"], "a": 1, "e": "لغة مباشرة وواضحة عشان الوضوح."}, {"q": "Which of the following is a common workplace policy example?", "o": ["Whistleblower Policy", "Kardex Policy", "Shift Report Policy", "Handoff Policy"], "a": 0, "e": "سياسة حماية المبلّغين من الأمثلة المذكورة في المحاضرة."}, {"q": "The Whistleblower Policy protects employees who:", "o": ["Take vacations", "Report unethical behavior", "Work remotely", "Submit expenses"], "a": 1, "e": "بتحمي الموظفين اللي بيبلّغوا عن سلوك غير أخلاقي."}, {"q": "Resistance to change and negative attitudes are:", "o": ["Organizational Barriers", "Individual / Behavioral Barriers", "Environmental Factors", "Policy components"], "a": 1, "e": "دي معوقات فردية وسلوكية."}, {"q": "Unclear, overly complicated, or inaccessible protocols are:", "o": ["Administrative & System Barriers", "Human Resource Factors", "Effective characteristics", "Workplace examples"], "a": 0, "e": "دي معوقات إدارية ونظامية."}, {"q": "Excessive workload and lack of time to review new policies are:", "o": ["Environmental Factors", "Definitions", "Importance points", "Components"], "a": 0, "e": "دي عوامل بيئية من معوقات التطبيق."}, {"q": "True or False: Policies and procedures act as a resource for training and accountability.", "o": ["True", "False"], "a": 0, "e": "صح، السياسة والإجراء مرجع أساسي للتدريب والمحاسبة."}, {"q": "True or False: Effective policies should be focused on methods rather than outcomes.", "o": ["True", "False"], "a": 1, "e": "غلط، السياسات الفعالة مركزة على النتائج مش بس الطرق."}, {"q": "True or False: Lack of institutional support is an organizational barrier.", "o": ["True", "False"], "a": 0, "e": "صح، غياب الدعم المؤسسي معوق تنظيمي."}, {"q": "True or False: Procedures need to be evidence-based, clearly written, and regularly updated to be effective.", "o": ["True", "False"], "a": 0, "e": "صح، دي خصائص السياسة المؤثرة في فعاليتها."}];
+let score=0,answered=0;
+const quiz=document.getElementById('quiz');
+QS.forEach((item,i)=>{
+ const div=document.createElement('div');div.className='q';
+ div.innerHTML='<h3>'+(i+1)+'. '+item.q+'</h3>';
+ item.o.forEach((opt,j)=>{
+  const b=document.createElement('button');b.className='opt';b.textContent=opt;
+  b.onclick=()=>{
+   [...div.querySelectorAll('.opt')].forEach(x=>x.disabled=true);
+   div.querySelectorAll('.opt')[item.a].classList.add('correct');
+   if(j===item.a){score++;}else{b.classList.add('wrong');}
+   answered++;
+   document.getElementById('score').textContent='النتيجة: '+score+' / '+QS.length+(answered===QS.length?' - خلصت الاختبار!':'');
+   div.querySelector('.exp').style.display='block';
+  };
+  div.appendChild(b);
+ });
+ const e=document.createElement('div');e.className='exp';e.textContent=item.e;div.appendChild(e);
+ quiz.appendChild(div);
+});
+</script></body></html>
