@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أسئلة البنك — Staffing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7f0;color:#141414;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+header{background:#141414;color:#faf7f0;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:30px}header h1 span{color:#f5a623}
+header p{margin:8px 0 0;color:#ddd;font-size:15px}
+.bar{position:sticky;top:0;background:#fff8ec;border-bottom:3px solid #f5a623;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:700;z-index:5}
+.bar button{background:#141414;color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h2{border-right:6px solid #f5a623;padding-right:10px;margin:32px 0 16px}
+.card{background:#fff;border:1px solid #e8e0cf;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.q{direction:ltr;text-align:left;font-size:17px;font-weight:600;line-height:1.55;margin-bottom:12px}
+.num{display:inline-block;background:#f5a623;color:#141414;border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;font-weight:800;margin-left:8px}
+.opts{direction:ltr;display:grid;gap:9px}
+.opt{text-align:left;background:#faf7f0;border:2px solid #e8e0cf;border-radius:10px;padding:11px 14px;cursor:pointer;font-size:15.5px;line-height:1.45}
+.opt:hover{border-color:#f5a623}
+.opt.correct{background:#e6f6e6;border-color:#2e9e4f;font-weight:700}
+.opt.wrong{background:#fde8e8;border-color:#d33;font-weight:700}
+.opt:disabled{cursor:default;color:#141414}
+.feedback{margin-top:11px;font-weight:800;display:none}
+.feedback.ok{color:#1d7a38}.feedback.no{color:#c0392b}
+</style></head><body>
+<header><h1>أسئلة البنك — <span>Staffing</span></h1>
+<p>من مذكرة Nursing Administration (صفحات 77–78، الإجابات صفحة 79) — الترتيب متغيّر عن المذكرة للتدريب</p>
+<p>13 سؤال اختياري + 3 صح/غلط = 16 سؤال — تصحيح فوري</p></header>
+<div class="bar"><span id="score">النتيجة: 0 / 0</span><span id="prog">جاوبت 0 من 16</span><button onclick="location.reload()">ابدأ من جديد</button></div>
+<main id="app"></main>
+<script>
+const DATA={"mcq": [{"type": "mcq", "orig": 3, "q": "What is the purpose of staffing in providing qualified employees in sufficient numbers?", "opts": ["To provide qualified employees in sufficient numbers.", "To reduce the number of employees.", "To eliminate job roles.", "To increase employee workload."], "ans": 0}, {"type": "mcq", "orig": 5, "q": "Staffing helps the organization by:", "opts": ["Ensuring employees work without guidance", "Maintaining qualified staff for each unit", "Reducing communication between departments", "Assigning jobs without considering skills"], "ans": 1}, {"type": "mcq", "orig": 4, "q": "How does staffing improve the quality of outputs?", "opts": ["By assigning random tasks", "By placing the right person in the right job", "By ignoring employee skills", "By extending working hours unnecessarily"], "ans": 1}, {"type": "mcq", "orig": 13, "q": "In case of understaffing nurse, the nurse manager uses:", "opts": ["Primary nursing", "Team nursing", "Functional nursing", "Case management"], "ans": 2}, {"type": "mcq", "orig": 6, "q": "Why is the philosophy and goals of an organization important in staffing?", "opts": ["To guarantee quality of care and proper staffing", "To reduce costs only", "To hire staff without considering roles", "To avoid training programs"], "ans": 0}, {"type": "mcq", "orig": 7, "q": "Which of the following is considered a client factor affecting staffing?", "opts": ["Educational and experience level of staff", "Type of patient admitted to hospital or healthcare agency", "Personal policies like sick leave", "Availability of supplies and equipment"], "ans": 1}, {"type": "mcq", "orig": 10, "q": "Which of the following describes a staffing pattern?", "opts": ["It determines the number of nursing personnel needed for future shifts", "It is the number and mix of personnel that should be on duty per each unit per shift per day", "It assigns staff to special projects outside their unit", "It establishes policies for staff leave and holidays 6 Questions"], "ans": 1}, {"type": "mcq", "orig": 12, "q": "If you have 1 dependent patient, 4 semi-dependent patients, and 3 independent patients, calculate the total sum of care hours needed.", "opts": ["40 hours", "44 hours", "46 hours", "42 hours"], "ans": 1}, {"type": "mcq", "orig": 9, "q": "Which of the following is an environmental factor affecting staffing?", "opts": ["Length of stay of patients", "Number of beds, availability of supplies and equipment, and budget", "Type of patient admitted", "Staff qualifications and experience"], "ans": 1}, {"type": "mcq", "orig": 8, "q": "Which of the following is part of personal factors affecting staffing?", "opts": ["Nurse-patient ratio required", "Market competition", "Job description, education, and experience of staff", "Type of care required for each patient category"], "ans": 2}, {"type": "mcq", "orig": 2, "q": "Staffing is described as a managerial function because it:", "opts": ["fills positions and keeps them filled", "controls patient diet", "manages hospital visitors", "schedules building maintenance"], "ans": 0}, {"type": "mcq", "orig": 11, "q": "Which of the following describes a staffing plan?", "opts": ["It shows the number and mix of personnel on current duty", "It determines the number of nursing personnel that must be present to deliver care on the nursing units", "It tracks staff education and experience levels", "It indicates the reporting structure among staff"], "ans": 1}, {"type": "mcq", "orig": 1, "q": "Staffing is a process used to:", "opts": ["determine and provide the acceptable number and mixture of personnel", "determine the patient diet", "provide equipment for units", "plan hospital events"], "ans": 0}], "tf": [{"type": "tf", "orig": 2, "q": "Clear organizational philosophy and goals help guarantee adequate staffing and quality care.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 1, "q": "Staffing does not affect the quality of work or output in nursing units.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 3, "q": "A staffing plan is only concerned with the number of staff currently on duty and not future needs.", "opts": ["True", "False"], "ans": 1}]};
+let answered=0,score=0;const TOTAL=16;
+function render(list,title){
+ const app=document.getElementById('app');
+ const h=document.createElement('h2');h.textContent=title;app.appendChild(h);
+ list.forEach((item,i)=>{
+  const card=document.createElement('div');card.className='card';
+  const q=document.createElement('div');q.className='q';
+  q.innerHTML='<span class="num">'+(i+1)+'</span> '+item.q.replace(/</g,'&lt;');
+  card.appendChild(q);
+  const opts=document.createElement('div');opts.className='opts';
+  const fb=document.createElement('div');fb.className='feedback';
+  item.opts.forEach((o,j)=>{
+   const b=document.createElement('button');b.className='opt';
+   b.textContent=(item.type==='mcq'?'abcd'[j]+'. ':'')+o;
+   b.onclick=()=>{
+    [...opts.children].forEach(x=>x.disabled=true);
+    opts.children[item.ans].classList.add('correct');
+    answered++;
+    if(j===item.ans){score++;fb.textContent='✅ صح! أحسنت';fb.className='feedback ok';}
+    else{b.classList.add('wrong');fb.textContent='❌ غلط — الإجابة الصحيحة مظللة بالأخضر';fb.className='feedback no';}
+    fb.style.display='block';
+    document.getElementById('score').textContent='النتيجة: '+score+' / '+answered;
+    document.getElementById('prog').textContent='جاوبت '+answered+' من '+TOTAL+(answered===TOTAL?' — خلصت! نتيجتك '+score+' من '+TOTAL:'');
+   };
+   opts.appendChild(b);
+  });
+  card.appendChild(opts);card.appendChild(fb);app.appendChild(card);
+ });
+}
+render(DATA.mcq,'أولًا: اختياري (Multiple Choice)');
+render(DATA.tf,'ثانيًا: صح / غلط (True / False)');
+</script></body></html>
