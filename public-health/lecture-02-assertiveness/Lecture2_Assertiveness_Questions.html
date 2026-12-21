@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assertiveness - أسئلة المحاضرة التانية</title>
+<style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#0a235a;margin:0;padding:16px;color:#222}
+.wrap{max-width:820px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+h1{color:#0a235a;text-align:center;margin:4px 0}.sub{text-align:center;color:#662d91;font-weight:bold}
+.q{border:2px solid #e3e8f5;border-radius:12px;padding:16px;margin:16px 0}
+.q h3{margin:0 0 10px;color:#0a235a;font-size:17px;direction:ltr;text-align:left}
+.opt{display:block;width:100%;text-align:left;direction:ltr;background:#f4f6fc;border:2px solid #d5ddef;border-radius:10px;padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px}
+.opt:hover{border-color:#662d91}.opt.correct{background:#d9f2d9;border-color:#2e9e2e}
+.opt.wrong{background:#fbdcdc;border-color:#c00000}.opt:disabled{cursor:default;opacity:.95}
+.exp{display:none;background:#fff8e1;border-right:5px solid #d4a020;padding:10px 14px;border-radius:8px;margin-top:10px}
+#score{position:sticky;top:10px;background:#662d91;color:#fff;text-align:center;font-weight:bold;font-size:19px;padding:12px;border-radius:12px;z-index:5}
+button.reset{display:block;margin:18px auto;background:#0a235a;color:#fff;border:0;padding:12px 28px;border-radius:10px;font-size:16px;cursor:pointer}
+</style></head><body><div class="wrap">
+<h1>Assertiveness</h1>
+<p class="sub">أسئلة المحاضرة التانية - إدارة صحة عامة</p>
+<div id="score">النتيجة: 0 / 20</div>
+<div id="quiz"></div>
+<button class="reset" onclick="location.reload()">إعادة الاختبار</button>
+</div>
+<script>
+const QS=[{"q": "Assertiveness is best defined as:", "o": ["Forcing ideas on others", "Expressing oneself openly and honestly without denying others' rights", "Avoiding all conflict", "Agreeing with everyone"], "a": 1, "e": "الحزم تعبير صريح وصادق من غير إنكار حقوق غيرك."}, {"q": "Being aggressive means:", "o": ["Expressing feelings calmly", "Listening to others", "Forcing ideas on others and intimidating them", "Saying no politely"], "a": 2, "e": "العدوانية فرض الرأي وتخويف الناس، عكس الحزم."}, {"q": "Which is a basic human right?", "o": ["The right to say \"No\"", "The right to control others", "The right to never make mistakes", "The right to be obeyed"], "a": 0, "e": "حقك تقول لا من الحقوق الأساسية الحداشر."}, {"q": "Assertive behavior helps the individual to:", "o": ["Decrease self-esteem", "Increase self-esteem", "Avoid relationships", "Ignore others' rights"], "a": 1, "e": "الحزم بيزود تقدير الذات وبيحسن العلاقات."}, {"q": "Which factor encourages assertiveness?", "o": ["Low self-confidence", "Negative frame of mind", "A work environment that encourages discussion", "Unclear values"], "a": 2, "e": "بيئة الشغل اللي بتشجع النقاش عامل مشجع للحزم."}, {"q": "A characteristic of assertion is:", "o": ["Using \"I\" statements in communication", "Never refusing requests", "Avoiding criticism", "Hiding feelings"], "a": 0, "e": "استخدام جمل أنا من خصائص الحزم."}, {"q": "Basic principles of assertiveness include:", "o": ["My rights are more important than others'", "Rejection of ideas is rejection of the person", "Individual rights are the same as other peoples' rights", "Never express different views"], "a": 2, "e": "حقوقك زي حقوق غيرك، ورفض الفكرة مش رفض الشخص."}, {"q": "Appropriate eye contact in assertive behavior is:", "o": ["Continuous staring", "No eye contact at all", "Intermittent eye contact", "Looking at the floor"], "a": 2, "e": "التواصل بالعين الصح متقطع، والتحديق المستمر عدواني."}, {"q": "Intimate distance in the United States is approximately:", "o": ["18 inches", "3 feet", "6 feet", "12 feet"], "a": 0, "e": "المسافة الحميمة حوالي ١٨ بوصة حسب المحاضرة."}, {"q": "An assertive voice tone should be:", "o": ["Screaming", "Whispering", "Loud and firm enough to be heard clearly", "Silent"], "a": 2, "e": "لا صريخ ولا همس: صوت حازم وواضح."}, {"q": "Assertive responses are most effective when they are:", "o": ["Delayed for a week", "Spontaneous and immediate", "Written only", "Avoided"], "a": 1, "e": "التوقيت: الرد الحازم أقوى لما يكون تلقائي وفوري."}, {"q": "Saying \"No\" assertively means:", "o": ["Refusing without any reason", "Refusing, giving a reason, and showing the other person was heard", "Shouting at the requester", "Agreeing then not doing it"], "a": 1, "e": "تقول لا مع السبب وتبين إنك سمعت اللي قدامك."}, {"q": "Asking favors assertively means:", "o": ["Waiting for permission to ask", "Stating the problem clearly and making a specific request", "Demanding everything requested", "Hinting indirectly"], "a": 1, "e": "تعرض المشكلة بوضوح وتعمل طلب محدد."}, {"q": "The broken record technique means:", "o": ["Repeating your point consistently", "Breaking equipment", "Changing your opinion each time", "Speaking very fast"], "a": 0, "e": "الأسطوانة المشروخة: تكرار نقطتك بثبات لحد ما توصل."}, {"q": "Fear of rejection is a barrier under:", "o": ["Social barriers", "Fear of consequences", "Lack of skills", "Negative past experiences"], "a": 1, "e": "الخوف من الرفض تحت مجموعة الخوف من العواقب."}, {"q": "Low self-esteem is which type of barrier?", "o": ["Psychological and emotional", "Social and cultural", "Lack of skills", "Fear of consequences"], "a": 0, "e": "تقدير الذات المنخفض عائق نفسي وعاطفي."}, {"q": "Believing assertiveness is an innate trait rather than a learnable skill is:", "o": ["Perfectionism", "Misinterpreting assertiveness", "Need for approval", "Guilt"], "a": 1, "e": "ده فهم غلط للحزم تحت نقص المهارات والمفاهيم الغلط."}, {"q": "Hierarchical structures are which type of barrier?", "o": ["Psychological", "Social and cultural", "Fear of consequences", "Lack of skills"], "a": 1, "e": "الهياكل الهرمية عوائق اجتماعية وثقافية."}, {"q": "True or False: Assertive behavior promotes self-esteem without diminishing the esteem of others.", "o": ["True", "False"], "a": 0, "e": "صح، دي من مقدمة المحاضرة."}, {"q": "True or False: People have the right to get everything they request.", "o": ["True", "False"], "a": 1, "e": "غلط: من حقك تطلب، مش من حقك تاخد كل اللي تطلبه."}];
+let score=0,answered=0;
+const quiz=document.getElementById('quiz');
+QS.forEach((item,i)=>{
+ const div=document.createElement('div');div.className='q';
+ div.innerHTML='<h3>'+(i+1)+'. '+item.q+'</h3>';
+ item.o.forEach((opt,j)=>{
+  const b=document.createElement('button');b.className='opt';b.textContent=opt;
+  b.onclick=()=>{
+   [...div.querySelectorAll('.opt')].forEach(x=>x.disabled=true);
+   div.querySelectorAll('.opt')[item.a].classList.add('correct');
+   if(j===item.a){score++;}else{b.classList.add('wrong');}
+   answered++;
+   document.getElementById('score').textContent='النتيجة: '+score+' / '+QS.length+(answered===QS.length?' - خلصت الاختبار!':'');
+   div.querySelector('.exp').style.display='block';
+  };
+  div.appendChild(b);
+ });
+ const e=document.createElement('div');e.className='exp';e.textContent=item.e;div.appendChild(e);
+ quiz.appendChild(div);
+});
+</script></body></html>
