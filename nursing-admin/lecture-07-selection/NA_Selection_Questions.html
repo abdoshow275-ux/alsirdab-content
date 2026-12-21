@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أسئلة البنك — Selection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7f0;color:#141414;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+header{background:#141414;color:#faf7f0;padding:28px 20px;text-align:center}
+header h1{margin:0;font-size:30px}header h1 span{color:#f5a623}
+header p{margin:8px 0 0;color:#ddd;font-size:15px}
+.bar{position:sticky;top:0;background:#fff8ec;border-bottom:3px solid #f5a623;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:700;z-index:5}
+.bar button{background:#141414;color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h2{border-right:6px solid #f5a623;padding-right:10px;margin:32px 0 16px}
+.card{background:#fff;border:1px solid #e8e0cf;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.q{direction:ltr;text-align:left;font-size:17px;font-weight:600;line-height:1.55;margin-bottom:12px}
+.num{display:inline-block;background:#f5a623;color:#141414;border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;font-weight:800;margin-left:8px}
+.opts{direction:ltr;display:grid;gap:9px}
+.opt{text-align:left;background:#faf7f0;border:2px solid #e8e0cf;border-radius:10px;padding:11px 14px;cursor:pointer;font-size:15.5px;line-height:1.45}
+.opt:hover{border-color:#f5a623}
+.opt.correct{background:#e6f6e6;border-color:#2e9e4f;font-weight:700}
+.opt.wrong{background:#fde8e8;border-color:#d33;font-weight:700}
+.opt:disabled{cursor:default;color:#141414}
+.feedback{margin-top:11px;font-weight:800;display:none}
+.feedback.ok{color:#1d7a38}.feedback.no{color:#c0392b}
+</style></head><body>
+<header><h1>أسئلة البنك — <span>Selection</span></h1>
+<p>من مذكرة Nursing Administration (صفحات 86–90، الإجابات صفحة 91) — الترتيب متغيّر عن المذكرة للتدريب</p>
+<p>30 سؤال اختياري + 15 صح/غلط = 45 سؤال — تصحيح فوري</p></header>
+<div class="bar"><span id="score">النتيجة: 0 / 0</span><span id="prog">جاوبت 0 من 45</span><button onclick="location.reload()">ابدأ من جديد</button></div>
+<main id="app"></main>
+<script>
+const DATA={"mcq": [{"type": "mcq", "orig": 14, "q": "Screening interview is mainly conducted to", "opts": ["train applicants", "select final candidates", "screen candidates based on qualifications and expectations", "offer jobs"], "ans": 2}, {"type": "mcq", "orig": 8, "q": "Selection criteria are used to", "opts": ["advertise jobs", "assess candidate suitability", "train employees", "promote workers"], "ans": 1}, {"type": "mcq", "orig": 26, "q": "Structured reference checks focus on", "opts": ["applicant hobbies", "past job performance", "personal opinions", "salary negotiation"], "ans": 1}, {"type": "mcq", "orig": 10, "q": "Which of the following is an example of essential criteria?", "opts": ["Hobbies", "Qualification", "Leisure activities", "Personal interests Questions 11–20"], "ans": 1}, {"type": "mcq", "orig": 15, "q": "The interview is considered critical because it", "opts": ["replaces tests", "is the only selection method", "helps assess knowledge, skills, and abilities", "eliminates reference checking"], "ans": 2}, {"type": "mcq", "orig": 21, "q": "One-to-one interview is", "opts": ["conducted by a group", "informal discussion", "face-to-face interaction", "conducted online only"], "ans": 2}, {"type": "mcq", "orig": 7, "q": "Reduced turnover and absenteeism occur because", "opts": ["employees are forced to attend", "employees are closely monitored", "right candidates are selected", "salaries are increased"], "ans": 2}, {"type": "mcq", "orig": 2, "q": "Selection mainly focuses on", "opts": ["job advertisement", "matching organizational needs with individual qualifications", "increasing the number of applicants", "employee motivation"], "ans": 1}, {"type": "mcq", "orig": 13, "q": "Which information is NOT usually included in an application form?", "opts": ["Work experience", "Educational background", "Personal hobbies", "Interview evaluation"], "ans": 3}, {"type": "mcq", "orig": 19, "q": "Stress interviews aim to assess", "opts": ["communication skills", "leadership ability", "ability to handle pressure", "technical knowledge"], "ans": 2}, {"type": "mcq", "orig": 5, "q": "Selecting the right candidate for the right job leads to", "opts": ["higher training cost", "low productivity", "job satisfaction and motivation", "employee dissatisfaction"], "ans": 2}, {"type": "mcq", "orig": 11, "q": "Desirable criteria mainly help to", "opts": ["eliminate unqualified candidates", "further reduce candidates for interview", "replace essential criteria", "advertise job vacancies"], "ans": 1}, {"type": "mcq", "orig": 16, "q": "One objective of interview is to", "opts": ["reject all candidates", "verify information from application forms", "reduce salary expectations", "finalize employment contracts"], "ans": 1}, {"type": "mcq", "orig": 20, "q": "Appraisal interviews are usually conducted to", "opts": ["recruit new employees", "discuss performance and remedial actions", "advertise jobs", "screen applicants Questions 21–30"], "ans": 1}, {"type": "mcq", "orig": 12, "q": "The application form is important because it is", "opts": ["informal", "legally defensible", "optional", "used after selection"], "ans": 1}, {"type": "mcq", "orig": 1, "q": "Selection is best defined as the process of", "opts": ["attracting candidates to apply for jobs", "choosing the most suitable candidate for a vacant position", "training new employees", "promoting existing employees"], "ans": 1}, {"type": "mcq", "orig": 28, "q": "One objective of physical examination is to", "opts": ["evaluate skills", "prevent communicable diseases", "increase turnover", "reduce productivity"], "ans": 1}, {"type": "mcq", "orig": 9, "q": "Essential selection criteria refer to", "opts": ["optional job requirements", "minimum job requirements", "additional qualifications", "interview preferences"], "ans": 1}, {"type": "mcq", "orig": 25, "q": "Reference checking helps in", "opts": ["replacing interviews", "obtaining additional information about applicants", "advertising vacancies", "increasing recruitment cost"], "ans": 1}, {"type": "mcq", "orig": 6, "q": "One importance of selection is reducing", "opts": ["employee loyalty", "cost of training and development", "organizational image", "job satisfaction"], "ans": 1}, {"type": "mcq", "orig": 27, "q": "Medical examination in selection is conducted to", "opts": ["increase cost", "confirm physical fitness for job", "replace interviews", "promote employees"], "ans": 1}, {"type": "mcq", "orig": 23, "q": "Sequential interviews involve", "opts": ["one interviewer only", "informal questioning", "multiple interviewers interviewing one after another", "group discussion"], "ans": 2}, {"type": "mcq", "orig": 4, "q": "Effective selection helps organizations mainly to", "opts": ["increase absenteeism", "reduce employee motivation", "meet organizational goals", "increase turnover"], "ans": 2}, {"type": "mcq", "orig": 24, "q": "One interviewing tip for applicants is to", "opts": ["arrive late", "chew gum", "maintain eye contact", "interrupt interviewer"], "ans": 2}, {"type": "mcq", "orig": 29, "q": "Making selection requires managers to", "opts": ["rely on personal preferences", "use different standards", "evaluate all candidates using same standards", "ignore established criteria"], "ans": 2}, {"type": "mcq", "orig": 3, "q": "The primary purpose of selection is to", "opts": ["reduce recruitment cost", "choose the most suitable candidate for the job", "advertise the organization", "conduct interviews"], "ans": 1}, {"type": "mcq", "orig": 30, "q": "Finalizing selection includes", "opts": ["delaying communication", "informing only selected candidates", "informing candidates in writing about benefits and salary", "ignoring rejected applicants Statements 1–10"], "ans": 2}, {"type": "mcq", "orig": 17, "q": "Structured interviews are characterized by", "opts": ["informal conversation", "same questions for all candidates", "open-ended discussion only", "lack of evaluation"], "ans": 1}, {"type": "mcq", "orig": 18, "q": "Unstructured interviews allow candidates to", "opts": ["answer fixed questions", "express ideas freely", "avoid interaction", "follow strict guidelines"], "ans": 1}, {"type": "mcq", "orig": 22, "q": "Group interviews mainly assess", "opts": ["technical knowledge", "individual creativity", "comfort in working with groups", "academic performance"], "ans": 2}], "tf": [{"type": "tf", "orig": 11, "q": "Reference checking is an unimportant step in selection.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 14, "q": "Candidates who accept job offers should confirm in writing", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 9, "q": "Unstructured interviews follow a fixed set of questions.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 4, "q": "Essential criteria are optional requirements.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 15, "q": "Selection criteria depend on which applicants are assessed to determine their relative merit for a specific job.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 1, "q": "Selection is the same as recruitment.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 8, "q": "Structured interviews ensure consistency and fairness.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 10, "q": "Stress interviews test a candidate's ability to handle pressure. selection Statements 11–15", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 7, "q": "Screening interview is the final step of selection.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 5, "q": "Desirable criteria are used to eliminate unqualified candidates initially.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 3, "q": "Job satisfaction increases when the right person is selected for the right job.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 12, "q": "Medical examination protects the organization from legal claims.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 2, "q": "Selection involves choosing the most suitable candidate for a job.", "opts": ["True", "False"], "ans": 0}, {"type": "tf", "orig": 13, "q": "Final selection should be based on personal judgments.", "opts": ["True", "False"], "ans": 1}, {"type": "tf", "orig": 6, "q": "Application forms are legally defensible documents.", "opts": ["True", "False"], "ans": 0}]};
+let answered=0,score=0;const TOTAL=45;
+function render(list,title){
+ const app=document.getElementById('app');
+ const h=document.createElement('h2');h.textContent=title;app.appendChild(h);
+ list.forEach((item,i)=>{
+  const card=document.createElement('div');card.className='card';
+  const q=document.createElement('div');q.className='q';
+  q.innerHTML='<span class="num">'+(i+1)+'</span> '+item.q.replace(/</g,'&lt;');
+  card.appendChild(q);
+  const opts=document.createElement('div');opts.className='opts';
+  const fb=document.createElement('div');fb.className='feedback';
+  item.opts.forEach((o,j)=>{
+   const b=document.createElement('button');b.className='opt';
+   b.textContent=(item.type==='mcq'?'abcd'[j]+'. ':'')+o;
+   b.onclick=()=>{
+    [...opts.children].forEach(x=>x.disabled=true);
+    opts.children[item.ans].classList.add('correct');
+    answered++;
+    if(j===item.ans){score++;fb.textContent='✅ صح! أحسنت';fb.className='feedback ok';}
+    else{b.classList.add('wrong');fb.textContent='❌ غلط — الإجابة الصحيحة مظللة بالأخضر';fb.className='feedback no';}
+    fb.style.display='block';
+    document.getElementById('score').textContent='النتيجة: '+score+' / '+answered;
+    document.getElementById('prog').textContent='جاوبت '+answered+' من '+TOTAL+(answered===TOTAL?' — خلصت! نتيجتك '+score+' من '+TOTAL:'');
+   };
+   opts.appendChild(b);
+  });
+  card.appendChild(opts);card.appendChild(fb);app.appendChild(card);
+ });
+}
+render(DATA.mcq,'أولًا: اختياري (Multiple Choice)');
+render(DATA.tf,'ثانيًا: صح / غلط (True / False)');
+</script></body></html>
