@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stress — أسئلة البنك</title>
+<style>body{font-family:system-ui,sans-serif;background:#faf7f0;color:#111;margin:0;padding:20px}
+.wrap{max-width:820px;margin:auto}h1{font-size:28px}.sub{color:#5f584e}
+.card{background:#fff;border:1px solid #e4dcca;border-radius:16px;padding:18px;margin:16px 0}
+.q{font-size:19px;font-weight:700;direction:ltr;text-align:left}
+button.opt{display:block;width:100%;text-align:left;direction:ltr;margin:8px 0;padding:12px 14px;
+border:2px solid #e4dcca;border-radius:12px;background:#fff;font-size:16px;cursor:pointer}
+button.opt.right{border-color:#1a7f37;background:#e6f4ea}
+button.opt.wrong{border-color:#c0392b;background:#fdecea}
+button.opt:disabled{cursor:default;opacity:.95}
+.exp{display:none;margin-top:10px;background:#fff8e6;border:1px solid #f0d48a;border-radius:12px;padding:12px}
+#score{position:sticky;top:0;background:#111;color:#fff;border-radius:12px;padding:12px 16px;font-weight:700}
+</style></head><body><div class="wrap">
+<h1>Stress — أسئلة من بنك المذكرة</h1>
+<p class="sub">6 أسئلة حقيقية من الامتحانات السابقة داخل المذكرة، في المقرر بس (Definition - Types - Causes - Sources)، بترتيب مختلف وتصحيح فوري. أسئلة الملغي (الأعراض وتقنيات الاسترخاء) مستبعدة.</p>
+<div id="score">النتيجة: 0 / 6 — اتجاوب 0</div>
+<div id="qs"></div></div>
+<script>
+const QS=[{"q": "Which of the following refers to stressors that are created by co-workers?", "o": ["Interpersonal demands", "Role conflict", "Task or role demands", "Environmental stressors"], "a": 0, "e": "Interpersonal demands هي الضغوط اللي بيخلقها زملاء الشغل، وهي من Organizational sources. (Final 1st Semester Exam Q19)"}, {"q": "The main harmful types of stress are acute, chronic, and episodic acute stress.", "o": ["True", "False"], "a": 0, "e": "صح: acute قصير، وchronic طويل، وepisodic acute قصير لكن متكرر. (Final Exam 2025/2026 Term 2, T/F 3)"}, {"q": "Physical stress primarily affects:", "o": ["The mind", "The body", "Relationships", "Financial status"], "a": 1, "e": "Physical stress بيأثر أساسًا على الجسم: ضغط دم مرتفع ومناعة أقل. (Final Exam 2025/2026 Term 2 Q40)"}, {"q": "Which of the following refers to a personal role at work which include the design of a personal job or working conditions", "o": ["Role demands", "Interpersonal demands", "Job specification", "Job description"], "a": 3, "e": "إجابة مفتاح البنك: Job description. ملحوظة: نص الكتاب بيعرّف Task or role demands بنفس الصياغة تقريبًا، فخلي بالك من التعارض ده. (Final 1st Semester Exam Q18)"}, {"q": "Positive stress can be known as:", "o": ["Eustress", "Distress", "Acute stress", "Physical stress"], "a": 0, "e": "Positive stress اسمه eustress: ممتع ومحفز وبيدي طاقة. (Final Exam 2025/2026 Term 2 Q38)"}, {"q": "Which type of stress is a short-term reaction to a new challenge and challenging situation:", "o": ["Chronic stress", "Acute stress", "Positive stress", "Cognitive stress"], "a": 1, "e": "Acute stress رد فعل سريع وقصير المدة على موقف جديد وصعب. (Final Exam 2025/2026 Term 2 Q39)"}];
+let answered=0,correct=0;
+const box=document.getElementById('qs');
+QS.forEach((item,i)=>{
+ const card=document.createElement('div');card.className='card';
+ const q=document.createElement('div');q.className='q';q.textContent=(i+1)+'. '+item.q;card.appendChild(q);
+ const exp=document.createElement('div');exp.className='exp';exp.textContent=item.e;
+ item.o.forEach((opt,j)=>{
+  const b=document.createElement('button');b.className='opt';b.textContent=String.fromCharCode(97+j)+'. '+opt;
+  b.onclick=()=>{
+   card.querySelectorAll('button.opt').forEach((x,k)=>{x.disabled=true;if(k===item.a)x.classList.add('right');});
+   if(j!==item.a)b.classList.add('wrong');else correct++;
+   answered++;exp.style.display='block';
+   document.getElementById('score').textContent='النتيجة: '+correct+' / '+QS.length+' — اتجاوب '+answered;
+  };
+  card.appendChild(b);
+ });
+ card.appendChild(exp);box.appendChild(card);
+});
+</script></body></html>
