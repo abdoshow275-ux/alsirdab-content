@@ -1,48 +1,55 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Conflict — أسئلة البنك</title>
-<style>body{font-family:system-ui,sans-serif;background:#faf7f0;color:#111;margin:0;padding:20px}
-.wrap{max-width:820px;margin:auto}h1{font-size:28px}.sub{color:#5f584e}
-.bar{height:12px;background:#ebe4d4;border-radius:99px;overflow:hidden;margin:14px 0}
-.fill{height:100%;background:#d9900a;width:0;transition:width .4s}
-.card{background:#fff;border:1px solid #e4dcca;border-radius:18px;padding:20px;margin:16px 0}
-.q{font-size:19px;font-weight:700;direction:ltr;text-align:left}
-.tag{color:#d9900a;font-weight:800;font-size:13px}
-button.opt{display:block;width:100%;text-align:left;direction:ltr;margin:10px 0;padding:13px 16px;
-border:2px solid #e4dcca;border-radius:14px;background:#fff;font-size:16px;cursor:pointer}
-button.opt:disabled{cursor:default;opacity:.95}
-.ok{border-color:#1a8a4a!important;background:#e9f7ee!important}
-.bad{border-color:#c0392b!important;background:#fdeeee!important}
-.exp{display:none;margin-top:12px;padding:12px;border-radius:12px;background:#faf7f0;line-height:1.9}
-.score{font-size:20px;font-weight:900}</style></head><body><div class="wrap">
-<h1>Conflict — الصراع</h1>
-<p class="sub">أسئلة بنك المذكرة بترتيب مختلف · الملغي مستبعد · تصحيح فوري · <span id="count"></span></p>
-<div class="bar"><div class="fill" id="fill"></div></div>
-<p class="score" id="score"></p><div id="app"></div>
-<button onclick="location.reload()" style="padding:12px 26px;border-radius:99px;border:0;background:#111;color:#fff;font-weight:800">إعادة المحاولة</button>
-</div><script>
-const QS=[{"tag": "T/F", "q": "Compromising strategy aims to partially satisfy both sides.", "o": ["True", "False"], "a": 0, "e": "صح: الحل الوسط بيخلي الطرفين راضيين جزئيًا على الأقل. (الاستراتيجيات مقررة مؤقتًا)"}, {"tag": "MCQ", "q": "Task interdependence can cause conflict because:", "o": ["Groups do not need to cooperate", "One group's performance affects another group's goals", "Tasks are always independent", "Employees work alone"], "a": 1, "e": "اعتماد المهام: أداء مجموعة بيأثر على أهداف مجموعة تانية، زي الأطباء والتمريض."}, {"tag": "T/F", "q": "Conflict can be transformed into cooperation if handled properly.", "o": ["True", "False"], "a": 0, "e": "صح: الصراع يتحول لتعاون لما الأفراد يبقوا واعيين ويغيروا تفكيرهم وتواصلهم."}, {"tag": "MCQ", "q": "Time pressure may lead to conflict when:", "o": ["Deadlines are realistic", "Employees feel they have enough time", "Employees think managers' expectations are unrealistic", "Tasks are unimportant"], "a": 2, "e": "ضغط الوقت يسبب صراع لما الموظفين يحسوا إن توقعات المدير غير واقعية."}, {"tag": "MCQ", "q": "Personality conflicts occur when:", "o": ["Individuals have identical work styles", "Individuals have incompatible personalities", "Managers ignore employees", "Work is routine"], "a": 1, "e": "الشخصيات غير المتوافقة المضطرة تشتغل مع بعض، زي المهتم بالجودة ضد المهتم بالكمية."}, {"tag": "T/F", "q": "Conflict is always harmful and should be avoided.", "o": ["True", "False"], "a": 1, "e": "غلط: الصراع مش شر ومش خطير بالضرورة، ممكن يكون مبدع لو اتدار كويس."}, {"tag": "T/F", "q": "Lack of resources is a common cause of conflict in nursing.", "o": ["True", "False"], "a": 0, "e": "صح: التنافس على الموارد المحدودة سبب شائع، زي نقص المعدات أو الطاقم."}, {"tag": "T/F", "q": "Obliging strategy focuses on accommodating others even at personal cost.", "o": ["True", "False"], "a": 0, "e": "صح: الإرضاء استيعاب أفكار غيرك حتى على حساب نفسك. (الاستراتيجيات مقررة مؤقتًا)"}, {"tag": "MCQ", "q": "Differences in attitudes can cause conflict based on:", "o": ["Uniformity of thought", "Race, religion, nationality, age, politics, ethics, values", "Standardized procedures", "Clear guidelines"], "a": 1, "e": "اختلاف الاتجاهات بيتأثر بالعرق والدين والجنسية والسن والسياسة والأخلاقيات والقيم."}, {"tag": "MCQ", "q": "Collaborating as a conflict resolution strategy:", "o": ["Ignores others' ideas", "Incorporates others' ideas and increases group satisfaction", "Focuses on individual gain", "Shelves valid opinions"], "a": 1, "e": "التعاون بيدمج أفكار الكل وبيزود قبول المجموعة ورضاها. (جزء الاستراتيجيات مقرر مؤقتًا)"}, {"tag": "T/F", "q": "Avoiding conflict always leads to positive outcomes.", "o": ["True", "False"], "a": 1, "e": "غلط: التجنب بيسيب أفكار مش مدروسة تمشي وممكن يضر على المدى الطويل. (الاستراتيجيات مقررة مؤقتًا)"}, {"tag": "MCQ", "q": "Effects of conflict may include:", "o": ["Increased cooperation automatically", "Dividing people, reducing productivity, absenteeism", "Always positive outcomes", "Ignoring emotions"], "a": 1, "e": "من آثار الصراع: تقسيم الناس، وانخفاض الإنتاجية، والغياب ودوران الموظفين."}, {"tag": "MCQ", "q": "Conflict can be:", "o": ["Always negative", "Always dysfunctional", "Positive or negative, functional or dysfunctional", "Avoidable only with strict supervision"], "a": 2, "e": "التعريف الثاني: الصراع عملية ديناميكية ممكن تكون إيجابية أو سلبية، وظيفية أو مختلة."}, {"tag": "MCQ", "q": "Competing as a conflict resolution strategy is characterized by:", "o": ["People-pleasing", "Avoiding conflict", "Overly assertive behavior focused on \"winning\"", "Collaboration"], "a": 2, "e": "التنافس: حزم زائد وهوس بكسب الجدال على حساب أفضل حل. (جزء الاستراتيجيات مقرر مؤقتًا)"}, {"tag": "MCQ", "q": "Conflict is considered natural because:", "o": ["It is a rare occurrence", "It occurs when two or more differences are present", "It only happens with inexperienced staff", "It is always caused by patients"], "a": 1, "e": "طبيعة الصراع: بيحصل بشكل طبيعي لما يكون فيه اختلافين أو أكثر في وجهات النظر أو القيم أو الأهداف."}, {"tag": "T/F", "q": "Personality differences can lead to conflicts in the workplace.", "o": ["True", "False"], "a": 0, "e": "صح: الشخصيات غير المتوافقة في فريق واحد من أسباب الصراع."}, {"tag": "MCQ", "q": "Operational or staffing changes may cause conflict because:", "o": ["They are predictable", "Employees resist change", "They improve workflow", "Conflict is unrelated to change"], "a": 1, "e": "التغييرات التشغيلية أو في الطاقم بتقابل مقاومة التغيير، والمقاومة بتولد صراع."}, {"tag": "MCQ", "q": "Individual or group conflicts of interest occur when:", "o": ["Groups have consistent objectives", "Perceived objectives appear inconsistent", "Employees work independently", "Everyone agrees"], "a": 1, "e": "تعارض المصالح بيحصل لما الأهداف المدركة للمجموعات تبان غير متسقة مع بعضها."}, {"tag": "MCQ", "q": "Conflict in nursing can be defined as:", "o": ["A mistake by one individual", "Internal or external discord due to differences in ideas, values, or beliefs", "Only arguments between nurses", "Strict adherence to hospital rules"], "a": 1, "e": "التعريف الأول في الكتاب: خلاف داخلي أو خارجي ناتج عن اختلاف في الأفكار أو القيم أو المعتقدات."}, {"tag": "MCQ", "q": "Which of the following is a common cause of conflict?", "o": ["Excessive teamwork", "Competition for resources", "Standardized procedures", "Following clinical guidelines"], "a": 1, "e": "التنافس على الموارد هو السبب الأول من الأسباب الشائعة العشرة."}, {"tag": "T/F", "q": "Time pressure is not a cause of conflict.", "o": ["True", "False"], "a": 0, "e": "تنبيه: إجابة البنك الرسمية True، لكن الكتاب بيقول إن ضغط الوقت سبب شائع للصراع، فالعبارة نفسها غلط علميًا وراجعها مع المحاضرة."}];
-let answered=0,correct=0;
-document.getElementById('count').textContent=QS.length+' سؤال';
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conflict — أسئلة البنك الجديد</title>
+<style>
+body{font-family:'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;background:#faf6ee;margin:0;padding:16px;color:#111}
+.wrap{max-width:860px;margin:auto}
+.head{background:#111;color:#fff;border-radius:18px;padding:26px;text-align:center}
+.head h1{margin:0;font-size:32px;letter-spacing:1px}
+.badge{display:inline-block;background:#e8a317;color:#111;font-weight:bold;border-radius:999px;padding:4px 18px;margin-top:10px}
+.score{position:sticky;top:10px;background:#fff;border:2px solid #e8a317;border-radius:14px;padding:12px;text-align:center;font-weight:bold;margin:16px 0;z-index:5}
+.bar{height:10px;background:#f0e4c8;border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;background:#e8a317;transition:width .3s}
+.q{background:#fff;border:2px solid #e5d7bf;border-radius:16px;padding:20px;margin:16px 0}
+.q h3{margin:0 0 14px;font-size:18px;line-height:1.6;direction:ltr;text-align:left}
+.q .tag{color:#8a6d1f;font-weight:bold;font-size:14px}
+.opt{display:block;width:100%;text-align:left;direction:ltr;background:#fffbf2;border:2px solid #e5d7bf;border-radius:12px;padding:12px 16px;margin:8px 0;font-size:16px;cursor:pointer;font-family:inherit}
+.opt:hover{border-color:#e8a317}.opt.right{background:#e2f5e4;border-color:#2e9e4f}.opt.wrong{background:#fde3e3;border-color:#d33}
+.opt:disabled{cursor:default;opacity:.95}
+.exp{display:none;margin-top:12px;background:#fff7e0;border-right:5px solid #e8a317;border-radius:10px;padding:12px 16px;line-height:1.8}
+.show{display:block}
+</style></head><body><div class="wrap">
+<div class="head"><h1>CONFLICT</h1>
+<div>أسئلة البنك الجديد — Conflict</div>
+<span class="badge">14 اختيار من متعدد + 7 صح وغلط — بترتيب مختلف عن البنك</span></div>
+<div class="score" id="score">النتيجة: 0 / 21 — جاوبت 0 من 21<div class="bar"><i id="barfill"></i></div></div>
+<div id="app"></div>
+</div>
+<script>
+const DATA=[{"q": "A nurse notices repeated disagreements with a coworker about medication administration but chooses to ignore the issue and avoids discussing it. This is an example of:", "opts": ["Compromising", "Collaborating", "Avoiding", "Obliging"], "ans": 2, "exp": "تجاهل الخلاف وتجنب مناقشته ده Avoiding.", "type": "MCQ"}, {"q": "A nurse disagrees with a colleague’s care plan but agrees to follow the colleague’s approach to avoid tension and keep harmony within the team. This strategy represents:", "opts": ["Avoiding", "Obliging", "Competing", "Collaborating"], "ans": 1, "exp": "التنازل عن رأيك للحفاظ على الانسجام ده Obliging.", "type": "MCQ"}, {"q": "Katherine tells one of the staff, “I don’t have time to discuss the matter with you now. See me in my office later” when the latter asks if they can talk about an issue. Which of the following conflict resolution strategies did she use?", "opts": ["Smoothing", "Compromise", "Avoidance", "Restriction"], "ans": 2, "exp": "تأجيل الكلام وتجنب المواجهة ده Avoidance.", "type": "MCQ"}, {"q": "Conflict is considered natural because:", "opts": ["It is a rare occurrence", "It occurs when two or more differences are present", "It only happens with inexperienced staff", "It is always caused by patients"], "ans": 1, "exp": "طبيعة الصراع: بيحصل بشكل طبيعي لما يكون فيه اختلافين أو أكثر في وجهات النظر أو القيم أو الأهداف.", "type": "MCQ"}, {"q": "Time pressure may lead to conflict when:", "opts": ["Deadlines are realistic", "Employees feel they have enough time", "Employees think managers' expectations are unrealistic", "Tasks are unimportant"], "ans": 2, "exp": "ضغط الوقت يسبب صراع لما الموظفين يحسوا إن توقعات المدير غير واقعية.", "type": "MCQ"}, {"q": "Conflict is always harmful and should be avoided.", "opts": ["True", "False"], "ans": 1, "exp": "غلط: الصراع مش شر ومش خطير بالضرورة، ممكن يكون مبدع لو اتدار كويس.", "type": "TF"}, {"q": "Which of the following is a common cause of conflict?", "opts": ["Excessive teamwork", "Competition for resources", "Standardized procedures", "Following clinical guidelines"], "ans": 1, "exp": "التنافس على الموارد هو السبب الأول من الأسباب الشائعة العشرة.", "type": "MCQ"}, {"q": "Collaborating as a conflict resolution strategy:", "opts": ["Ignores others' ideas", "Incorporates others' ideas and increases group satisfaction", "Focuses on individual gain", "Shelves valid opinions"], "ans": 1, "exp": "التعاون بيدمج أفكار الكل وبيزود قبول المجموعة ورضاها. (جزء الاستراتيجيات مقرر مؤقتًا)", "type": "MCQ"}, {"q": "Lack of resources is a common cause of conflict in nursing.", "opts": ["True", "False"], "ans": 0, "exp": "صح: التنافس على الموارد المحدودة سبب شائع، زي نقص المعدات أو الطاقم.", "type": "TF"}, {"q": "Task interdependence can cause conflict because:", "opts": ["Groups do not need to cooperate", "One group's performance affects another group's goals", "Tasks are always independent", "Employees work alone"], "ans": 1, "exp": "اعتماد المهام: أداء مجموعة بيأثر على أهداف مجموعة تانية، زي الأطباء والتمريض.", "type": "MCQ"}, {"q": "Conflict can be:", "opts": ["Always negative", "Always dysfunctional", "Positive or negative, functional or dysfunctional", "Avoidable only with strict supervision"], "ans": 2, "exp": "التعريف الثاني: الصراع عملية ديناميكية ممكن تكون إيجابية أو سلبية، وظيفية أو مختلة.", "type": "MCQ"}, {"q": "Conflict can be transformed into cooperation if handled properly.", "opts": ["True", "False"], "ans": 0, "exp": "صح: الصراع يتحول لتعاون لما الأفراد يبقوا واعيين ويغيروا تفكيرهم وتواصلهم.", "type": "TF"}, {"q": "Two nurses disagree about shift scheduling. After discussion, each nurse gives up part of her preference so that a middle-ground solution is reached. Which strategy is used?", "opts": ["Collaborating", "Competing", "Compromising", "Avoiding"], "ans": 2, "exp": "كل طرف يتنازل عن جزء للوصول لحل وسط ده Compromising.", "type": "MCQ"}, {"q": "Conflict in nursing can be defined as:", "opts": ["A mistake by one individual", "Internal or external discord due to differences in ideas, values, or beliefs", "Only arguments between nurses", "Strict adherence to hospital rules"], "ans": 1, "exp": "التعريف الأول في الكتاب: خلاف داخلي أو خارجي ناتج عن اختلاف في الأفكار أو القيم أو المعتقدات.", "type": "MCQ"}, {"q": "Time pressure is not a cause of conflict.", "opts": ["True", "False"], "ans": 1, "exp": "تنبيه: إجابة البنك الرسمية True، لكن الكتاب بيقول إن ضغط الوقت سبب شائع للصراع، فالعبارة نفسها غلط علميًا وراجعها مع المحاضرة.", "type": "TF"}, {"q": "Avoiding conflict always leads to positive outcomes.", "opts": ["True", "False"], "ans": 1, "exp": "غلط: التجنب بيسيب أفكار مش مدروسة تمشي وممكن يضر على المدى الطويل. (الاستراتيجيات مقررة مؤقتًا)", "type": "TF"}, {"q": "Compromising strategy aims to partially satisfy both sides.", "opts": ["True", "False"], "ans": 0, "exp": "صح: الحل الوسط بيخلي الطرفين راضيين جزئيًا على الأقل. (الاستراتيجيات مقررة مؤقتًا)", "type": "TF"}, {"q": "Differences in attitudes can cause conflict based on:", "opts": ["Uniformity of thought", "Race, religion, nationality, age, politics, ethics, values", "Standardized procedures", "Clear guidelines"], "ans": 1, "exp": "اختلاف الاتجاهات بيتأثر بالعرق والدين والجنسية والسن والسياسة والأخلاقيات والقيم.", "type": "MCQ"}, {"q": "Nurses from different shifts discuss a conflict about patient handover. Each nurse shares ideas, and together they create a new handover method that reflects everyone’s input. This approach is:", "opts": ["Compromising", "Collaborating", "Obliging", "Competing"], "ans": 1, "exp": "حل جديد بيدمج أفكار الطرفين ده Collaborating.", "type": "MCQ"}, {"q": "As a young manager, she knows that conflict occurs in any organization. Which of the following statements regarding conflict is NOT true?", "opts": ["Can be destructive if the level is too high", "Is not beneficial; hence it should be prevented at all times", "May result in poor performance", "May create leaders"], "ans": 1, "exp": "العبارة الغلط إن الصراع مش مفيد ولازم يتمنع دايمًا؛ الصراع ممكن يكون مفيد لو اتدار صح.", "type": "MCQ"}, {"q": "Obliging strategy focuses on accommodating others even at personal cost.", "opts": ["True", "False"], "ans": 0, "exp": "صح: الإرضاء استيعاب أفكار غيرك حتى على حساب نفسك. (الاستراتيجيات مقررة مؤقتًا)", "type": "TF"}];
+let score=0,answered=0;
 const app=document.getElementById('app');
-QS.forEach((item,i)=>{
- const card=document.createElement('div');card.className='card';
- card.innerHTML='<div class="tag">'+item.tag+' · '+(i+1)+'</div><div class="q">'+item.q+'</div>';
- const exp=document.createElement('div');exp.className='exp';
- item.o.forEach((opt,j)=>{
-  const b=document.createElement('button');b.className='opt';b.textContent=String.fromCharCode(97+j)+'. '+opt;
-  b.onclick=()=>{
-   [...card.querySelectorAll('button.opt')].forEach(x=>x.disabled=true);
-   card.querySelectorAll('button.opt')[item.a].classList.add('ok');
-   if(j===item.a){correct++;}else{b.classList.add('bad');}
-   answered++;
-   exp.style.display='block';
-   exp.innerHTML=(j===item.a?'✅ صح! ':'❌ غلط. الإجابة الصحيحة: <b dir="ltr">'+item.o[item.a]+'</b><br>')+item.e;
-   document.getElementById('fill').style.width=(answered/QS.length*100)+'%';
-   document.getElementById('score').textContent='النتيجة: '+correct+' / '+answered+(answered===QS.length?' — خلصت! 🎉':'');
-  };
-  card.appendChild(b);
- });
- card.appendChild(exp);app.appendChild(card);
+DATA.forEach((q,qi)=>{
+  const card=document.createElement('div');card.className='q';
+  const h=document.createElement('h3');
+  h.innerHTML='<span class="tag">'+(qi+1)+' · '+(q.type==='TF'?'صح / غلط':'اختيار من متعدد')+'</span><br>';
+  h.appendChild(document.createTextNode(q.q));card.appendChild(h);
+  const exp=document.createElement('div');exp.className='exp';
+  q.opts.forEach((o,oi)=>{
+    const b=document.createElement('button');b.className='opt';b.textContent='ABCD'[oi]+'. '+o;
+    b.onclick=()=>{
+      card.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+      card.querySelectorAll('.opt')[q.ans].classList.add('right');
+      if(oi===q.ans)score++;else b.classList.add('wrong');
+      answered++;
+      exp.textContent=(oi===q.ans?'صح ✓ ':'غلط ✗ الإجابة الصح: '+'ABCD'[q.ans]+'. ')+q.exp;
+      exp.classList.add('show');
+      document.getElementById('score').firstChild.textContent='النتيجة: '+score+' / '+DATA.length+' — جاوبت '+answered+' من '+DATA.length;
+      document.getElementById('barfill').style.width=(answered/DATA.length*100)+'%';
+    };
+    card.appendChild(b);
+  });
+  card.appendChild(exp);app.appendChild(card);
 });
 </script></body></html>
