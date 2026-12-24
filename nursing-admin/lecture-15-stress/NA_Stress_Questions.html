@@ -17,17 +17,19 @@ body{font-family:'Noto Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;backgroun
 .opt{display:block;width:100%;text-align:left;direction:ltr;background:#fffbf2;border:2px solid #e5d7bf;border-radius:12px;padding:12px 16px;margin:8px 0;font-size:16px;cursor:pointer;font-family:inherit}
 .opt:hover{border-color:#e8a317}.opt.right{background:#e2f5e4;border-color:#2e9e4f}.opt.wrong{background:#fde3e3;border-color:#d33}
 .opt:disabled{cursor:default;opacity:.95}
+.exp-en{display:block;direction:ltr;text-align:left}
+.exp-ar{display:block;direction:rtl;text-align:right;font-size:.82em;line-height:1.7;margin-top:4px;opacity:.88}
 .exp{display:none;margin-top:12px;background:#fff7e0;border-right:5px solid #e8a317;border-radius:10px;padding:12px 16px;line-height:1.8}
 .show{display:block}
 </style></head><body><div class="wrap">
 <div class="head"><h1>STRESS MANAGEMENT</h1>
 <div>أسئلة البنك الجديد — Stress Management</div>
 <span class="badge">3 اختيار من متعدد + 1 صح وغلط — بترتيب مختلف عن البنك</span></div>
-<div class="score" id="score">النتيجة: 0 / 4 — جاوبت 0 من 4<div class="bar"><i id="barfill"></i></div></div>
+<div class="score" id="score">النتيجة: 0 / 7 — جاوبت 0 من 7<div class="bar"><i id="barfill"></i></div></div>
 <div id="app"></div>
 </div>
 <script>
-const DATA=[{"q": "The main harmful types of stress are acute, chronic, and episodic acute stress.", "opts": ["True", "False"], "ans": 0, "exp": "صح: acute قصير، وchronic طويل، وepisodic acute قصير لكن متكرر. (Final Exam 2025/2026 Term 2, T/F 3)", "type": "TF"}, {"q": "Which type of stress is a short-term reaction to a new challenge and challenging situation:", "opts": ["Chronic stress", "Acute stress", "Positive stress", "Cognitive stress"], "ans": 1, "exp": "Acute stress رد فعل سريع وقصير المدة على موقف جديد وصعب. (Final Exam 2025/2026 Term 2 Q39)", "type": "MCQ"}, {"q": "Positive stress can be known as:", "opts": ["Eustress", "Distress", "Acute stress", "Physical stress"], "ans": 0, "exp": "Positive stress اسمه eustress: ممتع ومحفز وبيدي طاقة. (Final Exam 2025/2026 Term 2 Q38)", "type": "MCQ"}, {"q": "Physical stress primarily affects:", "opts": ["The mind", "The body", "Relationships", "Financial status"], "ans": 1, "exp": "Physical stress بيأثر أساسًا على الجسم: ضغط دم مرتفع ومناعة أقل. (Final Exam 2025/2026 Term 2 Q40)", "type": "MCQ"}];
+const DATA=[{"q": "The main harmful types of stress are acute, chronic, and episodic acute stress.", "opts": ["True", "False"], "ans": 0, "exp": "True: acute is short, chronic is long, and episodic acute is short but repeated. (Final Exam 2025/2026 Term 2, T/F 3)\n@@AR@@\nصح: acute قصير، وchronic طويل، وepisodic acute قصير لكن متكرر. (Final Exam 2025/2026 Term 2, T/F 3)", "type": "TF"}, {"q": "Which type of stress is a short-term reaction to a new challenge and challenging situation:", "opts": ["Chronic stress", "Acute stress", "Positive stress", "Cognitive stress"], "ans": 1, "exp": "Acute stress is a quick, short-term reaction to a new and challenging situation. (Final Exam 2025/2026 Term 2 Q39)\n@@AR@@\nAcute stress رد فعل سريع وقصير المدة على موقف جديد وصعب. (Final Exam 2025/2026 Term 2 Q39)", "type": "MCQ"}, {"q": "Positive stress can be known as:", "opts": ["Eustress", "Distress", "Acute stress", "Physical stress"], "ans": 0, "exp": "Positive stress is called eustress: enjoyable, motivating, and energizing. (Final Exam 2025/2026 Term 2 Q38)\n@@AR@@\nPositive stress اسمه eustress: ممتع ومحفز وبيدي طاقة. (Final Exam 2025/2026 Term 2 Q38)", "type": "MCQ"}, {"q": "Physical stress primarily affects:", "opts": ["The mind", "The body", "Relationships", "Financial status"], "ans": 1, "exp": "Physical stress mainly affects the body: high blood pressure and lower immunity. (Final Exam 2025/2026 Term 2 Q40)\n@@AR@@\nPhysical stress بيأثر أساسًا على الجسم: ضغط دم مرتفع ومناعة أقل. (Final Exam 2025/2026 Term 2 Q40)", "type": "MCQ"}, {"q": "A nurse feels motivated and focused before a challenging but achievable presentation. This positive stress is:", "opts": ["Distress", "Eustress", "Burnout", "Chronic stress"], "ans": 1, "exp": "Positive, motivating stress is Eustress.\n@@AR@@\nالضغط الإيجابي المحفز هو Eustress."}, {"q": "A nurse develops headache and anxiety immediately after a sudden emergency alarm. This reaction is mainly:", "opts": ["Acute stress", "Chronic stress", "Eustress only", "No stress"], "ans": 0, "exp": "An immediate response to a sudden event is acute stress.\n@@AR@@\nاستجابة فورية لحدث مفاجئ ضغط حاد."}, {"q": "Heavy workload, staff shortage, and unclear roles are examples of:", "opts": ["Sources of stress", "Types of eustress", "Stress outcomes only", "Coping strategies"], "ans": 0, "exp": "These are sources of stress in the work environment.\n@@AR@@\nدي مصادر ضغط في بيئة العمل."}];
 let score=0,answered=0;
 const app=document.getElementById('app');
 DATA.forEach((q,qi)=>{
@@ -43,7 +45,7 @@ DATA.forEach((q,qi)=>{
       card.querySelectorAll('.opt')[q.ans].classList.add('right');
       if(oi===q.ans)score++;else b.classList.add('wrong');
       answered++;
-      exp.textContent=(oi===q.ans?'صح ✓ ':'غلط ✗ الإجابة الصح: '+'ABCD'[q.ans]+'. ')+q.exp;
+      exp.textContent='';var _ep=q.exp.split('\n@@AR@@\n');var _en=document.createElement('span');_en.className='exp-en';_en.textContent=(oi===q.ans?'صح ✓ ':'غلط ✗ الإجابة الصح: '+'ABCD'[q.ans]+'. ')+_ep[0];exp.appendChild(_en);if(_ep[1]){var _ar=document.createElement('span');_ar.className='exp-ar';_ar.textContent=_ep.slice(1).join('\n@@AR@@\n');exp.appendChild(_ar);}
       exp.classList.add('show');
       document.getElementById('score').firstChild.textContent='النتيجة: '+score+' / '+DATA.length+' — جاوبت '+answered+' من '+DATA.length;
       document.getElementById('barfill').style.width=(answered/DATA.length*100)+'%';
