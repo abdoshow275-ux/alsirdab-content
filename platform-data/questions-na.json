@@ -763,7 +763,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: الـ Plan هي ناتج عملية الـ Planning، فالتخطيط هو العملية والخطة هي النتيجة."
       },
       {
         "q": "Planning that usually lasts up to 1 year is called:",
@@ -776,7 +776,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Operational planning قصير المدى لحد سنة تقريبًا ويركز على أنشطة محددة، بينما Tactical من 1–5 سنين وStrategic من 5–10 سنين."
       },
       {
         "q": "Interactive crisis-management planning prevents change and deals with problems during emergencies.",
@@ -787,7 +787,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الوصف ده ينطبق على Inactive planning اللي بيشتغل بـ crisis management وبيمنع التغيير، أما Interactive فبيصمم مستقبل مرغوب ويبتكر طرق لتحقيقه."
       },
       {
         "q": "Which type of planning is done after a problem has already occurred?",
@@ -800,7 +800,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Reactive planning بيتم كرد فعل بعد ما المشكلة تحصل، عكس Proactive اللي بيسبق المشكلة."
       },
       {
         "q": "Objectives are the general intentions and ambitions of the business but can be difficult to measure.",
@@ -824,7 +824,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Primacy معناها إن Planning عنصر مهم في الإدارة وبيسبق باقي الوظائف الإدارية."
       },
       {
         "q": "Precision in planning is not important as long as the plan is continuous.",
@@ -835,7 +835,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Precision مطلوبة عشان معنى الخطة ونطاقها والنتيجة المتوقعة تكون واضحة، وContinuity لوحدها مش بديل عنها."
       },
       {
         "q": "Which type of planning covers 1–5 years and focuses on getting things done?",
@@ -848,7 +848,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Tactical planning بيغطي 1–5 سنين، وهو أكثر تحديدًا ومهتم بإنجاز الشغل فعليًا مقارنة بـ Strategic planning."
       },
       {
         "q": "Generating alternative solutions is optional and not necessary in formal planning.",
@@ -859,7 +859,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "توليد الحلول البديلة خطوة أساسية في التخطيط عشان نقارن بين البدائل ونختار الأنسب، فمش اختياري."
       },
       {
         "q": "Problems arising due to frequent changes in plans are referred to as:",
@@ -872,7 +872,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "المشاكل الناتجة عن التغيير المتكرر في الخطط اسمها Problem of change."
       },
       {
         "q": "In the approach to management process, which element is primarily responsible for deciding how and when actions will be performed?",
@@ -896,7 +896,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الخطة الفعالة لازم تكون شاملة ومتكاملة مع هدف المنظمة، وده بيحقق التنسيق والتوازن والانسجام بين كل أجزائها."
       },
       {
         "q": "Tactical planning has a more precise time-frame than strategic planning.",
@@ -907,7 +907,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Tactical planning أقصر مدى وأكثر تحديدًا وواقعية من Strategic planning طويل المدى والعام."
       },
       {
         "q": "To ensure planning is effective across the organization, it should be:",
@@ -920,7 +920,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "التخطيط الفعال لازم يكون Documented عشان كل المعنيين يلتزموا بيه، وPrecise عشان الأهداف والنتائج المتوقعة تكون واضحة."
       },
       {
         "q": "Which of the following best describes the concept of planning?",
@@ -933,7 +933,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning هو عملية تحديد الأهداف وتعريف الأنشطة اللازمة لتحقيقها وتنظيم الموارد المطلوبة."
       },
       {
         "q": "Expressed policies help promote consistency of action and guide all personnel in their duties.",
@@ -944,7 +944,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Expressed policies مكتوبة ومتاحة للكل، فبتوجه العاملين وبتحقق Consistency of action."
       },
       {
         "q": "Implied policies are formally documented and must be strictly followed by all staff.",
@@ -955,7 +955,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: Implied policies غير مكتوبة وبتتكون مع الوقت، أما المكتوبة والموثقة رسميًا فهي Expressed policies."
       },
       {
         "q": "Which of the following guidelines should be least considered in formulating objectives for nursing care?",
@@ -981,7 +981,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning جزء متكامل مع باقي الوظائف الإدارية وبيسبقها ويدعم كفاءتها، مش نشاط منفصل أو اختياري."
       },
       {
         "q": "Which of the following best describes a “Goal” in Nursing Administration?",
@@ -994,7 +994,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Goal هو النتيجة النهائية المرغوبة طويلة المدى، بينما Objective خطوة محددة وقابلة للقياس ومربوطة بوقت."
       },
       {
         "q": "Planning is mainly concerned with past events and immediate tasks.",
@@ -1005,7 +1005,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning موجه للمستقبل أساسًا وبيستفيد من الماضي، مش مقتصر على أحداث فاتت أو مهام فورية."
       },
       {
         "q": "Which limitation of planning refers to the lack of flexibility and inability to adjust plans when situations change?",
@@ -1018,7 +1018,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Rigidity معناها جمود الخطة وعدم القدرة على تعديلها لما الظروف تتغير."
       },
       {
         "q": "Which limitation occurs when planning gives wrong guidance to employees due to poor administration?",
@@ -1031,7 +1031,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Misdirection بيحصل لما التخطيط أو الإدارة الضعيفة توجه العاملين في اتجاه غلط."
       },
       {
         "q": "Proactive planning is done after a problem happens.",
@@ -1042,7 +1042,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Proactive planning بيتم قبل حدوث المشكلة توقعًا للاحتياجات المتغيرة، أما بعد المشكلة فهو Reactive planning."
       },
       {
         "q": "Which policies are not written but are developed over time?",
@@ -1066,7 +1066,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Strategic planning طويل المدى من 5–10 سنين، مش قصير المدى لسنة واحدة."
       },
       {
         "q": "Which step involves preparing backup options in case problems arise?",
@@ -1079,7 +1079,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "خطوة Generate Alternative Solutions بتجهز بدائل وحلول احتياطية لو ظهرت مشاكل أو احتجنا اختيار أنسب."
       },
       {
         "q": "Which planning element specifies the future conditions a manager hopes to achieve?",
@@ -1092,7 +1092,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Objective بيحدد الظروف المستقبلية اللي المدير عايز يحققها."
       },
       {
         "q": "Planning ignores past experiences and focuses only on immediate tasks.",
@@ -1103,7 +1103,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning مبني على الماضي والمستقبل وموجه للمستقبل، فمش بيهمل الخبرات السابقة ولا يقتصر على المهام الفورية."
       },
       {
         "q": "Planning is important to",
@@ -1116,7 +1116,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الهدف الأساسي من Planning هو تحقيق Organizational objectives، ومنه بتيجي باقي فوائده في التوجيه والرقابة والتقييم."
       },
       {
         "q": "Which characteristic allows planning to adapt to the current situation and changing circumstances?",
@@ -1129,7 +1129,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Flexibility بتخلي مسار الخطة يتكيف مع متطلبات الموقف الحالي والظروف المتغيرة."
       },
       {
         "q": "Strategic planning is usually created by which managerial level?",
@@ -1142,7 +1142,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Strategic planning بيضعه مجلس الإدارة والإدارة العليا Top-level management لأنه بيحدد اتجاه المنظمة وأولوياتها."
       },
       {
         "q": "Which step ensures objectives are measurable and time-bound?",
@@ -1155,7 +1155,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "في خطوة Formulate Objectives بتتصاغ الأهداف بحيث تكون محددة وقابلة للقياس والملاحظة وليها إطار زمني."
       },
       {
         "q": "A false sense of security can limit the effectiveness of planning by making employees ignore potential risks.",
@@ -1166,7 +1166,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الإحساس الزائف بالأمان False sense of security ممكن يخلي العاملين يتجاهلوا المخاطر المحتملة، فيقلل فعالية التخطيط."
       },
       {
         "q": "The primary purpose of SWOT analysis in planning is to assess organizational strengths and weaknesses.",
@@ -1188,7 +1188,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: التخطيط لازم يراعي العوامل الداخلية والخارجية اللي بتأثر في تحقيق الأهداف، زي ما بيظهر في تحليل الموقف وSWOT."
       },
       {
         "q": "Effective planning by the head nurse include the following except",
@@ -1201,7 +1201,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "توزيع الممرضات حسب الكفاءة وتحديد المعدات والوقت اللازم من تخطيط رئيسة التمريض، أما تفويض جزء من أنشطتها لمساعدتها فهو أقرب للتنظيم والتوجيه مش خطوة تخطيط في حد ذاته."
       },
       {
         "q": "Steps of planning includes all the following except",
@@ -1214,7 +1214,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "خطوات التخطيط تشمل تحليل المشكلة وإيجاد الحلول واختيار الأنسب، أما اختيار Leadership style فمش خطوة من خطوات التخطيط."
       },
       {
         "q": "Which of the following best describes an “Objective”?",
@@ -1227,7 +1227,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Objective محدد وقابل للقياس وليه إطار زمني، وبيوضح إزاي وإمتى الهدف هيتحقق."
       },
       {
         "q": "Which step includes assessing available options for the best outcome, considering time, cost, and benefits?",
@@ -1240,7 +1240,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "خطوة Analyze the Options and Select Course of Action بتقيم البدائل من حيث الوقت والتكلفة والفائدة لاختيار أفضل مسار."
       },
       {
         "q": "Planning must be precise in order to:",
@@ -1253,7 +1253,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Precision بتوضح معنى الخطة ونطاقها وبتحدد النتائج المتوقعة بدقة، فتقلل الغموض والتعقيد."
       },
       {
         "q": "Which limitation is caused by excessive time consumption and delays in implementing plans?",
@@ -1266,7 +1266,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لما التخطيط يستهلك وقت كبير ويأخر التنفيذ، فالقيد ده اسمه Time consuming."
       },
       {
         "q": "Planning in Nursing Administration is described as:",
@@ -1279,7 +1279,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning موجه للمستقبل وطويل النظر، لأنه بيحدد من بدري إيه هيتعمل وإزاي وإمتى ومين هيعمله."
       },
       {
         "q": "Planning does not require the use of all available resources.",
@@ -1290,7 +1290,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Planning بينظم الموارد المتاحة وبيستخدم الأفراد والإمكانيات بكفاءة لتحقيق الأهداف، فمش صحيح إنه لا يتطلب استخدامها."
       },
       {
         "q": "Which limitation occurs when there is insufficient accurate information to make effective plans?",
@@ -1303,7 +1303,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "نقص المعلومات الدقيقة اللازمة لعمل خطط فعالة اسمه Lack of accurate information."
       },
       {
         "q": "Which principle ensures that planning is understandable by everyone in the organization?",
@@ -1316,7 +1316,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "مبدأ Simplicity بيخلي الخطة بسيطة ومفهومة لكل المعنيين بتنفيذها داخل المنظمة."
       },
       {
         "q": "Which step uses SWOT analysis to examine internal strengths and weaknesses, and external opportunities and threats?",
@@ -1329,7 +1329,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "في خطوة Analyze the Situation بيستخدم SWOT لفحص نقاط القوة والضعف الداخلية والفرص والتهديدات الخارجية."
       },
       {
         "q": "Which statement is brief, typically no more than three or four sentences, and emphasizes the reason an organization exists?",
@@ -1342,7 +1342,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Mission Statement بيان مختصر من ثلاث أو أربع جمل بيحدد سبب وجود المنظمة."
       },
       {
         "q": "Which characteristic of planning is considered the most essential requirement for different administrators or management at different times?",
@@ -1368,7 +1368,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Action (Strategy) هي الأنشطة المحددة المخطط لها عشان نحقق الـ Objective."
       },
       {
         "q": "An example of an implied policy in a hospital might include:",
@@ -1381,7 +1381,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Implied policy عادة أو تقليد غير مكتوب، زي عدم جدولة نوبات ليلية للحوامل من غير قاعدة رسمية مكتوبة."
       },
       {
         "q": "Implementation refers only to writing the plan, not carrying out the intended actions.",
@@ -1392,7 +1392,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Implementation معناها تنفيذ الإجراءات المقصودة فعليًا بالوسائل اللازمة، مش مجرد كتابة الخطة."
       },
       {
         "q": "Which type of policy is unwritten, developed over time, and followed as a tradition or custom?",
@@ -1405,7 +1405,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Implied Policy غير مكتوبة وبتتكون مع الوقت وبتتتبع كعادة أو تقليد."
       },
       {
         "q": "Which step involves submitting the plan to administration for approval?",
@@ -1418,7 +1418,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "خطوة Presenting the Plan هي تقديم الخطة للإدارة عشان تعتمدها."
       },
       {
         "q": "Which statement has the highest priority in the planning of the organization?",
@@ -1431,7 +1431,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Mission Statement ليها أعلى أولوية في Planning hierarchy لأنها بتأثر في فلسفة المنظمة وأهدافها وسياساتها وإجراءاتها."
       },
       {
         "q": "Rigidity in planning allows for easy adjustments and flexibility in response to changes.",
@@ -1442,7 +1442,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: Rigidity معناها الجمود وعدم سهولة التعديل، وهي ضد Flexibility في الاستجابة للتغيرات."
       },
       {
         "q": "Joey is a newly-appointed nurse manager of The Holy Spirit Medical Center, a tertiary hospital located within the heart of the metropolis. He thinks of scheduling planning workshop with his staff in order to ensure an effective and efficient management of the department. Should he decide to conduct a strategic planning workshop, which of the following is NOT a characteristic of this activity?",
@@ -1466,7 +1466,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: Goals نتيجة مرغوبة أعم وأطول مدى، أما الخطوات القصيرة المحددة والقابلة للقياس فهي Objectives."
       },
       {
         "q": "Unity in planning is essential to ensure different administrators or managers follow the same objectives at different times.",
@@ -1477,7 +1477,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Unity ضرورية لأن التخطيط بيعمله مديرون مختلفون في أوقات مختلفة، فلازم يشتغلوا كلهم نحو نفس الأهداف."
       },
       {
         "q": "Which statement describes the future goals or aims of an organization and may or may not be fully achieved?",
@@ -1490,7 +1490,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Vision Statement بتصف أهداف وطموحات المنظمة المستقبلية وبتشد توقعات أعضائها، من غير ما تضمن تحقيقها بالكامل."
       },
       {
         "q": "Strategic planning is more concerned with actually getting things done than directing what to do.",
@@ -1501,7 +1501,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "العكس: Tactical planning هو الأكثر اهتمامًا بإنجاز الشغل فعليًا، أما Strategic فبيحدد الاتجاه والأولويات وتوزيع الموارد."
       },
       {
         "q": "Which step in the planning process involves defining the purpose of the plan and the problem it aims to resolve?",
@@ -1514,7 +1514,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "خطوة Analyze the Situation بتحدد غرض الخطة والمشكلة المطلوب حلها وبتفهم النظام قبل صياغة الأهداف."
       },
       {
         "q": "Continuous and flexible planning means:",
@@ -1527,7 +1527,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "التخطيط المستمر والمرن معناه إنه عملية جارية بتتراجع وبتتكيف مع التغيرات، مش بتتعمل مرة واحدة وتتجمد."
       },
       {
         "q": "Which element includes the limitations and constraints on the course of action?",
@@ -1540,7 +1540,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Resources في عناصر التخطيط هي القيود على مسار العمل، وبتحدد نوع وكمية الموارد المطلوبة."
       },
       {
         "q": "Which element involves all the means required to carry out the intended action?",
@@ -1553,7 +1553,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Implementation بتشمل الطرق والوسائل اللازمة لتنفيذ الإجراءات المقصودة."
       },
       {
         "q": "The Mission Statement explains the purpose of the organization and guides its planning priorities.",
@@ -1564,7 +1564,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Mission Statement بتوضح غرض المنظمة وسبب وجودها، وبتوجه أولويات التخطيط لأنها أعلى مستوى في التسلسل."
       },
       {
         "q": "Plan is a process for doing or making something and consists of a goal and a course of action.",
@@ -1575,7 +1575,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "حسب الكتاب الـ Plan طريقة لعمل أو صنع شيء، وبتتكون من Goal وCourse of action."
       },
       {
         "q": "The statement, “The Holy Spirit Medical Center aims to provide patient- centered care in a total healing environment” refers to which of the following?",
@@ -1614,7 +1614,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الإجابة المحددة Hereditary لأن المقصود بدء التخطيط من نقطة واحدة ثم امتداده ليشمل المنظمة كلها."
       },
       {
         "q": "SWOT analysis examines both internal and external factors affecting the plan.",
@@ -1625,7 +1625,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "تحليل SWOT بيفحص العوامل الداخلية، وهي Strengths وWeaknesses، والعوامل الخارجية، وهي Opportunities وThreats."
       },
       {
         "q": "Which step is performed after approval to monitor the plan’s effectiveness and outcomes?",
@@ -1638,7 +1638,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Evaluation بتقارن اللي اتعمل باللي كان مخطط له وبتتابع فعالية الخطة ونتائجها لتصحيح أي انحراف."
       },
       {
         "q": "The Vision Statement always guarantees that the organization will achieve its future goals.",
@@ -1649,7 +1649,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Vision Statement طموح مستقبلي بيشد التوقعات والأداء، لكنه مش ضمان لتحقيق أهداف المنظمة."
       },
       {
         "q": "The characteristic of planning that ensures it covers the entire enterprise with all its segments is called:",
@@ -1662,7 +1662,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Pervasiveness معناها إن التخطيط نشاط شامل بيغطي المنظمة كلها بكل أقسامها ومستويات إدارتها."
       },
       {
         "q": "Which type of policy is written, formally documented, and provides guidance to all staff to ensure consistency of action?",
@@ -1675,7 +1675,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Expressed (Written) Policy مكتوبة وموثقة ومتاحة للعاملين، فبتوجههم وبتحقق Consistency of action."
       },
       {
         "q": "One of the principles of planning is that:",
@@ -1688,7 +1688,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من مبادئ التخطيط إنه يركز على غرض واضح ومبني على Objectives محددة بدقة."
       },
       {
         "q": "Resources in planning include constraints that limit the available equipment, materials, or quantities used in the Plan .",
@@ -1699,7 +1699,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Resources بتتضمن القيود اللي بتحدد المعدات والخامات والكميات المتاحة، مع تحديد نوع وكمية الموارد المطلوبة للخطة."
       },
       {
         "q": "Which characteristic of planning refers to planning being a continuous and never-ending activity?",
@@ -1712,7 +1712,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Continuity معناها إن التخطيط نشاط مستمر ولا ينتهي عشان المنظمة تفضل قائمة ومتطورة."
       },
       {
         "q": "Which type of planning is done before a problem occurs and anticipates future needs?",
@@ -1725,7 +1725,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Proactive planning بيتم قبل حدوث المشكلة توقعًا للاحتياجات المتغيرة وتعزيزًا لنمو المنظمة."
       },
       {
         "q": "A unit plans to reduce patient falls by 20% within six months and assigns monthly audits. This objective is mainly:",
@@ -2775,7 +2775,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ philosophy والـ goals الواضحة بتساعد في تخطيط الـ staffing المطلوب لتقديم الرعاية بشكل كافٍ وضمان quality of care."
       },
       {
         "q": "Which of the following describes a staffing plan?",
@@ -2788,7 +2788,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ staffing plan بيحدد عدد الـ nursing personnel اللي لازم يتعيّنوا لتقديم الرعاية في الـ nursing units، أما العدد الموجود فعليًا في الشيفت فده الـ staffing pattern."
       },
       {
         "q": "How does staffing improve the quality of outputs?",
@@ -2801,7 +2801,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من أهداف الـ staffing تحسين كمية وجودة الـ output عن طريق وضع الـ right person في الـ right job."
       },
       {
         "q": "Staffing does not affect the quality of work or output in nursing units.",
@@ -2812,7 +2812,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن الـ staffing بيأثر مباشرة على جودة الشغل والـ output لما يوفّر العدد والمزيج المناسب ويحط الشخص المناسب في المكان المناسب."
       },
       {
         "q": "Staffing is a process used to:",
@@ -2825,7 +2825,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "ده تعريف الـ staffing في الكتاب: عملية لتحديد وتوفير الـ acceptable number and mixture of personnel للعمل في الـ nursing units في وقت معين."
       },
       {
         "q": "Staffing is described as a managerial function because it:",
@@ -2838,7 +2838,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ staffing وظيفة إدارية لأنها مسؤولة عن filling and keeping filled positions، يعني ملء الوظائف في الهيكل التنظيمي والحفاظ عليها مشغولة."
       },
       {
         "q": "A staffing plan is only concerned with the number of staff currently on duty and not future needs.",
@@ -2849,7 +2849,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن الـ staffing plan حساب لعدد التمريض اللي لازم يتعيّن لتقديم الرعاية المطلوبة كل سنة، فهو بيهتم بالاحتياجات المستقبلية مش بس الموجودين حاليًا في الشيفت."
       },
       {
         "q": "Which of the following is an environmental factor affecting staffing?",
@@ -2862,7 +2862,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ environmental factors في الكتاب تشمل number of beds وavailability of supplies and equipment والـ budget، أما نوع المريض ومدة إقامته فهي client factors ومؤهلات الفريق personal factors."
       },
       {
         "q": "Which of the following describes a staffing pattern?",
@@ -2875,7 +2875,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "ده تعريف الـ staffing pattern: الـ number and mix of personnel اللي المفروض يكونوا on duty في كل unit في كل shift في كل يوم."
       },
       {
         "q": "Staffing helps the organization by:",
@@ -2888,7 +2888,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ staffing بيساعد المنظمة بتوفير والحفاظ على qualified nursing personnel بأعداد كافية لكل unit."
       },
       {
         "q": "Which of the following is part of personal factors affecting staffing?",
@@ -2901,7 +2901,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ job description ومستوى الـ education والـ experience من الـ personal factors المؤثرة في الـ staffing حسب الكتاب."
       },
       {
         "q": "What is the purpose of staffing in providing qualified employees in sufficient numbers?",
@@ -2914,7 +2914,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "أول هدف للـ staffing في الكتاب هو توفير qualified nursing personnel in sufficient numbers، مش تقليل العدد أو زيادة عبء الشغل."
       },
       {
         "q": "She plans of assigning competent people to fill the roles designed in the hierarchy. Which process refers to this?",
@@ -2940,7 +2940,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "نوع المريض اللي بيتم قبوله في المستشفى أو جهة الرعاية الصحية من الـ client factors، زي الـ acuity level وlength of stay ونوع الرعاية المطلوبة."
       },
       {
         "q": "Clear organizational philosophy and goals help guarantee adequate staffing and quality care.",
@@ -2951,7 +2951,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن الـ philosophy والـ objectives الواضحة بتساعد في تخطيط الـ staffing اللازم لتقديم الرعاية بشكل كافٍ وضمان quality care."
       },
       {
         "q": "A unit has 40 beds but only enough nurses for 30 occupied beds during a surge. The manager first reviews patient acuity and required nursing hours. She is determining:",
@@ -3009,7 +3009,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن External recruitment معناه تعيين ناس من برّه المنظمة، أما اللي شغالين أصلًا جواها فده Internal recruitment."
       },
       {
         "q": "Internal recruitment may create issues because:",
@@ -3022,7 +3022,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من عيوب Internal recruitment إن الموظفين اللي ما اترقّوش ممكن يبقوا unhappy وdemotivated، وده يعمل مشاكل بينهم وبين اللي اترقّوا."
       },
       {
         "q": "Demographic factors influence recruitment through:",
@@ -3035,7 +3035,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Demographic factors هي خصائص السكان زي age وsex وoccupation وreligion وethnicity، ودي بتأثر بقوة على عملية Recruitment."
       },
       {
         "q": "Which of the following is NOT a purpose of recruitment?",
@@ -3048,7 +3048,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن أهداف Recruitment هي تكوين talent pool وزيادة عدد المتقدمين المؤهلين وتشجيعهم، مش تقليل كفاءة المنظمة."
       },
       {
         "q": "Recruitment planning involves:",
@@ -3061,7 +3061,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Recruitment planning بيبدأ بتحليل الوظائف الشاغرة وتحضير job draft فيه job specifications والمهارات والمؤهلات والخبرة المطلوبة."
       },
       {
         "q": "Screening in recruitment means:",
@@ -3074,7 +3074,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Screening معناه تصفية وshortlisting طلبات المتقدمين حسب المؤهلات والمهارات والخبرة المطلوبة في job specification قبل مرحلة Selection."
       },
       {
         "q": "Universities and colleges are common sources for external recruitment.",
@@ -3085,7 +3085,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Universities وcolleges من أشهر مصادر External recruitment وبتوفر مؤهلين في مجالات مختلفة."
       },
       {
         "q": "Using former employees for available positions is not considered an internal source.",
@@ -3096,7 +3096,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Former Employees مذكورين في الكتاب ضمن Internal sources زي Promotions وTransfers وEmployee Referrals."
       },
       {
         "q": "One advantage of internal recruitment is that:",
@@ -3109,7 +3109,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من مميزات Internal recruitment إنه simple وeasy وquick وcost-effective، لأنه بيتم من داخل المنظمة من غير إعلانات خارجية."
       },
       {
         "q": "Recruitment through advertisements is considered:",
@@ -3122,7 +3122,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن الكتاب بيوصف Advertising في المواقع والجرايد والمجلات إنه convenient وeconomical method لنشر تفاصيل الوظيفة."
       },
       {
         "q": "Internal recruitment does not require induction and training because:",
@@ -3135,7 +3135,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن المرشح الداخلي عارف شغله ومسؤولياته أصلًا، فمش محتاج induction وtraining زي الموظف الجديد من برّه."
       },
       {
         "q": "Recruitment ensures that the organization has a pool of qualified candidates for available positions.",
@@ -3146,7 +3146,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Recruitment بيوفّر للمنظمة pool of qualified job candidates تختار منهم الأنسب للوظائف الشاغرة."
       },
       {
         "q": "A good job image can attract candidates through:",
@@ -3159,7 +3159,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن good job image بييجي من better remuneration وworking conditions وفرص promotion وcareer development، وده بيجذب المرشحين المؤهلين."
       },
       {
         "q": "Evaluation and control in recruitment:",
@@ -3172,7 +3172,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Evaluation and Control هي آخر مرحلة، وفيها المنظمة بتقيّم ناتج Recruitment مقابل التكلفة والوقت عشان تلغي أي ضعف."
       },
       {
         "q": "The image of the organization influences recruitment because:",
@@ -3185,7 +3185,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن سمعة المنظمة بتأثر على Recruitment، والمنظمة اللي صورتها كويسة بتجذب potential and competent candidates أكتر."
       },
       {
         "q": "Internal recruitment can motivate employees by:",
@@ -3198,7 +3198,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Internal recruitment بيحفّز الموظفين يشتغلوا بجد عشان الترقية، وبيقوّي علاقات الشغل والولاء داخل المنظمة."
       },
       {
         "q": "A good image of the organization can attract potential and competent candidates.",
@@ -3209,7 +3209,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن good image of the organization بيجذب المرشحين المحتملين والأكفاء، وده مذكور ضمن Factors affecting recruitment."
       },
       {
         "q": "Recruitment policy determines:",
@@ -3222,7 +3222,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Recruitment policy هي اللي بتحدد المنظمة هتستقطب من Internal sources ولا من External sources."
       },
       {
         "q": "Screening ensures only applicants meeting the job requirements are shortlisted.",
@@ -3233,7 +3233,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Screening بيصفّي الطلبات على أساس job specification، واللي مش مستوفي الشروط بيُستبعد على طول من Selection."
       },
       {
         "q": "Large organizations recruit fewer candidates than smaller ones.",
@@ -3244,7 +3244,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن المنظمات الكبيرة بتستقطب مرشحين أكتر من الصغيرة، وRecruitment عندها بيكون أقل صعوبة."
       },
       {
         "q": "Employment agencies are an example of internal recruitment.",
@@ -3255,7 +3255,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Employment Exchanges/Agencies من External sources، أما Internal فهو Promotions وTransfers وFormer Employees وEmployee Referrals."
       },
       {
         "q": "Internal recruitment ensures that all employees are completely satisfied.",
@@ -3266,7 +3266,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Internal recruitment ممكن يسبب عدم رضا وإحباط للي ما اترقّوش، وكمان internal bias ممكن يعمل job dissatisfaction."
       },
       {
         "q": "Searching in recruitment involves:",
@@ -3279,7 +3279,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Searching بيشمل Source activation بعد التأكد من وجود vacancy، وSelling يعني توصيل إعلان الوظيفة للمرشحين المحتملين عبر الوسيلة المناسبة."
       },
       {
         "q": "Which of the following is considered an internal recruitment method?",
@@ -3292,7 +3292,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Employee Referrals مذكورة ضمن Internal sources، أما Social media وJob fairs وOnline advertisements فدي طرق خارجية."
       },
       {
         "q": "Recruitment helps increase the success rate of the selection process by reducing the number of unqualified applicants.",
@@ -3303,7 +3303,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن من أهداف Recruitment زيادة نجاح Selection عن طريق تقليل عدد المتقدمين underqualified أو overqualified."
       },
       {
         "q": "Direct recruitment is conducted through:",
@@ -3316,7 +3316,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Direct Recruitment بيتم عن طريق Personnel department اللي بيستقبل الطلبات المباشرة من المرشحين ويعيّن المناسب."
       },
       {
         "q": "Employee referrals are considered part of internal recruitment sources.",
@@ -3327,7 +3327,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Employee Referrals من Internal sources of recruitment المذكورة في الكتاب جنب Promotions وTransfers."
       },
       {
         "q": "Which of the following is the most serious problem that might arise during internal recruitment:",
@@ -3353,7 +3353,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Internal sources معناها ملء الوظائف الشاغرة بموظفين حاليين في المنظمة عن طريق Promotions أو Transfers."
       },
       {
         "q": "Which of the following is a purpose of recruitment?",
@@ -3366,7 +3366,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من أهداف Recruitment زيادة pool of job candidates بأقل تكلفة ممكنة، مع جذب وتشجيع المؤهلين للتقديم."
       },
       {
         "q": "Technology and Internet in recruitment help to:",
@@ -3379,7 +3379,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Internet والتكنولوجيا بيساعدوا في الوصول لمرشحين أكتر ومعرفة تفاصيلهم وshortlisting الأفضل تأهيلًا، مش زيادة التكلفة."
       },
       {
         "q": "Recruitment evaluation ignores the cost of advertisements and HR time.",
@@ -3390,7 +3390,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Evaluation and Control بيقيّم تكلفة ووقت Recruitment كله، والمفروض التكلفة والوقت يكونوا optimal من غير هدر."
       },
       {
         "q": "Technology and the internet cannot be used to search for job applicants.",
@@ -3401,7 +3401,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Internet بيُستخدم في Recruitment وبيوفر معلومات تفصيلية عن المرشحين وبيساعد في اختيار الأفضل تأهيلًا."
       },
       {
         "q": "External sources of recruitment refer to hiring employees:",
@@ -3414,7 +3414,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن External sources معناها تعيين موظفين من خارج المنظمة، وهم بيجيبوا أفكار جديدة وfresh thoughts."
       },
       {
         "q": "Strategy development in recruitment includes:",
@@ -3427,7 +3427,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Designing recruitment strategy بيحدد عدد المرشحين ومصادر Recruitment وطريقته والأنشطة المطلوبة."
       },
       {
         "q": "Recruitment is only concerned with internal candidates and ignores external applicants.",
@@ -3438,7 +3438,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Recruitment له مصدرين: Internal من داخل المنظمة وExternal من خارجها، ومش مقتصر على الداخلي بس."
       },
       {
         "q": "Which of the following best describes recruitment?",
@@ -3451,7 +3451,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن تعريف Recruitment في الكتاب هو البحث عن المرشحين للتوظيف وتحفيزهم يقدموا على وظائف المنظمة، مش التعيين المباشر نفسه."
       },
       {
         "q": "A disadvantage of external sources is:",
@@ -3464,7 +3464,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من عيوب External sources إنه time-consuming وكمان expensive، والمرشح الخارجي بيطلب remuneration وbenefits أعلى."
       },
       {
         "q": "Which of the following is an advantage of external recruitment?",
@@ -3477,7 +3477,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من مميزات External recruitment إن Organizational branding بيزيد، وكمان بيقلل bias وبيفتح فرص جديدة لطالبي الشغل."
       },
       {
         "q": "The size of the organization affects recruitment because:",
@@ -3490,7 +3490,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن حجم المنظمة بيأثر على Recruitment، والمنظمات الكبيرة بتستقطب أكتر وبتواجه مشاكل أقل من المنظمات الصغيرة."
       },
       {
         "q": "One advantage of external sources is that it reduces internal bias.",
@@ -3501,7 +3501,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن External sources بيمنع biasing وpartiality بين الموظفين الحاليين، وده من مميزاته المذكورة في الكتاب."
       },
       {
         "q": "One limitation of internal recruitment is that:",
@@ -3514,7 +3514,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Internal recruitment بيمنع تعيين potential resources من برّه، مع إن الجداد ممكن يجيبوا innovative ideas وnew thinking."
       },
       {
         "q": "A high unemployment rate affects recruitment by:",
@@ -3527,7 +3527,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن كل ما Unemployment rate يزيد، عملية Recruitment بتبقى أبسط عشان المعروض من العمالة أكبر، والعكس صحيح."
       },
       {
         "q": "Educational institutions are a source of recruitment mainly for:",
@@ -3540,7 +3540,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Educational Institutions زي Universities وcolleges مصدر لاستقطاب مؤهلين في مجالات مختلفة زي health care وmedical وmanagement."
       },
       {
         "q": "Internal recruitment increases the cost and complexity of hiring new staff.",
@@ -3551,7 +3551,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Internal recruitment بسيط وسريع وcost-effective، فهو بيقلل التكلفة والتعقيد مش بيزودهم."
       },
       {
         "q": "A disadvantage of internal recruitment is:",
@@ -3564,7 +3564,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن من عيوب Internal recruitment إن الموظفين الحاليين ممكن ما يكونوش مؤهلين بالكامل أو معندهمش essential skills المطلوبة للوظيفة الجديدة."
       },
       {
         "q": "Recruitment policy usually highlights the need for establishment:",
@@ -3588,7 +3588,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن الكتاب بيوصف Advertising إنه convenient وeconomical method، وبيتنشر في المواقع والجرايد والمجلات بتفاصيل الوظيفة."
       },
       {
         "q": "A hospital posts a vacancy internally before advertising outside. The main advantage is:",
@@ -3648,7 +3648,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Qualification مثال صريح على Essential criteria في الكتاب، زي Skills وExperience وKnowledge، أما الهوايات فمش شرط أساسي للوظيفة."
       },
       {
         "q": "Unstructured interviews follow a fixed set of questions.",
@@ -3659,7 +3659,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Unstructured interview مفيهوش أسئلة محددة أصلًا، الأسئلة Open-ended وبيبقى أقرب لمحادثة غير رسمية."
       },
       {
         "q": "Selection criteria depend on which applicants are assessed to determine their relative merit for a specific job.",
@@ -3670,7 +3670,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: Selection criteria هي اللي بيقيّم بيها أصحاب العمل مدى ملاءمة المتقدمين للوظيفة ومقارنة جدارتهم النسبية بيها."
       },
       {
         "q": "Final selection should be based on personal judgments.",
@@ -3681,7 +3681,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Final selection لازم يبقى مبني على Established criteria، مش على Value judgments أو Personal preferences."
       },
       {
         "q": "Medical examination in selection is conducted to",
@@ -3694,7 +3694,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Medical examination بيأكد إن المتقدم Physically fit وقادر يلبي متطلبات الوظيفة المحددة."
       },
       {
         "q": "Structured interviews are characterized by",
@@ -3707,7 +3707,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Structured interview أسئلته ثابتة وبتتسأل لكل المرشحين بنفس الترتيب، عشان التقييم يبقى موحد وعادل."
       },
       {
         "q": "Sequential interviews involve",
@@ -3720,7 +3720,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Sequential / Serial interview يعني كذا Interviewer يقابلوا المرشح واحد ورا التاني، وكل واحد يقيّمه في نموذج موحد."
       },
       {
         "q": "Unstructured interviews allow candidates to",
@@ -3733,7 +3733,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Unstructured interview بيخلي المرشح يعبر عن أفكاره بحرية من غير مقاطعة، لأن الأسئلة Open-ended ومش مقيدة."
       },
       {
         "q": "Selection involves choosing the most suitable candidate for a job.",
@@ -3744,7 +3744,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: Selection هو اختيار المرشح الأنسب والأكفأ لشغل وظيفة شاغرة في المنظمة."
       },
       {
         "q": "Which information is NOT usually included in an application form?",
@@ -3757,7 +3757,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Application form بيضم الخبرة والتعليم والهوايات، لكن Interview evaluation ده تقييم بيتم بعد المقابلة ومش جزء من الاستمارة."
       },
       {
         "q": "Group interviews mainly assess",
@@ -3770,7 +3770,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Group interview بيقيس مدى راحة المرشحين في الشغل الجماعي، لأن كذا مرشح بيتقابلوا في نفس الوقت."
       },
       {
         "q": "Stress interviews test a candidate's ability to handle pressure. selection Statements 11–15",
@@ -3781,7 +3781,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: Stress interview هدفه اختبار قدرة المرشح على التعامل بهدوء مع المواقف الصعبة والضغط."
       },
       {
         "q": "The primary purpose of selection is to",
@@ -3794,7 +3794,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الغرض الأساسي من Selection هو اختيار المرشح الأنسب اللي يلبي متطلبات الوظيفة ويحقق أهداف المنظمة."
       },
       {
         "q": "One objective of physical examination is to",
@@ -3807,7 +3807,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من أهداف Physical examination منع دخول Communicable diseases للمنظمة وحماية العاملين والمرضى."
       },
       {
         "q": "Desirable criteria mainly help to",
@@ -3820,7 +3820,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Desirable criteria بتساعد على تقليل عدد المرشحين اللي هيتندهوا للمقابلة أكتر، بعد استيفاء الشروط الأساسية."
       },
       {
         "q": "One importance of selection is reducing",
@@ -3833,7 +3833,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "اختيار مرشحين مؤهلين ومهارتهم عالية بيقلل Cost of training and development لأنهم بيتعلموا بسرعة."
       },
       {
         "q": "Selection is best defined as the process of",
@@ -3846,7 +3846,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Selection تعريفه اختيار المرشح الأنسب لوظيفة شاغرة، أما جذب المتقدمين فده Recruitment."
       },
       {
         "q": "Finalizing selection includes",
@@ -3859,7 +3859,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Finalizing selection بيضم إبلاغ المقبولين كتابةً بـ Benefits وSalary وPlacement عشان ميحصلش سوء فهم بعد كده."
       },
       {
         "q": "One objective of interview is to",
@@ -3872,7 +3872,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من أهداف Interview التحقق من المعلومات اللي في Application forms والاختبارات، وجمع معلومات إضافية عن المرشح."
       },
       {
         "q": "Selection is the same as recruitment.",
@@ -3883,7 +3883,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Recruitment بيجذب المرشحين ويشجعهم يقدموا، أما Selection فبيختار الأنسب منهم ويرفض الباقي."
       },
       {
         "q": "Making selection requires managers to",
@@ -3896,7 +3896,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Making selection بيطلب تقييم كل المرشحين بنفس المعايير، عشان القرار يبقى عادل ومبني على Established criteria."
       },
       {
         "q": "Reference checking helps in",
@@ -3909,7 +3909,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Checking references بيوفر معلومات إضافية عن المتقدم بخصوص Selection criteria وبيتحقق من صحة بياناته."
       },
       {
         "q": "Structured reference checks focus on",
@@ -3922,7 +3922,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Structured reference check تقييم منهجي لـ Past job performance للمتقدم بناءً على كلام اللي اشتغلوا معاه."
       },
       {
         "q": "One-to-one interview is",
@@ -3935,7 +3935,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "One-to-one interview مقابلة تقليدية وجهًا لوجه بين Interviewer ومرشح واحد، فيها تفاعل لفظي وبصري."
       },
       {
         "q": "Candidates who accept job offers should confirm in writing",
@@ -3946,7 +3946,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: اللي بيقبلوا عرض الشغل بيُطلب منهم تأكيد قبولهم للوظيفة كتابةً."
       },
       {
         "q": "Reference checking is an unimportant step in selection.",
@@ -3957,7 +3957,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Checking references جزء مهم جدًا من Selection process وبيتحقق من المؤهلات الأكاديمية والمهنية للمتقدمين."
       },
       {
         "q": "Essential selection criteria refer to",
@@ -3970,7 +3970,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Essential criteria هي Minimum requirements اللازمة للأداء المرضي في الوظيفة، ولازم كل متقدم يستوفيها."
       },
       {
         "q": "Selection mainly focuses on",
@@ -3983,7 +3983,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Selection بيركز على Matching بين متطلبات المنظمة ومهارات ومؤهلات الأفراد المتقدمين."
       },
       {
         "q": "Screening interview is mainly conducted to",
@@ -3996,7 +3996,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Screening interview بيفرز المرشحين على أساس Experience وQualification وSalary expectation قبل المراحل التالية."
       },
       {
         "q": "Job satisfaction increases when the right person is selected for the right job.",
@@ -4007,7 +4007,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: لما الشخص الصح يتحط في الوظيفة الصح، Job satisfaction بيعلى لأنه بيحس مهاراته مستغلة وبيساهم بجد."
       },
       {
         "q": "Desirable criteria are used to eliminate unqualified candidates initially.",
@@ -4018,7 +4018,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: اللي بيستبعد غير المؤهلين من الأول هي Essential criteria، أما Desirable فبتقلل العدد للمقابلة بعد كده."
       },
       {
         "q": "Reduced turnover and absenteeism occur because",
@@ -4031,7 +4031,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "اختيار المرشحين الصح بيحسّن الانتظام في الحضور وبيقلل Turnover وAbsenteeism والحوادث."
       },
       {
         "q": "The application form is important because it is",
@@ -4044,7 +4044,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Application form مهم لأنه Legally defensible، وهو وسيلة رسمية بيقدم بيها المتقدم نفسه لصاحب العمل."
       },
       {
         "q": "Selecting the right candidate for the right job leads to",
@@ -4057,7 +4057,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الشخص المناسب في الوظيفة المناسبة بيحقق Job satisfaction وMotivation أعلى وبيزود الإنتاجية."
       },
       {
         "q": "Structured interviews ensure consistency and fairness.",
@@ -4068,7 +4068,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: Structured interview بيدي كل المرشحين فرصة متساوية وبيقيّمهم على أساس موحد، فبيضمن Consistency وFairness."
       },
       {
         "q": "One interviewing tip for applicants is to",
@@ -4081,7 +4081,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Maintain eye contact من Interviewing tips للمتقدمين، أما الوصول متأخر ومضغ اللبان فممنوعين في الكتاب."
       },
       {
         "q": "Selection criteria are used to",
@@ -4094,7 +4094,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Selection criteria بتستخدم لتقييم مدى ملاءمة المرشح للوظيفة، مش للإعلان عنها أو تدريب الموظفين."
       },
       {
         "q": "Application forms are legally defensible documents.",
@@ -4105,7 +4105,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: الكتاب بيقول صراحة إن Application forms وثائق Legally defensible."
       },
       {
         "q": "Stress interviews aim to assess",
@@ -4118,7 +4118,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Stress interview بيقيم قدرة المرشح على تحمل Pressure والتعامل مع المواقف المجهدة بهدوء."
       },
       {
         "q": "Effective selection helps organizations mainly to",
@@ -4131,7 +4131,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Effective selection بيساعد المنظمة تحقق أهدافها بتعيين أفضل الكفاءات، وده بيزود الإنتاجية والربحية."
       },
       {
         "q": "Essential criteria are optional requirements.",
@@ -4142,7 +4142,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Essential criteria مش اختيارية، دي الحد الأدنى الضروري ولازم كل متقدم يستوفي كل واحدة منها."
       },
       {
         "q": "Screening interview is the final step of selection.",
@@ -4153,7 +4153,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط: Screening interview خطوة مبكرة في الفرز، وSelection process بيكمل بعدها بالمقابلات والمراجع والفحص الطبي والاختيار النهائي."
       },
       {
         "q": "The interview is considered critical because it",
@@ -4166,7 +4166,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Interview هو أهم مكون في Selection process لأنه الأساس في تقييم Job-related knowledge, skills, and abilities للمتقدم."
       },
       {
         "q": "Medical examination protects the organization from legal claims.",
@@ -4177,7 +4177,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح: Physical examination بيحمي المنظمة من المطالبات غير المستحقة تحت Workman's Compensation Act ودعاوى التعويض."
       },
       {
         "q": "Appraisal interviews are usually conducted to",
@@ -4190,7 +4190,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "Appraisal interview بيناقش فيه المشرف والموظف تقييم الأداء وRemedial actions الممكنة، مش توظيف ناس جدد."
       },
       {
         "q": "During selection, which step is considered most critical for judging suitability and interpersonal behavior?",
@@ -4250,7 +4250,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "المدير لما يكون role model بيقدّم مثال كويس للموظفين يحتذوا بيه في الشغل والسلوك."
       },
       {
         "q": "A patient suddenly develops respiratory arrest. The nurse manager says loudly, “Start CPR immediately!” The manager is using:",
@@ -4274,7 +4274,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ delegation هو إعطاء سلطة للتصرف نيابة عن المدير، ولازم يصاحبها responsibility و accountability عن النتائج."
       },
       {
         "q": "Delegation requires:",
@@ -4287,7 +4287,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من مبادئ الـ delegation إن الـ responsibility المفوّضة لازم يصاحبها authority مناسبة، فالاتنين مطلوبين مع بعض."
       },
       {
         "q": "Clear assignments ensure:",
@@ -4300,7 +4300,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "التكليفات الواضحة بتخلي كل موظف فاهم المطلوب منه ومسؤولياته، وده أساس تعريف الـ directing."
       },
       {
         "q": "A motivating climate includes:",
@@ -4313,7 +4313,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "مكافأة السلوك المرغوب reward desired behavior من الطرق اللي الكتاب ذكرها لخلق motivating climate."
       },
       {
         "q": "The head nurse says to a staff nurse, “Could you please prepare the patient for surgery?” This is an example of:",
@@ -4339,7 +4339,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ directing هو مرحلة التنفيذ doing phase في الإدارة، لأنه بيحوّل الخطط لشغل فعلي."
       },
       {
         "q": "Communication in directing involves:",
@@ -4352,7 +4352,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ communication في الـ directing بيشمل الرسائل اللفظية verbal وغير اللفظية non-verbal زي الإيماءات والحالة الانفعالية."
       },
       {
         "q": "Accountability in delegation ensures:",
@@ -4365,7 +4365,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ accountability في الـ delegation معناها المحاسبة عن طرق التنفيذ والنتائج methods and results."
       },
       {
         "q": "Efficiency in organization is ensured by:",
@@ -4378,7 +4378,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من أهمية الـ directing إنه بيضمن كفاءة المنظمة ensure efficiency لما التوجيه يكون فعّال."
       },
       {
         "q": "Staff development activities include:",
@@ -4391,7 +4391,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "أنشطة الـ staff development بتتكون أساسًا من الـ training والـ education لتحسين معرفة ومهارات الموظفين."
       },
       {
         "q": "Sequential/serial interviews:",
@@ -4404,7 +4404,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ sequential/serial interview بيتم فيه مقابلة المرشح بالتتابع مع أكتر من interviewer وكل واحد بيقيّمه."
       },
       {
         "q": "Extrinsic Motivation defined as self-respect of accomplishment andpersonal growth. (True / False)",
@@ -4415,7 +4415,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن احترام الذات والإنجاز والنمو الشخصي ده intrinsic motivation، أما الـ extrinsic فمصدره خارجي زي المكافآت والعقاب."
       },
       {
         "q": "Intrinsic motivation comes from:",
@@ -4428,7 +4428,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ intrinsic motivation بييجي من جوّه الفرد وهدفه الإحساس بالإنجاز الشخصي personal accomplishment."
       },
       {
         "q": "Directing is only about giving orders to subordinates. (True / False)",
@@ -4439,7 +4439,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، الـ directing مش أوامر بس؛ ده إرشاد ومتابعة وتحفيز وتواصل وتفويض عشان الأهداف تتحقق."
       },
       {
         "q": "The main objective of directing is to:",
@@ -4452,7 +4452,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "هدف الـ directing إن المرؤوسين يفهموا المتوقع منهم من خلال الأوامر والتكليفات والتعليمات الواضحة."
       },
       {
         "q": "The Ability to Judgments in working through people including an understanding of motivation means:",
@@ -4465,7 +4465,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "القدرة على الحكم والتعامل من خلال الناس وفهم دوافعهم دي الـ human skills."
       },
       {
         "q": "A nurse manager creates a motivating environment by:",
@@ -4478,7 +4478,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "بناء teamwork ووضع group goals من وسائل خلق بيئة محفزة motivating environment حسب الكتاب."
       },
       {
         "q": "Conflicts are resolved as part of the directing process. (True / False)",
@@ -4489,7 +4489,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، حل النزاعات resolve conflict من تطبيقات الـ directing عند الـ nurse manager."
       },
       {
         "q": "A nurse has repeated conflicts with colleagues. The nurse manager meets her privately to discuss the problem and provide guidance. The method used is:",
@@ -4515,7 +4515,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ staff development خبرة تعليمية مخططة هدفها الموظف يؤدي شغله بفعالية أكبر ويطوّر مهاراته."
       },
       {
         "q": "Directing is the doing phase of management. (True / False)",
@@ -4526,7 +4526,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الكتاب بيوصف الـ directing إنه الـ doing phase أو نقطة الفعل في عملية الإدارة."
       },
       {
         "q": "Who exercises direction in nursing management?",
@@ -4539,7 +4539,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ direction بيمارسه كل أعضاء التسلسل التمريضي nursing hierarchy في كل المستويات، مش الإدارة العليا بس."
       },
       {
         "q": "Which element of directing involves providing guidance and influencing outcomes?",
@@ -4552,7 +4552,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ supervision هو الإشراف اللي بيشمل المتابعة والتوجيه والتأثير في نتيجة أداء الفرد."
       },
       {
         "q": "Supervision should rarely involve:",
@@ -4565,7 +4565,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ supervision المفروض يعتمد على الإقناع والإرشاد، والأوامر commands تُستخدم في حالات نادرة جدًا بس."
       },
       {
         "q": "Role modeling is a key responsibility of managers. (True / False)",
@@ -4576,7 +4576,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، إن المدير يكون role model للموظفين من مسؤولياته ومن تطبيقات الـ directing."
       },
       {
         "q": "Clear expectations help create a motivating environment. (True / False)",
@@ -4587,7 +4587,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الـ clear expectations وتوصيلها بفعالية من أول وسائل خلق motivating climate."
       },
       {
         "q": "Which is a method of communication in directing?",
@@ -4600,7 +4600,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ downward communication من قنوات التواصل في المنظمة، وبيسري من الإدارة للمرؤوسين."
       },
       {
         "q": "Supervision involves guiding and influencing staff performance. (True / False)",
@@ -4611,7 +4611,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الـ supervision بيشمل ملاحظة وتوجيه الأداء والتأثير في نتيجته guiding and influencing."
       },
       {
         "q": "A motivating environment is created by:",
@@ -4624,7 +4624,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ clear expectations بتخلي الموظف عارف المطلوب منه، وده بيخلق بيئة محفزة للشغل."
       },
       {
         "q": "Staff development is unrelated to training and education. (True / False)",
@@ -4635,7 +4635,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، الـ staff development مرتبط مباشرة بالـ training والـ education لتحسين معرفة ومهارة الموظف."
       },
       {
         "q": "Which principle is essential for effective delegation?",
@@ -4648,7 +4648,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "أول مبدأ في الـ delegation هو know yourself and team members، يعني تعرف نفسك وفريقك وقدراتهم قبل التفويض."
       },
       {
         "q": "Democratic management is essential in supervision. (True / False)",
@@ -4659,7 +4659,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الكتاب بيقول إن الـ democratic management أساسية في الـ supervision بدل إعطاء الأوامر."
       },
       {
         "q": "The nurse manager discusses with experienced nurses a better way to reduce medication errors and asks for their opinions. This method is:",
@@ -4685,7 +4685,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "حل النزاعات من مسؤوليات الـ nurse manager ضمن تطبيقات الـ directing، مش شغل الـ HR بس."
       },
       {
         "q": "Horizontal communication flows:",
@@ -4698,7 +4698,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ horizontal communication بيكون بين الزملاء peers في نفس المستوى التنظيمي."
       },
       {
         "q": "Methods of directing include:",
@@ -4711,7 +4711,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "طرق الـ directing بتشمل commands و suggestions و counseling وكمان request، فالإجابة all of the above."
       },
       {
         "q": "Democratic management in supervision emphasizes:",
@@ -4724,7 +4724,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ democratic management في الإشراف بيعتمد على إقناع وإرشاد الموظفين persuading and guiding، والأوامر نادرة."
       },
       {
         "q": "Motivation can be intrinsic or extrinsic. (True / False)",
@@ -4735,7 +4735,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الـ motivation نوعين: intrinsic من جوّه الفرد و extrinsic من برّه."
       },
       {
         "q": "Extrinsic motivation comes from:",
@@ -4748,7 +4748,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ extrinsic motivation بييجي من برّه الفرد على شكل مكافآت أو حوافز external rewards or incentives."
       },
       {
         "q": "Direction is exercised by all levels of nursing management. (True / False)",
@@ -4759,7 +4759,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الـ direction بيمارسه كل مستويات الإدارة التمريضية: top و middle و first level."
       },
       {
         "q": "A one-to-one interview is:",
@@ -4772,7 +4772,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ one-to-one interview هو المقابلة التقليدية وجهًا لوجه face to face بين الـ interviewer والمرشح."
       },
       {
         "q": "Delegation can be done without reviewing results. (True / False)",
@@ -4783,7 +4783,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، من مبادئ الـ delegation تقييم ومراجعة اللي حصل وقياس النتائج evaluate-review results."
       },
       {
         "q": "Directing in management primarily involves:",
@@ -4796,7 +4796,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ directing أساسًا إصدار أوامر وتعليمات وإرشاد المرؤوسين issuing orders and guiding subordinates لتحقيق الأهداف."
       },
       {
         "q": "Effective directing ensures organizational efficiency ( ) (True / False)",
@@ -4807,7 +4807,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، من أهمية الـ directing إنه بيضمن كفاءة المنظمة ensure efficiency."
       },
       {
         "q": "Extrinsic motivation comes from outside the individual. (True / False)",
@@ -4818,7 +4818,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، الـ extrinsic motivation مصدره خارج الفرد، زي المكافآت أو العقاب."
       },
       {
         "q": "Which is a method a manager uses to direct subordinates?",
@@ -4831,7 +4831,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "المدير بيوجّه مرؤوسيه بطرق منها request و suggestion و counseling، فالإجابة all of the above."
       },
       {
         "q": "A head nurse explains a new procedure, demonstrates it, and encourages questions before implementation. She is mainly performing:",
@@ -4891,7 +4891,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من صفات Temperament عند القائد الجيد إنه يكون Calm and charismatic، يعني هادي وعنده حضور مؤثر، مش متكبر ولا عدواني."
       },
       {
         "q": "Bureaucratic leadership relies on:",
@@ -4904,7 +4904,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Bureaucratic leadership بيعتمد على Organizational policies and rules في تحديد الأهداف وتوجيه الشغل، لأنه لا يثق في قرارات الـ followers ولا حتى في قراراته الشخصية."
       },
       {
         "q": "In a highly experienced nursing team, the nurse manager provides little direction, allows nurses to decide how to complete their work, and only offers support when asked. Over time, some staff become less motivated. Which style is this?",
@@ -4930,7 +4930,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Interpersonal relationships معناها إن القائد يظهر Supportive and caring behavior تجاه مرؤوسيه، ويسمعهم ويراعي احتياجاتهم."
       },
       {
         "q": "A nurse manager promises rewards for meeting performance targets and applies penalties when staff fail to achieve required outcomes. The relationship with staff is based on clear exchanges. This style is:",
@@ -4954,7 +4954,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن الـ Informal leadership بيتمارس من غير سلطة رسمية أو منصب إداري محدد، وبيعتمد على المعرفة والمهارات الشخصية والإقناع."
       },
       {
         "q": "Communication in leadership:",
@@ -4967,7 +4967,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Communication أساسية في القيادة لأنها بتوصّل Vision القائد للـ followers وبتأثر فيهم عشان يفهموها ويشتغلوا لتحقيقها."
       },
       {
         "q": "Democratic leaders encourage participation in decision-making.",
@@ -4978,7 +4978,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن الـ Democratic leader بيشجع مشاركة الفريق في Decision-making، والقرارات بتتاخد بمشاركة الأغلبية مش من القائد لوحده."
       },
       {
         "q": "Transformational leaders inspire followers to go beyond self-interest.",
@@ -4989,7 +4989,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن الـ Transformational leader بيلهم الـ followers يتجاوزوا Self-interest ويركزوا على مصلحة المنظمة ككل."
       },
       {
         "q": "Laissez-faire disadvantage:",
@@ -5002,7 +5002,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من عيوب Laissez-faire إن غياب التوجيه ممكن يسبب Apathy and disinterest عند الفريق، يعني لامبالاة وفقدان اهتمام بالشغل."
       },
       {
         "q": "Transformational leadership style:",
@@ -5015,7 +5015,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Transformational leadership بيقوم على إلهام الـ followers عشان يتحركوا Beyond self-interest لصالح المنظمة، مش على المكافأة والعقاب بس."
       },
       {
         "q": "Autocratic type of leadership allows free interaction between leader and subordinates.",
@@ -5026,7 +5026,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن الـ Autocratic leadership فيه تحكم قوي وتواصل نازل من القائد للمرؤوسين، ومفيهوش تفاعل حر أو مشاركة حقيقية منهم."
       },
       {
         "q": "Leadership style is not influenced by situation or followers.",
@@ -5037,7 +5037,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Leadership style بيتأثر بالموقف Situation وبطبيعة الـ followers، وكل موقف ممكن يحتاج أسلوب مختلف."
       },
       {
         "q": "Situation in leadership:",
@@ -5050,7 +5050,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Situation هو اللي بيحدد الأسلوب المناسب، لأن اللي ينفع في موقف ممكن ما ينفعش في موقف تاني، والقائد لازم يختار Style حسب الظروف."
       },
       {
         "q": "Transactional leadership style:",
@@ -5063,7 +5063,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Transactional leadership قائم على اتفاق أو Contract مع الموظفين، فيه Rewards and punishment مرتبطة بالجهد والنتائج Effort and results."
       },
       {
         "q": "Goals in leadership:",
@@ -5076,7 +5076,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "أهداف المنظمة وأهداف الفرد ممكن تكون Congruent متوافقة أو Conflicting متعارضة، وده بيخلق توتر بيحتاج تدخل قيادي."
       },
       {
         "q": "Leadership can be defined as the regulation of activities inaccordance with the requirements of plan.",
@@ -5087,7 +5087,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن تنظيم الأنشطة طبقًا للخطة ده تعريف Controlling، أما Leadership فهي عملية تأثير في الآخرين لتحقيق أهداف المنظمة."
       },
       {
         "q": "Leadership is the process of influencing others to achieve organizational objectives.",
@@ -5098,7 +5098,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Leadership هي Influencing process بين القائد والـ followers لتحقيق Organizational objectives."
       },
       {
         "q": "Laissez-faire leaders provide little guidance and control.",
@@ -5109,7 +5109,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Laissez-faire leader بيدي توجيه وتحكم قليل جدًا أو معدوم Little or no direction/control وبيسيب الفريق يقرر بنفسه."
       },
       {
         "q": "Professionalism in leadership includes:",
@@ -5122,7 +5122,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Professionalism تشمل الالتزام بالمهنة والحفاظ على السرية Maintaining confidentiality، مش تجاهل الأخلاقيات أو الفريق."
       },
       {
         "q": "A leader must consider the followers’ perspective because:",
@@ -5135,7 +5135,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن الـ Followers هم اللي بيقبلوا القائد أو يرفضوه، وهم اللي بيحددوا قوته الشخصية Leader's personal power."
       },
       {
         "q": "Democratic leadership style assumes:",
@@ -5148,7 +5148,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Democratic style بيفترض إن الأفراد عندهم دافع داخلي Internal motivation وعايزين يشاركوا بفاعلية في القرارات وإنجاز الشغل."
       },
       {
         "q": "Laissez-faire advantage:",
@@ -5161,7 +5161,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من مزايا Laissez-faire إنه بيشجع Creativity and productivity، لأن أعضاء الفريق بيكونوا Self-directed وعندهم حرية في إنجاز الشغل."
       },
       {
         "q": "Goals may conflict between individual nurses and organizations, requiring leadership intervention.",
@@ -5172,7 +5172,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن أهداف الممرضة الفردية ممكن تتعارض مع أهداف المنظمة، وساعتها بيحصل Tension وبيبقى فيه احتياج لتدخل Leadership."
       },
       {
         "q": "Ms. Caputo learns that some leaders are transactional leaders. Which of the following does NOT characterize a transactional leader?",
@@ -5196,7 +5196,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Advocacy من صفات القائد الجيد، بيدافع عن فريق التمريض والمرضى والتعليم التمريضي وحقوقهم."
       },
       {
         "q": "There have been several patient complaints that the staff members of the unit are disorganized and that \"no one seems to know what to do or when to do it.\" The staff members concur that they don't have a real sense of direction and guidance from their leader. Which type of leadership is this unit experiencing?",
@@ -5222,7 +5222,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Informal leadership بيتمارس من غير Specified management role، وبيعتمد على أفكار الشخص المقنعة ومعرفته ومهاراته في توجيه الآخرين."
       },
       {
         "q": "In an intensive care unit, the nurse manager makes all decisions alone, gives strict orders, expects immediate obedience, and does not allow staff to participate in decision-making. Criticism is usually punitive, but work productivity is high. Which leadership style is demonstrated?",
@@ -5248,7 +5248,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "القائد الجيد في التمريض لازم يكون Consistent وFair وقادر على التواصل Able to communicate مع الفريق، مش بيقرر لوحده أو بيتهرب من المسؤولية."
       },
       {
         "q": "Effective leadership is most closely associated with:",
@@ -5261,7 +5261,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "القيادة الفعالة مرتبطة بتحقيق Organizational goals عن طريق التأثير في الفريق، مش بتجاهل احتياجاتهم أو تقليل التفاعل معاهم."
       },
       {
         "q": "Credibility and professionalism are key qualities of a good leader.",
@@ -5272,7 +5272,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Credibility وProfessionalism من الصفات الأساسية للقائد الجيد في الكتاب، بجانب القدرات الإدارية والعلاقات الإنسانية."
       },
       {
         "q": "Stephanie considers shifting to transformational leadership. Which of the following statements best describes this type of leadership?",
@@ -5324,7 +5324,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Formal leadership بيمارسها ممرض عنده Legitimate authority من المنظمة وموصوفة في Job description."
       },
       {
         "q": "Leadership does not impact organizational success or failure.",
@@ -5335,7 +5335,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Leadership من أهم العوامل، وأحيانًا العامل الوحيد، اللي بيحدد نجاح المنظمة أو فشلها Organizational success or failure."
       },
       {
         "q": "Communication is essential for effective leadership.",
@@ -5346,7 +5346,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Communication أساسية لعملية التأثير، وبيها بتوصل رؤية القائد ورسالته للـ followers."
       },
       {
         "q": "Managerial abilities of a leader include:",
@@ -5359,7 +5359,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Managerial abilities تشمل Planning وOrganizing وDecision making بفاعلية، ومساعدة المرؤوسين في حل المشكلات."
       },
       {
         "q": "Leadership style selection depends on:",
@@ -5372,7 +5372,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "اختيار Leadership style بيعتمد على Situation والأهداف Goals واحتياجات الـ followers، مش على العادة أو مزاج القائد بس."
       },
       {
         "q": "A nurse leader motivates staff by sharing a clear vision for improving patient safety, encourages professional growth, and inspires nurses to put organizational goals above personal interests. Which leadership style is illustrated?",
@@ -5396,7 +5396,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن Bureaucratic leader لا يثق في الـ followers ولا في نفسه لاتخاذ القرارات، فبيعتمد على Policies and rules."
       },
       {
         "q": "Good communication in leadership requires:",
@@ -5409,7 +5409,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "التواصل الجيد محتاج اختيار قناة مناسبة Proper channel ومراعاة إدراك المستقبل Receiver's perception، لأن الرسالة بتتفلتر من خلال إدراكه."
       },
       {
         "q": "Democratic leadership disadvantage:",
@@ -5422,7 +5422,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من عيوب Democratic leadership إن مشاورة ناس كتير بتاخد وقت أطول في اتخاذ القرار، وده ممكن يضايق اللي عايزين قرار سريع."
       },
       {
         "q": "Autocratic leadership disadvantage:",
@@ -5435,7 +5435,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من عيوب Autocratic leadership إن فرصة الـ followers في إبداء الرأي Input أو تلقي Feedback قليلة جدًا."
       },
       {
         "q": "Advocacy as a leadership quality means:",
@@ -5448,7 +5448,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Advocacy معناها دعم فريق التمريض والتعليم التمريضي والمرضى والدفاع عن حقوقهم، مش تجاهل احتياجات الآخرين."
       },
       {
         "q": "Autocratic leaders make all decisions and use coercion.",
@@ -5459,7 +5459,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Autocratic leader بياخد كل القرارات بنفسه وبيستخدم Coercion والعقاب والتوجيه المباشر لتغيير سلوك الـ followers."
       },
       {
         "q": "Transactional leaders focus on rewards and punishments.",
@@ -5470,7 +5470,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "صح، لأن Transactional leader بيركز على Rewards and punishments المرتبطة بجهد الموظفين ونتائجهم."
       },
       {
         "q": "Credibility in leadership means:",
@@ -5483,7 +5483,7 @@
         "a": [
           0
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Credibility معناها إن القائد يكون Role model وCreative thinker وبيفكر لقدام Forward thinking وبيأثر في الآخرين."
       },
       {
         "q": "Leadership in healthcare is important because it:",
@@ -5496,7 +5496,7 @@
         "a": [
           3
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "لأن Leadership عامل رئيسي بيحدد Organizational success or failure، خصوصًا في بيئة الرعاية الصحية المتغيرة والمعقدة."
       },
       {
         "q": "Leadership is the pattern of behaviors, engaged in, by the leader when dealing with employees.",
@@ -5518,7 +5518,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "غلط، لأن القائد الجيد بيرحب بالآراء المختلفة Welcomes different opinions وبيسمع مرؤوسيه، مش بيتجاهل آراءهم دايمًا."
       },
       {
         "q": "Democratic leadership advantage:",
@@ -5531,7 +5531,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من مزايا Democratic leadership إنه بيشجع Communication وConsensus وTeamwork بين أعضاء الفريق."
       },
       {
         "q": "Autocratic leadership advantage includes:",
@@ -5544,7 +5544,7 @@
         "a": [
           2
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "من مزايا Autocratic leadership إن تصرفات المجموعة بتكون Well-defined and predictable، يعني محددة ومتوقعة بسبب التحكم القوي."
       },
       {
         "q": "Laissez-faire leadership is characterized by:",
@@ -5557,7 +5557,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Laissez-faire بيتميز بـ Minimal control وAutonomy عالية، والقرارات متوزعة على أعضاء المجموعة من غير توجيه من القائد."
       },
       {
         "q": "Autocratic leadership assumes:",
@@ -5570,7 +5570,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "الـ Autocratic style بيفترض إن الأفراد بيتحركوا بقوى خارجية External forces زي السلطة Power والحاجة للموافقة Need for approval."
       },
       {
         "q": "Key elements of leadership include:",
@@ -5583,7 +5583,7 @@
         "a": [
           1
         ],
-        "e": "راجع شرح المحاضرة في النقطة دي."
+        "e": "عناصر Leadership الخمسة هي: Leader وFollower وCommunication وSituation وGoal."
       },
       {
         "q": "In a cardiac arrest, the team leader gives short direct orders and expects immediate action. This leadership style is most appropriate here:",
