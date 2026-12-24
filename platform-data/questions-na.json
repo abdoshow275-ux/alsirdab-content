@@ -8254,6 +8254,63 @@
           2
         ],
         "e": "Professional associations are an external source, while promotion, transfer, and internal announcement are internal sources.\n@@AR@@\nالجمعيات المهنية Professional associations مصدر خارجي، أما الترقية والنقل والإعلان الداخلي فمصادر داخلية."
+      },
+      {
+        "q": "The use of internal job postings as a recruitment source mainly supports",
+        "o": [
+          "Workforce diversity and external innovation",
+          "Transparency and employee career development",
+          "Costly and time-consuming processes",
+          "Outsourcing of staff requirements"
+        ],
+        "a": [
+          1
+        ],
+        "e": "Internal job postings announce vacancies to current employees, which supports transparency and employee career development.\n@@AR@@\nالإعلان الداخلي عن الوظائف الشاغرة يدعم الشفافية وتطوير المسار المهني للموظفين الحاليين."
+      },
+      {
+        "q": "A manager is anyone who uses interpersonal skills to influence others to accomplish a specific goal",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": [
+          1
+        ],
+        "e": "False: this is the definition of a Leader, who influences others through interpersonal skills; a manager works through formal authority and management functions.\n@@AR@@\nخطأ: ده تعريف Leader اللي بيأثر في الآخرين بمهاراته الشخصية، أما Manager فيعمل بالسلطة الرسمية ووظائف الإدارة."
+      },
+      {
+        "q": "Positive energetic, hard worker, happy and enthusiastic is from the nature of leader",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": [
+          0
+        ],
+        "e": "True: being positive, energetic, hardworking, happy, and enthusiastic is part of the nature of a leader.\n@@AR@@\nصح: الإيجابية والنشاط والاجتهاد والسعادة والحماس من طبيعة القائد."
+      },
+      {
+        "q": "A good leader is characterized by not being too quick to judge others",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": [
+          0
+        ],
+        "e": "True: a good leader is not too quick to judge others; he listens and understands before making judgments.\n@@AR@@\nصح: القائد الجيد لا يتسرع في الحكم على الآخرين، بل يستمع ويفهم قبل أن يحكم."
+      },
+      {
+        "q": "Leadership style defined as the ability of developing and communicating a vision to a group of people that will make that vision true",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": [
+          1
+        ],
+        "e": "False: developing and communicating a vision is the definition of Leadership; Leadership style is the pattern of behaviors the leader engages in when dealing with employees.\n@@AR@@\nخطأ: تطوير الرؤية وتوصيلها هو تعريف Leadership، أما Leadership style فهو نمط سلوك القائد عند التعامل مع الموظفين."
       }
     ]
   },
