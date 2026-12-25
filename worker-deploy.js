@@ -36,12 +36,16 @@ function isValidEmail(e) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normEmail(e)
 let emailColsReady = false;
 async function ensureEmailColumns(env) {
   if (emailColsReady) return;
-  const info = await env.DB.prepare("PRAGMA table_info(users)").all();
-  const cols = (info.results || []).map(r => r.name);
-  if (!cols.includes("email"))
-    await env.DB.prepare("ALTER TABLE users ADD COLUMN email TEXT").run();
-  await env.DB.prepare("CREATE TABLE IF NOT EXISTS password_reset_codes (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL, code_hash TEXT NOT NULL, salt TEXT NOT NULL, expires_at INTEGER NOT NULL, attempts INTEGER DEFAULT 0, used INTEGER DEFAULT 0, created_at TEXT DEFAULT CURRENT_TIMESTAMP)").run();
-  await env.DB.prepare("CREATE TABLE IF NOT EXISTS password_reset_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, ip TEXT, email TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP)").run();
+  try {
+    const info = await env.DB.prepare("PRAGMA table_info(users)").all();
+    const cols = (info.results || []).map(r => r.name);
+    if (!cols.includes("email"))
+      await env.DB.prepare("ALTER TABLE users ADD COLUMN email TEXT").run();
+    await env.DB.prepare("CREATE TABLE IF NOT EXISTS password_reset_codes (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL, code_hash TEXT NOT NULL, salt TEXT NOT NULL, expires_at INTEGER NOT NULL, attempts INTEGER DEFAULT 0, used INTEGER DEFAULT 0, created_at TEXT DEFAULT CURRENT_TIMESTAMP)").run();
+    await env.DB.prepare("CREATE TABLE IF NOT EXISTS password_reset_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, ip TEXT, email TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP)").run();
+  } catch (e) {
+    /* D1 daily write quota exhausted: schema already exists, keep serving reads */
+  }
   emailColsReady = true;
 }
 async function sendResetEmail(env, toEmail, code) {
@@ -76,13 +80,78 @@ async function sendResetEmail(env, toEmail, code) {
   }
   return false; // no email provider configured on the Worker
 }
+/* ---------- KV overflow accounts ----------
+   D1 free plan allows 100k rows written/day per account. When that quota is
+   exhausted (2026-12-25 exam eve), new registrations and sessions fall back
+   to Workers KV (separate free quota: 1,000 writes/day) so signup keeps
+   working. Overflow users are migrated into D1 automatically on their first
+   login after the quota resets (00:00 UTC). Existing D1 data is untouched. */
+function overflowId(email) {
+  let h = 5381;
+  const s = String(email || "");
+  for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+  return -(h % 1000000000) - 1;
+}
+async function kvGetJson(env, key) {
+  if (!env.OVERFLOW) return null;
+  try {
+    const v = await env.OVERFLOW.get(key);
+    return v ? JSON.parse(v) : null;
+  } catch (e) { return null; }
+}
+async function kvOverflowUser(env, email) {
+  const u = await kvGetJson(env, "user:" + normEmail(email));
+  if (!u) return null;
+  u.id = overflowId(u.email);
+  u.overflow = 1;
+  return u;
+}
+async function kvCreateSession(env, user) {
+  const token = crypto.randomUUID() + crypto.randomUUID();
+  await env.OVERFLOW.put("session:" + token, JSON.stringify({
+    id: user.id, name: user.name, contact: user.contact,
+    email: user.email || null, overflow: user.overflow ? 1 : 0
+  }), { expirationTtl: 30 * 24 * 3600 });
+  return token;
+}
+async function createSession(env, user) {
+  const token = crypto.randomUUID() + crypto.randomUUID();
+  try {
+    await env.DB.prepare("INSERT INTO sessions (token, user_id) VALUES (?, ?)").bind(token, user.id).run();
+    return token;
+  } catch (e) {
+    if (!env.OVERFLOW) throw e;
+    return kvCreateSession(env, user);
+  }
+}
+async function migrateOverflowUser(env, kvUser) {
+  /* Returns the D1 user row if migration succeeded, else null. */
+  try {
+    const ins = await env.DB.prepare("INSERT INTO users (name, contact, pass_hash, salt, email) VALUES (?, ?, ?, ?, ?)")
+      .bind(kvUser.name, kvUser.contact, kvUser.pass_hash, kvUser.salt, kvUser.email).run();
+    const id = ins.meta.last_row_id;
+    try {
+      const prog = await kvGetJson(env, "progress:" + kvUser.email);
+      if (prog) await env.DB.prepare("INSERT INTO progress (user_id, data, updated_at) VALUES (?, ?, CURRENT_TIMESTAMP) ON CONFLICT(user_id) DO UPDATE SET data = excluded.data, updated_at = CURRENT_TIMESTAMP").bind(id, JSON.stringify(prog)).run();
+    } catch (e) {}
+    try { await env.OVERFLOW.delete("user:" + kvUser.email); } catch (e) {}
+    try { await env.OVERFLOW.delete("progress:" + kvUser.email); } catch (e) {}
+    return { id, name: kvUser.name, contact: kvUser.contact, email: kvUser.email };
+  } catch (e) { return null; }
+}
 async function authUser(request, env) {
   const h = request.headers.get("authorization") || "";
   const token = h.replace(/^Bearer\s+/i, "");
   if (!token) return null;
   await ensureEmailColumns(env);
-  const row = await env.DB.prepare("SELECT u.id, u.name, u.contact, u.email FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ? AND NOT EXISTS (SELECT 1 FROM bans b WHERE b.user_id = u.id OR b.contact = u.contact)").bind(token).first();
-  return row || null;
+  try {
+    const row = await env.DB.prepare("SELECT u.id, u.name, u.contact, u.email FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ? AND NOT EXISTS (SELECT 1 FROM bans b WHERE b.user_id = u.id OR b.contact = u.contact)").bind(token).first();
+    if (row) return row;
+  } catch (e) {}
+  const kvSession = await kvGetJson(env, "session:" + token);
+  if (kvSession && !(await isUserBanned(env, kvSession.overflow ? null : kvSession.id, kvSession.contact).catch(() => false)))
+    return kvSession;
+  return null;
 }
 /* ---------- Web Push (VAPID + RFC 8291 aes128gcm) ---------- */
 function b64urlToBytes(s) {
@@ -429,13 +498,24 @@ export default {
         if (exists) return json({ error: "الحساب ده موجود أصلًا، سجل دخول" }, 409);
         const emailTaken = await env.DB.prepare("SELECT id FROM users WHERE email = ?").bind(em).first();
         if (emailTaken) return json({ error: "فيه حساب بالإيميل ده أصلًا، سجل دخول أو استخدم إيميل تاني" }, 409);
+        if (await kvOverflowUser(env, em)) return json({ error: "فيه حساب بالإيميل ده أصلًا، سجل دخول أو استخدم إيميل تاني" }, 409);
         const salt = crypto.randomUUID();
         const hash = await hashPass(password, salt);
-        const ins = await env.DB.prepare("INSERT INTO users (name, contact, pass_hash, salt, email) VALUES (?, ?, ?, ?, ?)").bind(String(name).trim(), c, hash, salt, em).run();
-        const userId = ins.meta.last_row_id;
-        const token = crypto.randomUUID() + crypto.randomUUID();
-        await env.DB.prepare("INSERT INTO sessions (token, user_id) VALUES (?, ?)").bind(token, userId).run();
-        return json({ token, user: { id: userId, name: String(name).trim(), contact: c, email: em } });
+        const nm = String(name).trim();
+        try {
+          const ins = await env.DB.prepare("INSERT INTO users (name, contact, pass_hash, salt, email) VALUES (?, ?, ?, ?, ?)").bind(nm, c, hash, salt, em).run();
+          const user = { id: ins.meta.last_row_id, name: nm, contact: c, email: em };
+          const token = await createSession(env, user);
+          return json({ token, user });
+        } catch (e) {
+          /* D1 write quota exhausted: register into KV overflow instead */
+          if (!env.OVERFLOW) throw e;
+          const rec = { name: nm, contact: c, email: em, pass_hash: hash, salt, created_at: new Date().toISOString() };
+          await env.OVERFLOW.put("user:" + em, JSON.stringify(rec));
+          const user = { id: overflowId(em), name: nm, contact: c, email: em, overflow: 1 };
+          const token = await kvCreateSession(env, user);
+          return json({ token, user: { id: user.id, name: nm, contact: c, email: em } });
+        }
       }
       if (path === "/api/account/email" && request.method === "POST") {
         const auth = await authUser(request, env);
@@ -443,6 +523,7 @@ export default {
         const { email } = await request.json();
         const em = normEmail(email);
         if (!isValidEmail(em)) return json({ error: "اكتب إيميل صح" }, 400);
+        if (auth.overflow) return json({ error: "تغيير الإيميل هيبقى متاح بعد شوية، جرب تاني لاحقًا" }, 503);
         const taken = await env.DB.prepare("SELECT id FROM users WHERE email = ? AND id != ?").bind(em, auth.id).first();
         if (taken) return json({ error: "فيه حساب تاني بالإيميل ده" }, 409);
         await env.DB.prepare("UPDATE users SET email = ? WHERE id = ?").bind(em, auth.id).run();
@@ -454,6 +535,11 @@ export default {
         const { name } = await request.json();
         const nm = String(name || "").trim().replace(/\s+/g, " ");
         if (nm.length < 2 || nm.length > 80) return json({ error: "اكتب اسم من حرفين لـ80 حرف" }, 400);
+        if (auth.overflow) {
+          const u = await kvOverflowUser(env, auth.email);
+          if (u) await env.OVERFLOW.put("user:" + u.email, JSON.stringify({ name: nm, contact: u.contact, email: u.email, pass_hash: u.pass_hash, salt: u.salt, created_at: u.created_at || new Date().toISOString() }));
+          return json({ ok: true, name: nm });
+        }
         await env.DB.prepare("UPDATE users SET name = ? WHERE id = ?").bind(nm, auth.id).run();
         try { await env.DB.prepare("UPDATE exam_results SET user_name = ? WHERE user_id = ?").bind(nm, auth.id).run(); } catch (e) {}
         return json({ ok: true, name: nm });
@@ -522,13 +608,22 @@ export default {
         const { contact, password } = await request.json();
         const c = normContact(contact);
         await ensureEmailColumns(env);
-        const user = await env.DB.prepare("SELECT * FROM users WHERE contact = ? OR email = ?").bind(c, c).first();
+        let user = await env.DB.prepare("SELECT * FROM users WHERE contact = ? OR email = ?").bind(c, c).first();
+        if (!user) user = await kvOverflowUser(env, c);
         if (!user) return json({ error: "الحساب مش موجود" }, 404);
         const hash = await hashPass(String(password || ""), user.salt);
         if (hash !== user.pass_hash) return json({ error: "كلمة السر غلط" }, 401);
-        if (await isUserBanned(env, user.id, user.contact)) { await banIpForUser(request, env, user); await env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id).run(); return bannedResponse(path); }
-        const token = crypto.randomUUID() + crypto.randomUUID();
-        await env.DB.prepare("INSERT INTO sessions (token, user_id) VALUES (?, ?)").bind(token, user.id).run();
+        if (await isUserBanned(env, user.overflow ? null : user.id, user.contact)) {
+          if (!user.overflow) {
+            try { await banIpForUser(request, env, user); await env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id).run(); } catch (e) {}
+          }
+          return bannedResponse(path);
+        }
+        if (user.overflow) {
+          const migrated = await migrateOverflowUser(env, user);
+          if (migrated) user = migrated;
+        }
+        const token = await createSession(env, user);
         return json({ token, user: { id: user.id, name: user.name, contact: user.contact, email: user.email || null } });
       }
       if (path === "/api/change-password" && request.method === "POST") {
@@ -536,14 +631,22 @@ export default {
         if (!auth) return json({ error: "مش مسجل دخول" }, 401);
         const { currentPassword, newPassword } = await request.json();
         if (!newPassword || newPassword.length < 6) return json({ error: "كلمة السر الجديدة 6 حروف على الأقل" }, 400);
-        const user = await env.DB.prepare("SELECT * FROM users WHERE id = ?").bind(auth.id).first();
+        const user = auth.overflow
+          ? await kvOverflowUser(env, auth.email)
+          : await env.DB.prepare("SELECT * FROM users WHERE id = ?").bind(auth.id).first();
+        if (!user) return json({ error: "مش مسجل دخول" }, 401);
         const hash = await hashPass(String(currentPassword || ""), user.salt);
         if (hash !== user.pass_hash) return json({ error: "كلمة السر الحالية غلط" }, 401);
         const salt = crypto.randomUUID();
         const newHash = await hashPass(newPassword, salt);
+        if (auth.overflow) {
+          const rec = { name: user.name, contact: user.contact, email: user.email, pass_hash: newHash, salt, created_at: user.created_at || new Date().toISOString() };
+          await env.OVERFLOW.put("user:" + user.email, JSON.stringify(rec));
+          return json({ ok: true });
+        }
         await env.DB.prepare("UPDATE users SET pass_hash = ?, salt = ? WHERE id = ?").bind(newHash, salt, user.id).run();
         const token = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
-        await env.DB.prepare("DELETE FROM sessions WHERE user_id = ? AND token != ?").bind(user.id, token).run();
+        try { await env.DB.prepare("DELETE FROM sessions WHERE user_id = ? AND token != ?").bind(user.id, token).run(); } catch (e) {}
         return json({ ok: true });
       }
       if (path === "/api/chat" && request.method === "POST") {
@@ -606,12 +709,16 @@ ${context}`;
       }
       if (path === "/api/logout" && request.method === "POST") {
         const token = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
-        if (token) await env.DB.prepare("DELETE FROM sessions WHERE token = ?").bind(token).run();
+        if (token) {
+          try { await env.DB.prepare("DELETE FROM sessions WHERE token = ?").bind(token).run(); } catch (e) {}
+          if (env.OVERFLOW) { try { await env.OVERFLOW.delete("session:" + token); } catch (e) {} }
+        }
         return json({ ok: true });
       }
       if (path === "/api/progress" && request.method === "GET") {
         const user = await authUser(request, env);
         if (!user) return json({ error: "مش مسجل دخول" }, 401);
+        if (user.overflow) return json({ data: await kvGetJson(env, "progress:" + user.email) });
         const row = await env.DB.prepare("SELECT data FROM progress WHERE user_id = ?").bind(user.id).first();
         return json({ data: row ? JSON.parse(row.data) : null });
       }
@@ -619,6 +726,16 @@ ${context}`;
         const user = await authUser(request, env);
         if (!user) return json({ error: "مش مسجل دخول" }, 401);
         const { data } = await request.json();
+        if (user.overflow) {
+          /* KV writes are capped at 1,000/day: only persist when results-level
+             progress changed, not on every draft keystroke save. */
+          const key = "progress:" + user.email;
+          const prev = await kvGetJson(env, key);
+          const sig = d => JSON.stringify(d ? [d.history || [], d.best || {}, d.completedLectures || {}, d.badges || {}] : null);
+          if (!prev || sig(prev) !== sig(data || {}))
+            await env.OVERFLOW.put(key, JSON.stringify(data || {}));
+          return json({ ok: true });
+        }
         await env.DB.prepare("INSERT INTO progress (user_id, data, updated_at) VALUES (?, ?, CURRENT_TIMESTAMP) ON CONFLICT(user_id) DO UPDATE SET data = excluded.data, updated_at = CURRENT_TIMESTAMP").bind(user.id, JSON.stringify(data || {})).run();
         try {
           const hist = (data && Array.isArray(data.history)) ? data.history : [];
