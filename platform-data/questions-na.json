@@ -8869,9 +8869,9 @@
           "False"
         ],
         "a": [
-          0
+          1
         ],
-        "e": "True: planning has Primacy, precedes the other management functions, and they are built on it.\n@@AR@@\nصح: التخطيط له الأسبقية (Primacy) وبيسبق باقي وظائف الإدارة وبيقوم عليها."
+        "e": "False: planning is first (primacy) and precedes the other functions, but it is not the most important; all management functions are important.\n@@AR@@\nغلط: التخطيط أول وظيفة وله الأسبقية (Primacy) وبيسبق باقي الوظائف، بس مش أهم وظيفة؛ كل وظائف الإدارة مهمة."
       },
       {
         "q": "Which of the following is one of the importance of direction?",
