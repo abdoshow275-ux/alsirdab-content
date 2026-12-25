@@ -622,12 +622,23 @@ ${context}`;
         await env.DB.prepare("INSERT INTO progress (user_id, data, updated_at) VALUES (?, ?, CURRENT_TIMESTAMP) ON CONFLICT(user_id) DO UPDATE SET data = excluded.data, updated_at = CURRENT_TIMESTAMP").bind(user.id, JSON.stringify(data || {})).run();
         try {
           const hist = (data && Array.isArray(data.history)) ? data.history : [];
-          for (const h of hist) {
-            if (!h || typeof h !== "object") continue;
-            const score = Number(h.score) || 0, total = Number(h.total) || 0, at = Number(h.at) || 0;
-            const pct = total ? Math.round(score / total * 1000) / 10 : 0;
-            const created = at ? new Date(at).toISOString().slice(0, 19).replace("T", " ") : null;
-            await env.DB.prepare("INSERT OR IGNORE INTO exam_results (user_id, user_name, exam_title, set_id, score, total, percent, attempt_at, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP))").bind(user.id, user.name, String(h.title || h.setId || "امتحان"), String(h.setId || ""), score, total, pct, at, created).run();
+          if (hist.length) {
+            /* Only insert attempts not already stored: re-inserting the whole
+               history on every progress save burned D1's free daily write
+               quota (100k rows/day) and broke registration on 2026-12-25. */
+            const existing = await env.DB.prepare("SELECT set_id, score, total, attempt_at FROM exam_results WHERE user_id = ?").bind(user.id).all();
+            const seen = new Set((existing.results || []).map(r => [r.set_id, r.score, r.total, r.attempt_at].join("|")));
+            for (const h of hist) {
+              if (!h || typeof h !== "object") continue;
+              const score = Number(h.score) || 0, total = Number(h.total) || 0, at = Number(h.at) || 0;
+              const setId = String(h.setId || "");
+              const key = [setId, score, total, at].join("|");
+              if (seen.has(key)) continue;
+              seen.add(key);
+              const pct = total ? Math.round(score / total * 1000) / 10 : 0;
+              const created = at ? new Date(at).toISOString().slice(0, 19).replace("T", " ") : null;
+              await env.DB.prepare("INSERT OR IGNORE INTO exam_results (user_id, user_name, exam_title, set_id, score, total, percent, attempt_at, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP))").bind(user.id, user.name, String(h.title || h.setId || "امتحان"), setId, score, total, pct, at, created).run();
+            }
           }
         } catch (e) {}
         return json({ ok: true });
