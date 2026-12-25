@@ -249,19 +249,6 @@
         "e": "The Order principle: everything organized and everyone in the right place at the right time.\n@@AR@@\nمبدأ Order: كل حاجة منظمة وكل واحد في مكانه الصح في الوقت الصح."
       },
       {
-        "q": "Which principle of Nursing Administration should the manager apply to solve the problem?",
-        "o": [
-          "Leadership",
-          "Management",
-          "Assembling Resources",
-          "Nursing Service Administration"
-        ],
-        "a": [
-          1
-        ],
-        "e": "Management is getting work done through people and directing them to achieve organizational goals.\n@@AR@@\nالإدارة هي إنجاز الشغل من خلال الناس وتوجيههم لتحقيق أهداف المنظمة."
-      },
-      {
         "q": "A hospital department has low morale, and the staff often refuse to cooperate with each other. Question: Which principle should the manager focus on to encourage teamwork and coordination among employees?",
         "o": [
           "Esprit de Corps",
@@ -584,19 +571,6 @@
           2
         ],
         "e": "Remuneration: fair pay for work.\n@@AR@@\nRemuneration: أجر عادل مقابل الشغل."
-      },
-      {
-        "q": "It states that an employee has one supervisor and that there is oneleader and one plan for a group of activities with the same objective.",
-        "o": [
-          "Chain of command",
-          "Unity of command",
-          "Span of control",
-          "Bureaucracy"
-        ],
-        "a": [
-          1
-        ],
-        "e": "One manager for the employee is Unity of Command according to the memo's Answer Key.\n@@AR@@\nرئيس واحد للموظف هو Unity of Command حسب Answer Key المذكرة."
       },
       {
         "q": "The process of getting things done through people, by taking orders from administration and ensuring tasks are carried out to achieve organizational goals, is called:",
@@ -1189,19 +1163,6 @@
           1
         ],
         "e": "The opposite: planning must consider the internal and external factors affecting achievement of objectives, as shown in situation analysis and SWOT.\n@@AR@@\nالعكس: التخطيط لازم يراعي العوامل الداخلية والخارجية اللي بتأثر في تحقيق الأهداف، زي ما بيظهر في تحليل الموقف وSWOT."
-      },
-      {
-        "q": "Effective planning by the head nurse include the following except",
-        "o": [
-          "Assign each staff nurse according to the level of competency",
-          "Determine the equipment needed for the unit",
-          "Delegate part of her activities for her assistant",
-          "Determine time needed for the overall activities"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Distributing nurses according to competence and determining the equipment and time needed are part of the head nurse's planning, while delegating part of her activities to her assistant is closer to organizing and directing, not a planning step in itself.\n@@AR@@\nتوزيع الممرضات حسب الكفاءة وتحديد المعدات والوقت اللازم من تخطيط رئيسة التمريض، أما تفويض جزء من أنشطتها لمساعدتها فهو أقرب للتنظيم والتوجيه مش خطوة تخطيط في حد ذاته."
       },
       {
         "q": "Steps of planning includes all the following except",
@@ -1989,19 +1950,6 @@
           1
         ],
         "e": "The nurse manager is a support and resource for subordinates in setting priorities.\n@@AR@@\nمديرة التمريض داعم ومصدر للمرؤوسين في تحديد الأولويات."
-      },
-      {
-        "q": "Which statement reflects time’s value in relation to other resources?",
-        "o": [
-          "The more it costs, the more its value",
-          "Time can be saved like money",
-          "Time has no economic importance",
-          "Time is abundant"
-        ],
-        "a": [
-          0
-        ],
-        "e": "For ordinary resources, the more they cost, the more their value increases, whereas time is an important, free economic resource that cannot be stored.\n@@AR@@\nالموارد العادية كل ما تكلفتها زادت قيمتها بتزيد، أما الوقت فهو مورد اقتصادي مهم ومجاني ومش بيتحوش."
       },
       {
         "q": "Not setting a deadline is a symptom of improper time management.",
@@ -8084,19 +8032,6 @@
         "e": "Planning makes the nurse act proactively (action) instead of reacting (reaction).\n@@AR@@\nالتخطيط يجعل الممرض يتصرف استباقيًا (action) بدل رد الفعل (reaction)."
       },
       {
-        "q": "Which aspect best illustrates \"unity of direction\"?",
-        "o": [
-          "Different groups with separate objectives are coordinated under one manager",
-          "Each unit has multiple managers directing related activities",
-          "Every employee has a unique direct supervisor",
-          "Individual interests dominate organizational goals"
-        ],
-        "a": [
-          0
-        ],
-        "e": "Unity of direction: each group of activities with the same objective is managed and directed by one manager, achieving coordination.\n@@AR@@\nوحدة التوجيه: كل مجموعة أنشطة لها نفس الهدف تُدار وتُوجَّه بواسطة مدير واحد، بما يحقق التنسيق."
-      },
-      {
         "q": "Which characteristic of effective plans ensures adaptability during emergencies",
         "o": [
           "Precision",
@@ -9145,32 +9080,6 @@
         "e": "True; the growth of any organization depends on its functions running smoothly and efficiently.\n@@AR@@\nصح؛ نمو أي منظمة بيعتمد على سير وظائفها بسلاسة وكفاءة."
       },
       {
-        "q": "Which principle of management is Maria applying by offering incentives to reduce turnover?",
-        "o": [
-          "Remuneration of personnel",
-          "Esprit de corps",
-          "Stability of tenure of personnel",
-          "Initiative"
-        ],
-        "a": [
-          0
-        ],
-        "e": "Offering fair incentives and rewards is the principle of remuneration of personnel, and it increases satisfaction and reduces turnover.\n@@AR@@\nتقديم الحوافز والمكافآت العادلة هو مبدأ أجر الموظفين، وبيزود الرضا وبيقلل ترك الشغل."
-      },
-      {
-        "q": "According to the case, what is the main benefit of applying unity of command in this situation?",
-        "o": [
-          "Enhanced centralization of authority",
-          "Greater division of work among specialists",
-          "Increased remuneration for staff",
-          "Improved coordination and reduced conflict"
-        ],
-        "a": [
-          3
-        ],
-        "e": "Unity of command means the employee takes instructions from one boss, which improves coordination and reduces conflict and clashes.\n@@AR@@\nUnity of command معناها الموظف ياخد تعليماته من رئيس واحد، وده بيحسن التنسيق ويقلل التعارض والصراع."
-      },
-      {
         "q": "Effective time management requires both planning and flexibility to adjust priorities",
         "o": [
           "True",
@@ -9217,19 +9126,6 @@
         "e": "Empowerment is not an element of directing; the elements are supervision, delegation, staff development, motivating environment, and communication.\n@@AR@@\nEmpowerment مش عنصر من عناصر التوجيه؛ العناصر هي supervision وdelegation وstaff development وmotivating environment وcommunication."
       },
       {
-        "q": "Critically, how does Elena's advocacy for nursing rights during restructuring reflect qualities of a good leader, and what disadvantage of traditional styles does this avoid?",
-        "o": [
-          "Interpersonal relationships and credibility, avoiding laissez-faire apathy and disinterest.",
-          "Professionalism and advocacy, avoiding autocratic reduction in creativity and autonomy.",
-          "Forward thinking and activism, avoiding bureaucratic over-reliance on policies without innovation. the statement is false (20 marks)",
-          "Managerial abilities and temperament, avoiding democratic inefficiency in rapid decisions."
-        ],
-        "a": [
-          1
-        ],
-        "e": "Advocacy for nursing rights and professionalism are qualities of a good leader, and this avoids the disadvantage of the autocratic style, which is reducing creativity and autonomy.\n@@AR@@\nالدفاع عن حقوق التمريض (Advocacy) والاحترافية من صفات القائد الجيد، وده بيتجنب عيب الأسلوب الأوتوقراطي وهو تقليل الإبداع والاستقلالية."
-      },
-      {
         "q": "Clarity in jobs and powers helps to increase mental satisfaction which creates sense of security",
         "o": [
           "True",
@@ -9250,19 +9146,6 @@
           0
         ],
         "e": "True; socializing during breaks and lunch maintains relationships without disrupting work time.\n@@AR@@\nصح؛ التواصل الاجتماعي في فترات الراحة والغدا بيحافظ على العلاقات من غير ما يعطل وقت الشغل."
-      },
-      {
-        "q": "If Elena's vision leads to goal conflicts (e.g., nurses prioritizing teaching over cost reduction), which importance of direction is challenged, and how might she address it using motivation techniques?",
-        "o": [
-          "Empowering individuals, by acting as a role model and allowing control over work environment for intrinsic growth.",
-          "Correcting mistakes, by fostering teamwork and participation in decision- making for extrinsic incentives.",
-          "Ensuring efficiency, by removing blocks to work and providing challenging experiences for intrinsic motivation.",
-          "Delegating responsibilities, by integrating staff needs with organizational interests through extrinsic rewards."
-        ],
-        "a": [
-          2
-        ],
-        "e": "Goal conflict threatens Ensuring efficiency, and the solution is to motivate the team by removing blocks to work and providing experiences involving challenge and growth.\n@@AR@@\nتعارض الأهداف بيهدد Ensuring efficiency، والحل بتحفيز الفريق بإزالة عوائق الشغل وإعطاء خبرات فيها تحدي ونمو."
       },
       {
         "q": "Which of the following correctly pairs a management level with its typical focus?",
@@ -9328,19 +9211,6 @@
         "e": "Delegation is a core element of directing.\n@@AR@@\nالتفويض (Delegation) عنصر أساسي من عناصر التوجيه."
       },
       {
-        "q": "What level of nursing management does Maria represent in this scenario?",
-        "o": [
-          "Low-level manager",
-          "Top-level manager",
-          "First-line manager",
-          "Middle-level manager"
-        ],
-        "a": [
-          1
-        ],
-        "e": "The management level is determined from the description of Maria's role in the scenario.\n@@AR@@\nالمستوى الإداري بيتحدد من وصف دور Maria في السيناريو."
-      },
-      {
         "q": "Which of the following best defines “instruct, motivation and control” in the context of main management functions?",
         "o": [
           "Organizing",
@@ -9380,19 +9250,6 @@
         "e": "The staffing function is filling positions and keeping them filled with suitable employees (filling and keeping filled).\n@@AR@@\nوظيفة التوظيف (Staffing) هي شغل الوظائف والحفاظ عليها مشغولة بالعاملين المناسبين (filling and keeping filled)."
       },
       {
-        "q": "In the management process, what step involves selecting and placing personnel like Maria did?",
-        "o": [
-          "Organizing",
-          "Planning",
-          "Staffing",
-          "Directing"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Selecting employees and placing them in their positions is Staffing.\n@@AR@@\nاختيار العاملين ووضعهم في أماكنهم هو Staffing."
-      },
-      {
         "q": "Each group of organizational activities that have the same objective should be directed by one manager. Which of the following principles refer to this?",
         "o": [
           "Unity of direction",
@@ -9415,19 +9272,6 @@
           1
         ],
         "e": "False: technical competence alone is not enough; selection requires qualifications, communication skills, team spirit, experience, and knowledge.\n@@AR@@\nغلط: الكفاءة الفنية لوحدها مش كفاية؛ الاختيار بيحتاج مؤهلات ومهارات تواصل وروح فريق وخبرة ومعرفة."
-      },
-      {
-        "q": "Task interdependence may lead to conflict when:",
-        "o": [
-          "Everyone works completely on another group independently",
-          "There is no need for collaboration",
-          "One group’s performance depends",
-          "All tasks are automated"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Task interdependence causes conflict when one group's performance depends on another group's performance, especially when goals conflict.\n@@AR@@\nالاعتماد المتبادل في المهام بيسبب صراع لما أداء مجموعة يعتمد على أداء مجموعة تانية خصوصًا مع تعارض الأهداف."
       },
       {
         "q": "Which activity would belong in the category of \"not urgent and not important\"?",
@@ -9465,19 +9309,6 @@
           1
         ],
         "e": "False: online platforms may reduce bias but do not eliminate it completely from candidate evaluation.\n@@AR@@\nغلط: المنصات الإلكترونية ممكن تقلل التحيز لكنها مش بتلغيه تمامًا من تقييم المرشحين."
-      },
-      {
-        "q": "Which management process step did Sarah primarily use to resolve the issue?",
-        "o": [
-          "Planning",
-          "Controlling",
-          "Organizing",
-          "Staffing"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Organizing is grouping activities and defining authorities, responsibilities, and relationships so people can work together effectively.\n@@AR@@\nالتنظيم (Organizing) هو تجميع الأنشطة وتحديد السلطات والمسؤوليات والعلاقات عشان الناس تشتغل معًا بفعالية."
       },
       {
         "q": "Which of the following is the Important of direction?",
@@ -9565,19 +9396,6 @@
         "e": "The emergence of newly required skills creates a challenge in labor market supply, because the supply of people with these skills is less than the demand.\n@@AR@@\nظهور مهارات جديدة مطلوبة بيخلق تحدي في Labor market supply، لأن المعروض من أصحاب المهارات دي بيكون أقل من الطلب."
       },
       {
-        "q": "What principle of management is primarily violated in this scenario before Sarah's intervention?",
-        "o": [
-          "Division of work",
-          "Remuneration of personnel",
-          "Unity of command",
-          "Stability of tenure of personnel"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Unity of command means the employee receives directions from only one boss, otherwise confusion and conflict occur.\n@@AR@@\nوحدة القيادة (Unity of command) تعني إن الموظف يتلقى التوجيهات من رئيس واحد فقط، وإلا حصل ارتباك وصراع."
-      },
-      {
         "q": "A nurse manager who consistently reprioritizes based on new information demonstrates advanced time management",
         "o": [
           "True",
@@ -9609,19 +9427,6 @@
           1
         ],
         "e": "False: internal recruitment has a limited scope, because not all vacant positions can be filled from within the organization.\n@@AR@@\nغلط: الاستقطاب الداخلي نطاقه محدود، لأن مش كل الوظائف الشاغرة ينفع تتملى من داخل المنظمة."
-      },
-      {
-        "q": "How does Elena's approach integrate elements of leadership (leader, follower, communication, situation, goal) in a complex change scenario, and which advanced style is primarily exhibited?",
-        "o": [
-          "Focusing on communication networks and situational judgment to resolve goal conflicts, using transactional contracts for rewards.",
-          "Balancing leader credibility with situational forces in grapevine channels, relying on bureaucratic rules for goal alignment.",
-          "Prioritizing follower motivation and leader temperament in upward communication, employing laissezfaire for goal congruence.",
-          "Emphasizing leader skills and follower acceptance via horizontal communication in a situational crisis, aligning goals through transformational vision."
-        ],
-        "a": [
-          3
-        ],
-        "e": "The elements of leadership are the leader, followers, communication, situation, and goal, and the transformational style inspires followers with a vision that goes beyond their personal interests.\n@@AR@@\nعناصر القيادة هي القائد والأتباع والتواصل والموقف والهدف، والأسلوب التحويلي (Transformational) بيلهم الأتباع برؤية تتجاوز مصالحهم الشخصية."
       },
       {
         "q": "Which is the following means telling people what is to do and explaining how to do it?",
@@ -9968,19 +9773,6 @@
         "e": "False: middle management links the unit's day-to-day needs to the organization's goals, while the primary focus on the unit's day-to-day needs belongs to first-line management.\n@@AR@@\nغلط: الإدارة الوسطى بتربط احتياجات الوحدة اليومية بأهداف المنظمة، أما التركيز الأساسي على احتياجات الوحدة اليومية فهو للإدارة الأولى."
       },
       {
-        "q": "The first step of planning process is defining the task contain:",
-        "o": [
-          "Tasks and resources",
-          "Data and tasks",
-          "Establish objectives.",
-          "Data and resources"
-        ],
-        "a": [
-          2
-        ],
-        "e": "Establishing objectives is the basis for starting the planning process, because planning is built on clear, specific objectives.\n@@AR@@\nتحديد الأهداف هو أساس بدء عملية التخطيط، لأن التخطيط بيقوم على أهداف واضحة ومحددة."
-      },
-      {
         "q": "From the element of directing are all the following Except:",
         "o": [
           "Supervision",
@@ -10216,32 +10008,6 @@
         "e": "Controlling cannot work without planning, because controlling compares actual performance with planned standards and goals.\n@@AR@@\nالرقابة ما تنفعش من غير Planning، لأن الرقابة بتقارن الأداء الفعلي بالمعايير والأهداف المخططة."
       },
       {
-        "q": "_____ is the process of getting things done through others to achieve the organizational objectives:",
-        "o": [
-          "Directing",
-          "Delegation",
-          "Supervision",
-          "Leadership"
-        ],
-        "a": [
-          0
-        ],
-        "e": "Directing is guiding and supervising employees to get work done and achieve the organization's goals.\n@@AR@@\nالتوجيه (Directing) هو إرشاد العاملين والإشراف عليهم لإنجاز العمل وتحقيق أهداف المنظمة."
-      },
-      {
-        "q": "Which of the following is purpose of reference check in selection process:",
-        "o": [
-          "Establishing a mutual understanding between the applicant and the organization.",
-          "All of the above.",
-          "Assessing how the candidate would",
-          "Providing an applicant with the handle on-the-job situations. information about the job and the organization."
-        ],
-        "a": [
-          2
-        ],
-        "e": "One purpose of a reference check is assessing how the candidate would handle work situations.\n@@AR@@\nمن أغراض Reference check تقييم إزاي المتقدم هيتعامل مع مواقف الشغل."
-      },
-      {
         "q": "The best describe of management functions is:",
         "o": [
           "Decision management to be facilitator.",
@@ -10314,19 +10080,6 @@
           0
         ],
         "e": "Feedforward control focuses on preventing anticipated problems before they occur, because it takes place before the activity starts.\n@@AR@@\nFeedforward control بيركز على منع المشاكل المتوقعة قبل ما تحصل، لأنه بيتم قبل بدء النشاط."
-      },
-      {
-        "q": "The first step of planning process is defining the task contain:",
-        "o": [
-          "Data and tasks",
-          "Tasks and resources",
-          "Objectives and resources",
-          "Data and objectives"
-        ],
-        "a": [
-          3
-        ],
-        "e": "The start of planning needs data and clear objectives on which the plan is built.\n@@AR@@\nبداية التخطيط محتاجة بيانات وأهداف واضحة تُبنى عليها الخطة."
       },
       {
         "q": "________ is the process of stimulating people to engage in goaldirected behavior:",
@@ -10945,19 +10698,6 @@
           2
         ],
         "e": "The Aptitude test measures an individual's current or latent ability to learn a given job.\n@@AR@@\nAptitude test بيقيس قدرة الفرد الحالية أو الكامنة على تعلم وظيفة معينة."
-      },
-      {
-        "q": "A document that describes the institution's values and philosophyis:",
-        "o": [
-          "The organizational chart",
-          "The mission statements",
-          "The organizational chain of command",
-          "The strategic plan"
-        ],
-        "a": [
-          1
-        ],
-        "e": "The mission statement (Mission statement) expresses the institution's reason for existing, its values, standards, and philosophy.\n@@AR@@\nبيان الرسالة (Mission statement) بيعبّر عن سبب وجود المؤسسة وقيمها ومعاييرها وفلسفتها."
       },
       {
         "q": "Which of the following is the purpose of using a structuredinterview:",
