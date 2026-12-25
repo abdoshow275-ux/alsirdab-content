@@ -1609,12 +1609,12 @@
           "Hereditary",
           "Collaborative",
           "Documented",
-          "Precipice activity"
+          "Pervasive activity"
         ],
         "a": [
-          0
+          3
         ],
-        "e": "The specified answer is Hereditary, because what is meant is planning starting from a single point and then extending to include the whole organization.\n@@AR@@\nالإجابة المحددة Hereditary لأن المقصود بدء التخطيط من نقطة واحدة ثم امتداده ليشمل المنظمة كلها."
+        "e": "Planning that covers/expands to the whole organization follows Pervasiveness: planning is a pervasive activity covering the entire organization at all levels.\n@@AR@@\nالتخطيط اللي بيغطي المنظمة كلها ويمتد لكل مستوياتها ده مبدأ Pervasiveness، لأن الكتاب بيقول إن التخطيط نشاط شامل (pervasive) بيغطي المنظمة كلها."
       },
       {
         "q": "SWOT analysis examines both internal and external factors affecting the plan.",
@@ -10002,7 +10002,7 @@
         "a": [
           1
         ],
-        "e": "Directing means telling people what to do and explaining to them how to do it.\n@@AR@@\nالتوجيه معناه تقول للناس يعملوا إيه وتشرح لهم يعملوه إزاي."
+        "e": "False; motivating followers to perform to their full potential by influencing a change in perceptions describes the transformational (visionary) leader, not the transactional leader, whose relationship with employees is a contract of rewards and punishments according to effort and results.\n@@AR@@\nغلط؛ تحفيز الأتباع للأداء بأقصى إمكانياتهم عن طريق تغيير إدراكهم ده وصف القائد التحويلي (Transformational) صاحب الرؤية، أما القائد التعاملي (Transactional) فهو مدير تقليدي علاقته بالموظفين عقد مكافآت وعقوبات حسب الجهد والنتائج."
       },
       {
         "q": "Conflict is only an external discord that results from differences in ideas, values, beliefs, or feelings between two or more individuals.",
@@ -10050,7 +10050,7 @@
         "a": [
           1
         ],
-        "e": "False; this description belongs to the visionary transformational leader, while the transactional leader is a traditional manager whose relationship with employees is a contract of rewards and punishments according to effort and results.\n@@AR@@\nغلط؛ الوصف ده للقائد التحويلي صاحب الرؤية، أما التعاملي فهو مدير تقليدي علاقته بالموظفين عقد مكافآت وعقوبات حسب الجهد والنتائج."
+        "e": "Directing means telling people what to do and explaining to them how to do it.\n@@AR@@\nالتوجيه (Directing) معناه تقول للناس يعملوا إيه وتشرح لهم يعملوه إزاي."
       },
       {
         "q": "Directing is the heart of the management process.",
@@ -11610,9 +11610,9 @@
           "job description document"
         ],
         "a": [
-          3
+          1
         ],
-        "e": "Criteria for successful performance are taken from the Job Description because it describes the job's own tasks and responsibilities.\n@@AR@@\nمعايير الأداء الناجح بتتاخد من Job Description لأنه بيوصف مهام ومسؤوليات الوظيفة نفسها."
+        "e": "The criteria necessary for successful performance (qualifications, skills, experience, knowledge) are stated in the job specification, which lists what the job requires from the person. The job description only describes the duties of the role itself.\n@@AR@@\nمعايير الأداء الناجح (المؤهلات والمهارات والخبرة والمعرفة) موجودة في Job Specification لأنه بيحدد متطلبات الوظيفة من الشخص، أما Job Description فبيوصف مهام الدور نفسه بس."
       },
       {
         "q": "If a job requires a valid professional license, it is classified under:",
