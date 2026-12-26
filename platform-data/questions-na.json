@@ -8621,9 +8621,9 @@
           "the human resource plan"
         ],
         "a": [
-          0
+          1
         ],
-        "e": "Criteria for successful job performance are determined from the Job Specification, which contains the required qualifications and skills.\n@@AR@@\nمعايير الأداء الناجح للوظيفة بتتحدد من Job Specification اللي فيها المؤهلات والمهارات المطلوبة."
+        "e": "The lecturer confirmed in the lecture: the criteria necessary for successful job performance are derived from the job description document, which describes the job's tasks and responsibilities. Do not confuse it with the Recruitment policy question, whose answer is job specification.\n@@AR@@\nالدكتورة أكدت في المحاضرة: معايير الأداء الناجح للوظيفة بتتاخد من Job Description لأنه بيوصف مهام ومسؤوليات الوظيفة نفسها. متلخبطش مع سؤال Recruitment policy، إجابته Job Specification."
       },
       {
         "q": "Which of the following best represents effective planning in time management?",
@@ -11350,9 +11350,9 @@
           "job description document"
         ],
         "a": [
-          1
+          3
         ],
-        "e": "The criteria necessary for successful performance (qualifications, skills, experience, knowledge) are stated in the job specification, which lists what the job requires from the person. The job description only describes the duties of the role itself.\n@@AR@@\nمعايير الأداء الناجح (المؤهلات والمهارات والخبرة والمعرفة) موجودة في Job Specification لأنه بيحدد متطلبات الوظيفة من الشخص، أما Job Description فبيوصف مهام الدور نفسه بس."
+        "e": "The lecturer confirmed in the lecture: the criteria necessary for successful job performance are derived from the job description document, which describes the job's tasks and responsibilities. Do not confuse it with the Recruitment policy question, whose answer is job specification.\n@@AR@@\nالدكتورة أكدت في المحاضرة: معايير الأداء الناجح للوظيفة بتتاخد من Job Description لأنه بيوصف مهام ومسؤوليات الوظيفة نفسها. متلخبطش مع سؤال Recruitment policy، إجابته Job Specification."
       },
       {
         "q": "If a job requires a valid professional license, it is classified under:",
